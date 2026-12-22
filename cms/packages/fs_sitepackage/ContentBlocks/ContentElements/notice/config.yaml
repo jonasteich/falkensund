@@ -1,0 +1,24 @@
+name: falkensund/notice
+typeName: fs_notice
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: text
+    type: Textarea
+    required: true
+    enableRichtext: true
+    richtextConfiguration: 'fs_minimal'
+  - identifier: level
+    type: Select
+    renderType: 'selectSingle'
+    default: 'info'
+    items:
+      - value: 'info'
+      - value: 'success'
+      - value: 'warning'
+      - value: 'danger'

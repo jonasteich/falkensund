@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Article</source>
+        <target>Artikel</target>
+      </trans-unit>
+      <trans-unit id="article_type.label" approved="yes">
+        <source>Article type</source>
+        <target>Artikelart</target>
+      </trans-unit>
+      <trans-unit id="article_type.items.news.label" approved="yes">
+        <source>News</source>
+        <target>Nachricht</target>
+      </trans-unit>
+      <trans-unit id="article_type.items.press.label" approved="yes">
+        <source>Press release</source>
+        <target>Pressemitteilung</target>
+      </trans-unit>
+      <trans-unit id="article_type.items.story.label" approved="yes">
+        <source>Story</source>
+        <target>Reportage</target>
+      </trans-unit>
+      <trans-unit id="published_at.label" approved="yes">
+        <source>Publication date</source>
+        <target>Veröffentlichungsdatum</target>
+      </trans-unit>
+      <trans-unit id="author.label" approved="yes">
+        <source>Author</source>
+        <target>Autor*in</target>
+      </trans-unit>
+      <trans-unit id="featured.label" approved="yes">
+        <source>Featured</source>
+        <target>Hervorgehoben</target>
+      </trans-unit>
+      <trans-unit id="related.label" approved="yes">
+        <source>Related articles</source>
+        <target>Verwandte Artikel</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,222 @@
+# uid => record. Values: "@+14 days 18:00" is a relative date, "files" copies images into fileadmin.
+sys_category:
+  1: {pid: 0, title: Themen, en: {title: Topics}}
+  2: {pid: 0, parent: 1, title: Energiewende, fs_slug: energiewende, en: {title: Energy transition, fs_slug: energy-transition}}
+  3: {pid: 0, parent: 1, title: Wärme, fs_slug: waerme, en: {title: Heating, fs_slug: heating}}
+  4: {pid: 0, parent: 1, title: Netze, fs_slug: netze, en: {title: Networks, fs_slug: networks}}
+  5: {pid: 0, parent: 1, title: Energiesparen, fs_slug: energiesparen, en: {title: Saving energy, fs_slug: saving-energy}}
+  6: {pid: 0, parent: 1, title: Stadtleben, fs_slug: stadtleben, en: {title: City life, fs_slug: city-life}}
+  7: {pid: 0, parent: 1, title: Kurse, fs_slug: kurse, en: {title: Courses, fs_slug: courses}}
+  8: {pid: 0, parent: 1, title: Familie, fs_slug: familie, en: {title: Family, fs_slug: family}}
+
+tx_fssitepackage_person:
+  1: {pid: 203, name: Merle Janssen, role: Leiterin Kundenservice, email: service@falkensund.example, phone: '04559 200-100', files: {image: person-1.jpg}, en: {role: Head of customer service}}
+  2: {pid: 203, name: Idris Okonjo, role: Projektleiter Wärmenetz, email: waerme@falkensund.example, phone: '04559 200-240', files: {image: person-2.jpg}, en: {role: Project manager heating network}}
+  3: {pid: 203, name: Leyla Aydın, role: Redaktion Magazin, email: magazin@falkensund.example, phone: '04559 200-310', files: {image: person-3.jpg}, en: {role: Magazine editor}}
+  4: {pid: 203, name: Henning Voss, role: Leiter Netzbetrieb, email: netz@falkensund.example, phone: '04559 200-400', files: {image: person-4.jpg}, en: {role: Head of network operations}}
+  5: {pid: 603, name: Leyla Aydın, role: Redaktion, email: baeder@falkensund.example, phone: '04559 300-100', files: {image: person-3.jpg}, en: {role: Editor}}
+
+tx_fssitepackage_location:
+  1:
+    pid: 203
+    name: Kundencenter am Hafen
+    street: Pierstraße 12
+    zip: '24599'
+    city: Falkensund
+    phone: '04559 200-100'
+    latitude: '54.812340'
+    longitude: '10.012340'
+    files: {image: hafen.jpg}
+    en: {name: Harbour customer centre}
+    items:
+      opening_hours:
+        - {weekday: 1, opens: '09:00', closes: '17:00'}
+        - {weekday: 2, opens: '09:00', closes: '17:00'}
+        - {weekday: 3, opens: '09:00', closes: '13:00'}
+        - {weekday: 4, opens: '09:00', closes: '19:00'}
+        - {weekday: 5, opens: '09:00', closes: '14:00'}
+      exceptions:
+        - {day: '@2026-12-24', note: Heiligabend, en: {note: Christmas Eve}}
+        - {day: '@2026-12-31', note: Silvester, en: {note: New Year's Eve}}
+  2: {pid: 203, name: Altes Wasserwerk, street: Quellenweg 3, zip: '24599', city: Falkensund, phone: '', files: {image: wasserwerk.jpg}, en: {name: Old waterworks}}
+  3:
+    pid: 603
+    name: Hallenbad Fördeblick
+    street: Fördestraße 40
+    zip: '24599'
+    city: Falkensund
+    phone: '04559 300-110'
+    files: {image: halle.jpg}
+    en: {name: Fördeblick indoor pool}
+    items:
+      opening_hours:
+        - {weekday: 1, opens: '06:30', closes: '22:00'}
+        - {weekday: 2, opens: '06:30', closes: '22:00'}
+        - {weekday: 3, opens: '06:30', closes: '22:00'}
+        - {weekday: 4, opens: '06:30', closes: '22:00'}
+        - {weekday: 5, opens: '06:30', closes: '22:00'}
+        - {weekday: 6, opens: '09:00', closes: '20:00'}
+        - {weekday: 7, opens: '09:00', closes: '20:00'}
+  4: {pid: 603, name: Freibad Dünenweg, street: Dünenweg 8, zip: '24599', city: Falkensund, phone: '04559 300-120', files: {image: freibad.jpg}, en: {name: Dünenweg outdoor pool}}
+
+tx_fsevents_event:
+  1:
+    pid: 201
+    title: Wärmepumpe im Altbau – geht das?
+    slug: waermepumpe-im-altbau
+    teaser: Energieberater rechnen drei echte Häuser aus Falkensund durch. Bringen Sie Ihre letzte Abrechnung mit.
+    description: '<p>Kann ein Haus von 1908 mit einer Wärmepumpe warm werden? Wir zeigen drei Beispiele aus der Nachbarschaft, mit Kosten, Förderung und den Fehlern, die andere schon gemacht haben.</p><h3>Ablauf</h3><ul><li>18:00 Uhr: Drei Häuser, drei Lösungen</li><li>19:00 Uhr: Förderung und Zeitplan</li><li>19:30 Uhr: Fragen an die Energieberatung</li></ul>'
+    starts_at: '@+21 days 18:00'
+    ends_at: '@+21 days 20:00'
+    location: 1
+    price: kostenlos
+    registration_enabled: 1
+    capacity: 40
+    max_seats: 4
+    categories: '3,5'
+    files: {image: waerme.jpg}
+    en: {title: Heat pumps in old houses – do they work?, slug: heat-pumps-in-old-houses, teaser: Energy consultants run the numbers for three real houses in Falkensund. Bring your last bill., price: free, description: '<p>Can a house built in 1908 be heated with a heat pump? We show three examples from the neighbourhood, including costs, funding and the mistakes others have already made.</p>'}
+  2:
+    pid: 201
+    title: Führung durch das Alte Wasserwerk
+    slug: fuehrung-altes-wasserwerk
+    teaser: Vom Brunnen bis zum Hahn in 90 Minuten. Mit Blick vom Wasserturm über den Sund.
+    description: '<p>Wir gehen den Weg des Falkensunder Trinkwassers nach: Brunnen, Filter, Reinwasserbehälter, Netz. Zum Schluss geht es 112 Stufen hinauf auf den Turm.</p><p>Bitte tragen Sie feste Schuhe. Der Turm ist nicht barrierefrei, der Rest der Führung schon.</p>'
+    starts_at: '@+9 days 15:00'
+    ends_at: '@+9 days 16:30'
+    location: 2
+    price: 5 €
+    registration_enabled: 1
+    capacity: 3
+    max_seats: 3
+    waitlist: 1
+    categories: '4,6'
+    files: {image: wasserwerk.jpg}
+    en: {title: Tour of the old waterworks, slug: tour-old-waterworks, teaser: From well to tap in 90 minutes. With a view from the water tower., price: €5, description: '<p>Follow the path of our drinking water: wells, filters, tanks, network. Finally we climb 112 steps to the top of the tower.</p>'}
+  3:
+    pid: 201
+    title: Reparaturabend für Haushaltsgeräte
+    slug: reparaturabend
+    teaser: Toaster, Lampe, Mixer. Gemeinsam bekommen wir das wieder hin.
+    description: '<p>Unsere Elektrikerinnen und Elektriker helfen beim Prüfen und Reparieren. Ersatzteile bringen Sie bitte selbst mit.</p>'
+    starts_at: '@+35 days 17:00'
+    ends_at: '@+35 days 20:30'
+    location: 1
+    price: kostenlos
+    registration_enabled: 0
+    categories: '6'
+    files: {image: werkstatt.jpg}
+  4:
+    pid: 201
+    title: Baustellenrundgang Wärmenetz Altstadt
+    slug: baustellenrundgang-waermenetz
+    teaser: Muss leider ausfallen. Ein neuer Termin folgt im Frühjahr.
+    description: '<p>Der Rundgang ist abgesagt, weil der Graben in der Pierstraße früher geschlossen wird als geplant.</p>'
+    state: cancelled
+    starts_at: '@+12 days 14:00'
+    ends_at: '@+12 days 15:30'
+    registration_enabled: 1
+    capacity: 20
+    categories: '3,4'
+    files: {image: baustelle.jpg}
+  5:
+    pid: 201
+    title: Infoabend Glasfaser Nordufer
+    slug: infoabend-glasfaser-nordufer
+    teaser: Dieser Abend liegt schon hinter uns.
+    description: '<p>Vergangene Veranstaltung.</p>'
+    starts_at: '@-20 days 18:00'
+    ends_at: '@-20 days 20:00'
+    registration_enabled: 1
+    capacity: 60
+    categories: '4'
+  6:
+    pid: 601
+    title: Kraulkurs für Erwachsene
+    slug: kraulkurs-erwachsene
+    teaser: Acht Abende, höchstens zehn Leute, ein Ziel. 500 Meter am Stück.
+    description: '<p>Für alle, die sicher Brust schwimmen und endlich kraulen wollen. Wir filmen unter Wasser und besprechen jede Technik einzeln.</p>'
+    starts_at: '@+16 days 19:00'
+    ends_at: '@+16 days 20:00'
+    location: 3
+    price: 96 €
+    registration_enabled: 1
+    capacity: 10
+    max_seats: 1
+    categories: '7'
+    files: {image: halle.jpg}
+    en: {title: Front crawl for adults, slug: front-crawl-adults, teaser: Eight evenings and one goal. 500 metres without a break., price: €96, description: '<p>For everyone who swims breaststroke safely and wants to learn front crawl.</p>'}
+  7:
+    pid: 601
+    title: Lichternacht in der Sauna
+    slug: lichternacht-sauna
+    teaser: Kerzen, Aufgüsse und Tee bis Mitternacht.
+    description: '<p>Vier besondere Aufgüsse, danach Tee am Feuer. Textilfrei.</p>'
+    starts_at: '@+27 days 18:00'
+    ends_at: '@+27 days 23:59'
+    location: 3
+    price: 24 €
+    registration_enabled: 1
+    capacity: 30
+    max_seats: 2
+    categories: '6'
+    files: {image: sauna.jpg}
+
+tx_fsservice_outage:
+  1:
+    pid: 202
+    title: Stromausfall in der nördlichen Altstadt
+    commodity: power
+    kind: incident
+    state: working
+    description: Ein Bagger hat ein Mittelspannungskabel beschädigt. Unser Team ist vor Ort und schaltet die Straßen nacheinander wieder zu.
+    districts: "Altstadt\nHafenviertel"
+    streets: Pierstraße, Seilergasse, Am Speicher
+    starts_at: '@-2 hours'
+    expected_end: '@+3 hours'
+    en: {title: Power cut in the northern old town, description: An excavator has damaged a medium-voltage cable. Our team is on site and is reconnecting street by street.}
+    items:
+      updates:
+        - {happened_at: '@-90 minutes', message: Schadstelle in der Seilergasse gefunden., en: {message: Damage located in Seilergasse.}}
+        - {happened_at: '@-30 minutes', message: Die Pierstraße ist wieder versorgt., en: {message: Pierstraße is back on supply.}}
+  2:
+    pid: 202
+    title: Wasser abgestellt im Quellenweg
+    commodity: water
+    kind: planned
+    state: reported
+    description: Wir tauschen zwei Schieber aus. Bitte füllen Sie vorher ein paar Eimer Wasser ab.
+    districts: Quellental
+    streets: Quellenweg 1 bis 19
+    starts_at: '@+4 days 08:00'
+    expected_end: '@+4 days 13:00'
+  3:
+    pid: 202
+    title: Fernwärme im Sundblick war unterbrochen
+    commodity: heat
+    kind: incident
+    state: resolved
+    description: Eine Pumpe ist ausgefallen. Die Ersatzpumpe läuft.
+    districts: Sundblick
+    streets: ''
+    starts_at: '@-20 hours'
+    expected_end: '@-15 hours'
+
+tx_fsservice_tariff:
+  1: {pid: 202, name: Falkenstrom Grün, commodity: power, description: 'Strom aus Wind und Sonne, erzeugt in der Region.', features: "100 % Ökostrom\n12 Monate Preisgarantie\nOnline kündbar", base_price: 12.90, unit_price: 31.49, valid_from: '@2026-01-01', green: 1, contract_months: 12, en: {name: Falkenstrom Green, description: Electricity from wind and sun in the region., features: "100% green electricity\n12-month price guarantee\nCancel online"}}
+  2: {pid: 202, name: Falkenstrom Basis, commodity: power, description: 'Für kleine Haushalte ohne lange Bindung.', features: "Keine Mindestlaufzeit\nMonatlich kündbar", base_price: 8.50, unit_price: 34.20, valid_from: '@2026-01-01', max_consumption: 4000, contract_months: 0, en: {name: Falkenstrom Basic, description: For small households without long commitment., features: "No minimum term\nCancel monthly"}}
+  3: {pid: 202, name: Falkenstrom Nacht, commodity: power, description: 'Für Haushalte mit Wärmepumpe oder E-Auto ab 5.000 kWh.', features: "Günstig ab 5.000 kWh\nMit Wallbox-Bonus", base_price: 15.90, unit_price: 27.80, valid_from: '@2026-01-01', min_consumption: 5000, green: 1, contract_months: 24, en: {name: Falkenstrom Night, description: For households with a heat pump or electric car from 5000 kWh., features: "Best from 5000 kWh\nWallbox bonus"}}
+  4: {pid: 202, name: Falkenstrom Grün 2025 (abgelaufen), commodity: power, base_price: 9.90, unit_price: 20.00, valid_from: '@2025-01-01', valid_until: '@2025-12-31', green: 1}
+  5: {pid: 202, name: Falkengas Komfort, commodity: gas, description: 'Gas mit Festpreis für ein Jahr.', features: "12 Monate Preisgarantie", base_price: 14.50, unit_price: 11.35, valid_from: '@2026-01-01', en: {name: Falkengas Comfort, description: Gas at a fixed price for one year., features: 12-month price guarantee}}
+
+tx_fsservice_meter:
+  1: {pid: 202, number: 1EMH0012345678, commodity: power, owner: 1, address: 'Seilergasse 4, 24599 Falkensund'}
+  2: {pid: 202, number: 6WZG0098765432, commodity: water, owner: 1, address: 'Seilergasse 4, 24599 Falkensund'}
+  3: {pid: 202, number: 1EMH0055555555, commodity: power, owner: 2, address: 'Am Speicher 9, 24599 Falkensund'}
+
+tx_fsservice_reading:
+  1: {pid: 202, meter: 1, value: 18240, read_on: '@-370 days', source: company}
+  2: {pid: 202, meter: 1, value: 19480, read_on: '@-190 days', source: customer}
+  3: {pid: 202, meter: 1, value: 20710, read_on: '@-10 days', source: customer}
+  4: {pid: 202, meter: 2, value: 412, read_on: '@-200 days', source: company}
+  5: {pid: 202, meter: 3, value: 7001, read_on: '@-30 days', source: company}

@@ -1,0 +1,26 @@
+categories:
+  falkensund.events:
+    label: 'Veranstaltungen'
+    parent: falkensund
+settings:
+  falkensund.events.storagePid:
+    label: 'Ordner mit Veranstaltungen'
+    category: falkensund.events
+    type: page
+    default: 0
+  falkensund.events.listPid:
+    label: 'Seite mit Veranstaltungskalender'
+    category: falkensund.events
+    type: page
+    default: 0
+  falkensund.events.managePid:
+    label: 'Seite zum Verwalten einer Anmeldung'
+    description: 'Ziel der Links in den E-Mails'
+    category: falkensund.events
+    type: page
+    default: 0
+  falkensund.events.itemsPerPage:
+    label: 'Veranstaltungen pro Seite'
+    category: falkensund.events
+    type: int
+    default: 9

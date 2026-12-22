@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Chart</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Accessible chart with data table</source>
+      </trans-unit>
+      <trans-unit id="text.label">
+        <source>Description</source>
+      </trans-unit>
+      <trans-unit id="chart_type.label">
+        <source>Type</source>
+      </trans-unit>
+      <trans-unit id="chart_type.items.donut.label">
+        <source>Donut</source>
+      </trans-unit>
+      <trans-unit id="chart_type.items.bar.label">
+        <source>Bars</source>
+      </trans-unit>
+      <trans-unit id="unit.label">
+        <source>Unit</source>
+      </trans-unit>
+      <trans-unit id="slices.label">
+        <source>Data</source>
+      </trans-unit>
+      <trans-unit id="slices.label.label">
+        <source>Label</source>
+      </trans-unit>
+      <trans-unit id="slices.amount.label">
+        <source>Value</source>
+      </trans-unit>
+      <trans-unit id="source.label">
+        <source>Source</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

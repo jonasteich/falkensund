@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="messages.xlf">
+    <header/>
+    <body>
+      <trans-unit id="commodity.power" approved="yes">
+        <source>Electricity</source>
+        <target>Strom</target>
+      </trans-unit>
+      <trans-unit id="commodity.gas" approved="yes">
+        <source>Gas</source>
+        <target>Gas</target>
+      </trans-unit>
+      <trans-unit id="commodity.water" approved="yes">
+        <source>Water</source>
+        <target>Wasser</target>
+      </trans-unit>
+      <trans-unit id="commodity.heat" approved="yes">
+        <source>District heating</source>
+        <target>Fernwärme</target>
+      </trans-unit>
+      <trans-unit id="commodity.fiber" approved="yes">
+        <source>Fibre</source>
+        <target>Glasfaser</target>
+      </trans-unit>
+      <trans-unit id="commodity.light" approved="yes">
+        <source>Street lighting</source>
+        <target>Straßenbeleuchtung</target>
+      </trans-unit>
+      <trans-unit id="commodity" approved="yes">
+        <source>Utility</source>
+        <target>Sparte</target>
+      </trans-unit>
+      <trans-unit id="outage" approved="yes">
+        <source>Outage</source>
+        <target>Störung</target>
+      </trans-unit>
+      <trans-unit id="outage.title" approved="yes">
+        <source>Title</source>
+        <target>Titel</target>
+      </trans-unit>
+      <trans-unit id="outage.kind" approved="yes">
+        <source>Kind</source>
+        <target>Art</target>
+      </trans-unit>
+      <trans-unit id="outage.kind.incident" approved="yes">
+        <source>Incident</source>
+        <target>Störung</target>
+      </trans-unit>
+      <trans-unit id="outage.kind.planned" approved="yes">
+        <source>Planned work</source>
+        <target>Geplante Arbeiten</target>
+      </trans-unit>
+      <trans-unit id="outage.state" approved="yes">
+        <source>State</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="outage.state.reported" approved="yes">
+        <source>Reported</source>
+        <target>Gemeldet</target>
+      </trans-unit>
+      <trans-unit id="outage.state.working" approved="yes">
+        <source>Being repaired</source>
+        <target>In Arbeit</target>
+      </trans-unit>
+      <trans-unit id="outage.state.resolved" approved="yes">
+        <source>Resolved</source>
+        <target>Behoben</target>
+      </trans-unit>
+      <trans-unit id="outage.description" approved="yes">
+        <source>Description</source>
+        <target>Beschreibung</target>
+      </trans-unit>
+      <trans-unit id="outage.districts" approved="yes">
+        <source>Districts (one per line)</source>
+        <target>Stadtteile (einer je Zeile)</target>
+      </trans-unit>
+      <trans-unit id="outage.streets" approved="yes">
+        <source>Streets</source>
+        <target>Straßen</target>
+      </trans-unit>
+      <trans-unit id="outage.starts_at" approved="yes">
+        <source>Start</source>
+        <target>Beginn</target>
+      </trans-unit>
+      <trans-unit id="outage.expected_end" approved="yes">
+        <source>Expected end</source>
+        <target>Voraussichtliches Ende</target>
+      </trans-unit>
+      <trans-unit id="outage.resolved_at" approved="yes">
+        <source>Resolved at</source>
+        <target>Behoben um</target>
+      </trans-unit>
+      <trans-unit id="outage.external_id" approved="yes">
+        <source>ID in the control system</source>
+        <target>ID der Leitstelle</target>
+      </trans-unit>
+      <trans-unit id="outage.updates" approved="yes">
+        <source>Updates</source>
+        <target>Zwischenstände</target>
+      </trans-unit>
+      <trans-unit id="outage_update" approved="yes">
+        <source>Update</source>
+        <target>Zwischenstand</target>
+      </trans-unit>
+      <trans-unit id="outage_update.happened_at" approved="yes">
+        <source>Time</source>
+        <target>Zeitpunkt</target>
+      </trans-unit>
+      <trans-unit id="outage_update.message" approved="yes">
+        <source>Message</source>
+        <target>Meldung</target>
+      </trans-unit>
+      <trans-unit id="tariff" approved="yes">
+        <source>Tariff</source>
+        <target>Tarif</target>
+      </trans-unit>
+      <trans-unit id="tariff.name" approved="yes">
+        <source>Name</source>
+        <target>Name</target>
+      </trans-unit>
+      <trans-unit id="tariff.description" approved="yes">
+        <source>Description</source>
+        <target>Beschreibung</target>
+      </trans-unit>
+      <trans-unit id="tariff.base_price" approved="yes">
+        <source>Base price (€/month)</source>
+        <target>Grundpreis (€/Monat)</target>
+      </trans-unit>
+      <trans-unit id="tariff.unit_price" approved="yes">
+        <source>Unit price (ct/kWh or ct/m³)</source>
+        <target>Arbeitspreis (ct/kWh bzw. ct/m³)</target>
+      </trans-unit>
+      <trans-unit id="tariff.valid_from" approved="yes">
+        <source>Valid from</source>
+        <target>Gültig ab</target>
+      </trans-unit>
+      <trans-unit id="tariff.valid_until" approved="yes">
+        <source>Valid until</source>
+        <target>Gültig bis</target>
+      </trans-unit>
+      <trans-unit id="tariff.min_consumption" approved="yes">
+        <source>Minimum consumption per year</source>
+        <target>Mindestverbrauch pro Jahr</target>
+      </trans-unit>
+      <trans-unit id="tariff.max_consumption" approved="yes">
+        <source>Maximum consumption per year (0 = no limit)</source>
+        <target>Höchstverbrauch pro Jahr (0 = unbegrenzt)</target>
+      </trans-unit>
+      <trans-unit id="tariff.green" approved="yes">
+        <source>Green energy</source>
+        <target>Ökoenergie</target>
+      </trans-unit>
+      <trans-unit id="tariff.contract_months" approved="yes">
+        <source>Contract period in months</source>
+        <target>Laufzeit in Monaten</target>
+      </trans-unit>
+      <trans-unit id="tariff.features" approved="yes">
+        <source>Benefits (one per line)</source>
+        <target>Vorteile (einer je Zeile)</target>
+      </trans-unit>
+      <trans-unit id="subscription" approved="yes">
+        <source>Newsletter subscription</source>
+        <target>Newsletter-Abo</target>
+      </trans-unit>
+      <trans-unit id="subscription.email" approved="yes">
+        <source>E-mail</source>
+        <target>E-Mail</target>
+      </trans-unit>
+      <trans-unit id="subscription.status" approved="yes">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="subscription.status.pending" approved="yes">
+        <source>Waiting for confirmation</source>
+        <target>Wartet auf Bestätigung</target>
+      </trans-unit>
+      <trans-unit id="subscription.status.active" approved="yes">
+        <source>Active</source>
+        <target>Aktiv</target>
+      </trans-unit>
+      <trans-unit id="subscription.status.unsubscribed" approved="yes">
+        <source>Unsubscribed</source>
+        <target>Abgemeldet</target>
+      </trans-unit>
+      <trans-unit id="subscription.topics" approved="yes">
+        <source>Topics</source>
+        <target>Themen</target>
+      </trans-unit>
+      <trans-unit id="subscription.site" approved="yes">
+        <source>Website</source>
+        <target>Website</target>
+      </trans-unit>
+      <trans-unit id="subscription.language" approved="yes">
+        <source>Language</source>
+        <target>Sprache</target>
+      </trans-unit>
+      <trans-unit id="subscription.expires_at" approved="yes">
+        <source>Link valid until</source>
+        <target>Link gültig bis</target>
+      </trans-unit>
+      <trans-unit id="subscription.confirmed_at" approved="yes">
+        <source>Confirmed at</source>
+        <target>Bestätigt am</target>
+      </trans-unit>
+      <trans-unit id="subscription.nonce" approved="yes">
+        <source>Token generation</source>
+        <target>Token-Generation</target>
+      </trans-unit>
+      <trans-unit id="meter" approved="yes">
+        <source>Meter</source>
+        <target>Zähler</target>
+      </trans-unit>
+      <trans-unit id="meter.number" approved="yes">
+        <source>Meter number</source>
+        <target>Zählernummer</target>
+      </trans-unit>
+      <trans-unit id="meter.owner" approved="yes">
+        <source>Customer</source>
+        <target>Kundin oder Kunde</target>
+      </trans-unit>
+      <trans-unit id="meter.address" approved="yes">
+        <source>Address</source>
+        <target>Anschrift</target>
+      </trans-unit>
+      <trans-unit id="reading" approved="yes">
+        <source>Meter reading</source>
+        <target>Zählerstand</target>
+      </trans-unit>
+      <trans-unit id="reading.meter" approved="yes">
+        <source>Meter</source>
+        <target>Zähler</target>
+      </trans-unit>
+      <trans-unit id="reading.value" approved="yes">
+        <source>Reading</source>
+        <target>Stand</target>
+      </trans-unit>
+      <trans-unit id="reading.read_on" approved="yes">
+        <source>Read on</source>
+        <target>Abgelesen am</target>
+      </trans-unit>
+      <trans-unit id="reading.source" approved="yes">
+        <source>Source</source>
+        <target>Quelle</target>
+      </trans-unit>
+      <trans-unit id="reading.source.customer" approved="yes">
+        <source>Customer</source>
+        <target>Kundschaft</target>
+      </trans-unit>
+      <trans-unit id="reading.source.company" approved="yes">
+        <source>Company</source>
+        <target>Stadtwerke</target>
+      </trans-unit>
+      <trans-unit id="reading.source.estimate" approved="yes">
+        <source>Estimate</source>
+        <target>Schätzung</target>
+      </trans-unit>
+      <trans-unit id="reading.needs_review" approved="yes">
+        <source>Needs review</source>
+        <target>Prüfung nötig</target>
+      </trans-unit>
+      <trans-unit id="palette.time" approved="yes">
+        <source>Time</source>
+        <target>Zeit</target>
+      </trans-unit>
+      <trans-unit id="palette.price" approved="yes">
+        <source>Price</source>
+        <target>Preis</target>
+      </trans-unit>
+      <trans-unit id="palette.range" approved="yes">
+        <source>Consumption</source>
+        <target>Verbrauch</target>
+      </trans-unit>
+      <trans-unit id="plugin.portal" approved="yes">
+        <source>Customer portal</source>
+        <target>Kundenportal</target>
+      </trans-unit>
+      <trans-unit id="plugin.portal.description" approved="yes">
+        <source>Meters and readings of the logged-in customer</source>
+        <target>Zähler und Zählerstände der angemeldeten Person</target>
+      </trans-unit>
+      <trans-unit id="reaction.outage" approved="yes">
+        <source>Report outage from the control system</source>
+        <target>Störung aus der Leitstelle übernehmen</target>
+      </trans-unit>
+      <trans-unit id="webhook.outage" approved="yes">
+        <source>Outage published, changed or resolved</source>
+        <target>Störung veröffentlicht, geändert oder behoben</target>
+      </trans-unit>
+      <trans-unit id="widget.outages.title" approved="yes">
+        <source>Current outages</source>
+        <target>Aktuelle Störungen</target>
+      </trans-unit>
+      <trans-unit id="widget.outages.description" approved="yes">
+        <source>Outages that are not resolved yet</source>
+        <target>Noch nicht behobene Störungen</target>
+      </trans-unit>
+      <trans-unit id="widget.outages.empty" approved="yes">
+        <source>No current outages.</source>
+        <target>Keine aktuellen Störungen.</target>
+      </trans-unit>
+      <trans-unit id="widget.outages.commodity" approved="yes">
+        <source>Only this utility</source>
+        <target>Nur diese Sparte</target>
+      </trans-unit>
+      <trans-unit id="widget.outages.commodity.all" approved="yes">
+        <source>All</source>
+        <target>Alle</target>
+      </trans-unit>
+      <trans-unit id="task.maintain" approved="yes">
+        <source>Falkensund: service maintenance</source>
+        <target>Falkensund: Service-Wartung</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

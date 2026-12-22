@@ -1,0 +1,23 @@
+tt_content.fs_article_teaser =< lib.fsContentElement
+tt_content.fs_article_teaser.fields.content.dataProcessing.20 = fs-latest-articles
+tt_content.fs_article_teaser.fields.content.dataProcessing.20.as = content
+
+tt_content.fsmagazine_list =< lib.fsPlugin
+tt_content.fsmagazine_list.fields.content.fields.data {
+    extensionName = FsMagazine
+    pluginName = List
+}
+plugin.tx_fsmagazine_list.settings.itemsPerPage = {$falkensund.magazine.itemsPerPage}
+
+# An article automatically disappears from and appears in caches via FrontendCache::expireAt
+fsFeed = PAGE
+fsFeed {
+    typeNum = 1766391100
+    config {
+        disableAllHeaderCode = 1
+        additionalHeaders.10.header = Content-Type: application/rss+xml; charset=utf-8
+        admPanel = 0
+    }
+    10 = USER
+    10.userFunc = Falkensund\FsMagazine\Feed\RssFeed->render
+}

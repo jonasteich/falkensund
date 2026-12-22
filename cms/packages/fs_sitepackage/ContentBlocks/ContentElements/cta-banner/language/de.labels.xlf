@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Call to action</source>
+        <target>Handlungsaufruf</target>
+      </trans-unit>
+      <trans-unit id="description" approved="yes">
+        <source>Highlighted call to action, can be time-controlled</source>
+        <target>Hervorgehobener Aufruf, zeitsteuerbar</target>
+      </trans-unit>
+      <trans-unit id="text.label" approved="yes">
+        <source>Text</source>
+        <target>Text</target>
+      </trans-unit>
+      <trans-unit id="cta_label.label" approved="yes">
+        <source>Button label</source>
+        <target>Button-Text</target>
+      </trans-unit>
+      <trans-unit id="cta_link.label" approved="yes">
+        <source>Button target</source>
+        <target>Button-Ziel</target>
+      </trans-unit>
+      <trans-unit id="cta2_label.label" approved="yes">
+        <source>Second button label</source>
+        <target>Zweiter Button-Text</target>
+      </trans-unit>
+      <trans-unit id="cta2_link.label" approved="yes">
+        <source>Second button target</source>
+        <target>Zweites Button-Ziel</target>
+      </trans-unit>
+      <trans-unit id="tone.label" approved="yes">
+        <source>Colour</source>
+        <target>Farbe</target>
+      </trans-unit>
+      <trans-unit id="tone.items.petrol.label" approved="yes">
+        <source>Petrol</source>
+        <target>Petrol</target>
+      </trans-unit>
+      <trans-unit id="tone.items.signal.label" approved="yes">
+        <source>Signal yellow</source>
+        <target>Signalgelb</target>
+      </trans-unit>
+      <trans-unit id="tone.items.light.label" approved="yes">
+        <source>Light</source>
+        <target>Hell</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

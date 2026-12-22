@@ -1,0 +1,24 @@
+sys_redirect:
+  1: {source_host: falkensund-cms.localhost, source_path: /strom, target: 't3://page?uid=11', target_statuscode: 301, description: Kurzadresse auf Plakaten}
+  2: {source_host: falkensund-cms.localhost, source_path: '#^/news/(.*)$#', is_regexp: 1, target: 'http://falkensund.localhost/magazin/$1', target_statuscode: 301, description: Alte Website}
+  3: {source_host: falkensund-cms.localhost, source_path: /aktion, target: 't3://page?uid=60', target_statuscode: 307, endtime: '@-2 days', description: Abgelaufene Weiterleitung}
+sys_reaction:
+  1:
+    name: Leitwarte meldet Störung
+    reaction_type: fs-report-outage
+    identifier: 6d1f3f0e-5a52-4bb4-9f0a-0a6fd1f0c001
+    impersonate_user: 12
+    storage_pid: 202
+tx_scheduler_task:
+  1: {tasktype: 'fs:events:maintain', description: Veranstaltungen aufräumen, execution_details: {start: '2026-01-01T00:00:00', frequency: '*/15 * * * *', runningType: 2}}
+  2: {tasktype: 'fs:service:maintain', description: Newsletter und Störungen aufräumen, execution_details: {start: '2026-01-01T00:00:00', frequency: '0 3 * * *', runningType: 2}}
+  3: {tasktype: 'fs:search:index', description: Suchindex abarbeiten, execution_details: {start: '2026-01-01T00:00:00', frequency: '*/5 * * * *', runningType: 2}}
+sys_webhook:
+  1:
+    webhook_type: falkensund/outage-changed
+    name: Website live aktualisieren
+    identifier: 0b8f0c4e-3d5a-4c8e-9a51-7f1d6f6d0a01
+    url: 'http://127.0.0.1:3000/hooks/outage'
+    method: POST
+    verify_ssl: 0
+    additional_headers: '[]'

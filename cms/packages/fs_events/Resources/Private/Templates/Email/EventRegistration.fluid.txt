@@ -1,0 +1,13 @@
+<f:layout name="Falkensund" />
+<f:section name="Main">{headline -> f:format.raw()}
+
+{greeting -> f:format.raw()}
+
+{text -> f:format.raw()}
+
+{event.title -> f:format.raw()}
+{timeLabel}: <f:format.date format="d.m.Y, H:i">@{event.starts_at}</f:format.date>
+{seatsLabel}: {registration.seats}
+<f:if condition="{actionUrl} && {action}">
+{action}: {actionUrl -> f:format.raw()}
+</f:if></f:section>

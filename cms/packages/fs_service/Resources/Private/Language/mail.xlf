@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="mail.xlf">
+    <header/>
+    <body>
+      <trans-unit id="confirm.subject">
+        <source>Please confirm your subscription</source>
+      </trans-unit>
+      <trans-unit id="confirm.text">
+        <source>Someone, hopefully you, wants to receive our newsletter at this address. Please confirm within 7 days. Without confirmation we delete the address.</source>
+      </trans-unit>
+      <trans-unit id="confirm.action">
+        <source>Confirm subscription</source>
+      </trans-unit>
+      <trans-unit id="active.subject">
+        <source>You are already subscribed</source>
+      </trans-unit>
+      <trans-unit id="active.text">
+        <source>This address already receives our newsletter. We have not changed your topics. Use the link to unsubscribe.</source>
+      </trans-unit>
+      <trans-unit id="active.action">
+        <source>Manage subscription</source>
+      </trans-unit>
+      <trans-unit id="greeting">
+        <source>Hello,</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

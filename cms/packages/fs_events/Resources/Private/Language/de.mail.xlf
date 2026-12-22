@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="mail.xlf">
+    <header/>
+    <body>
+      <trans-unit id="greeting" approved="yes">
+        <source>Hello %s %s,</source>
+        <target>Guten Tag %s %s,</target>
+      </trans-unit>
+      <trans-unit id="seats" approved="yes">
+        <source>Seats</source>
+        <target>Plätze</target>
+      </trans-unit>
+      <trans-unit id="time" approved="yes">
+        <source>Start</source>
+        <target>Beginn</target>
+      </trans-unit>
+      <trans-unit id="confirm.subject" approved="yes">
+        <source>Please confirm: %s</source>
+        <target>Bitte bestätigen: %s</target>
+      </trans-unit>
+      <trans-unit id="confirm.text" approved="yes">
+        <source>Please confirm your registration within 24 hours. Until then we hold your seats.</source>
+        <target>Bitte bestätigen Sie Ihre Anmeldung innerhalb von 24 Stunden. So lange halten wir Ihre Plätze frei.</target>
+      </trans-unit>
+      <trans-unit id="confirm.action" approved="yes">
+        <source>Confirm registration</source>
+        <target>Anmeldung bestätigen</target>
+      </trans-unit>
+      <trans-unit id="confirmed.subject" approved="yes">
+        <source>Registered: %s</source>
+        <target>Angemeldet: %s</target>
+      </trans-unit>
+      <trans-unit id="confirmed.text" approved="yes">
+        <source>Your seats are booked. If you cannot come, please cancel so that others can take your place.</source>
+        <target>Ihre Plätze sind gebucht. Wenn Sie nicht kommen können, stornieren Sie bitte, damit andere nachrücken.</target>
+      </trans-unit>
+      <trans-unit id="confirmed.action" approved="yes">
+        <source>Manage registration</source>
+        <target>Anmeldung verwalten</target>
+      </trans-unit>
+      <trans-unit id="waitlisted.subject" approved="yes">
+        <source>Waiting list: %s</source>
+        <target>Warteliste: %s</target>
+      </trans-unit>
+      <trans-unit id="waitlisted.text" approved="yes">
+        <source>The event is fully booked. You are on the waiting list and we will write to you as soon as seats become available.</source>
+        <target>Die Veranstaltung ist ausgebucht. Sie stehen auf der Warteliste. Wir schreiben Ihnen, sobald Plätze frei werden.</target>
+      </trans-unit>
+      <trans-unit id="waitlisted.action" approved="yes">
+        <source>Manage registration</source>
+        <target>Anmeldung verwalten</target>
+      </trans-unit>
+      <trans-unit id="promoted.subject" approved="yes">
+        <source>You are in: %s</source>
+        <target>Sie sind dabei: %s</target>
+      </trans-unit>
+      <trans-unit id="promoted.text" approved="yes">
+        <source>Seats have become available and are now booked for you.</source>
+        <target>Es sind Plätze frei geworden. Sie sind jetzt fest für Sie gebucht.</target>
+      </trans-unit>
+      <trans-unit id="promoted.action" approved="yes">
+        <source>Manage registration</source>
+        <target>Anmeldung verwalten</target>
+      </trans-unit>
+      <trans-unit id="cancelled.subject" approved="yes">
+        <source>Registration cancelled: %s</source>
+        <target>Anmeldung storniert: %s</target>
+      </trans-unit>
+      <trans-unit id="cancelled.text" approved="yes">
+        <source>Your registration has been cancelled.</source>
+        <target>Ihre Anmeldung wurde storniert.</target>
+      </trans-unit>
+      <trans-unit id="cancelled.action" approved="yes">
+        <source></source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="duplicate.subject" approved="yes">
+        <source>Already registered: %s</source>
+        <target>Sie sind schon angemeldet: %s</target>
+      </trans-unit>
+      <trans-unit id="duplicate.text" approved="yes">
+        <source>Someone tried to register again with this address. Your existing registration remains unchanged.</source>
+        <target>Mit dieser Adresse wurde noch einmal eine Anmeldung abgeschickt. Ihre bestehende Anmeldung bleibt unverändert.</target>
+      </trans-unit>
+      <trans-unit id="duplicate.action" approved="yes">
+        <source>Manage registration</source>
+        <target>Anmeldung verwalten</target>
+      </trans-unit>
+      <trans-unit id="reminder.subject" approved="yes">
+        <source>Soon: %s</source>
+        <target>Bald ist es so weit: %s</target>
+      </trans-unit>
+      <trans-unit id="reminder.text" approved="yes">
+        <source>We look forward to seeing you. If you cannot come, please cancel.</source>
+        <target>Wir freuen uns auf Sie. Wenn Sie nicht kommen können, stornieren Sie bitte.</target>
+      </trans-unit>
+      <trans-unit id="reminder.action" approved="yes">
+        <source>Manage registration</source>
+        <target>Anmeldung verwalten</target>
+      </trans-unit>
+      <trans-unit id="event-cancelled.subject" approved="yes">
+        <source>Cancelled: %s</source>
+        <target>Abgesagt: %s</target>
+      </trans-unit>
+      <trans-unit id="event-cancelled.text" approved="yes">
+        <source>Unfortunately the event has been cancelled. You do not have to do anything.</source>
+        <target>Die Veranstaltung fällt leider aus. Sie müssen nichts weiter tun.</target>
+      </trans-unit>
+      <trans-unit id="event-cancelled.action" approved="yes">
+        <source></source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

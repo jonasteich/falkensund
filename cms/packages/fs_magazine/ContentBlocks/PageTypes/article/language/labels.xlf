@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Article</source>
+      </trans-unit>
+      <trans-unit id="article_type.label">
+        <source>Article type</source>
+      </trans-unit>
+      <trans-unit id="article_type.items.news.label">
+        <source>News</source>
+      </trans-unit>
+      <trans-unit id="article_type.items.press.label">
+        <source>Press release</source>
+      </trans-unit>
+      <trans-unit id="article_type.items.story.label">
+        <source>Story</source>
+      </trans-unit>
+      <trans-unit id="published_at.label">
+        <source>Publication date</source>
+      </trans-unit>
+      <trans-unit id="author.label">
+        <source>Author</source>
+      </trans-unit>
+      <trans-unit id="featured.label">
+        <source>Featured</source>
+      </trans-unit>
+      <trans-unit id="related.label">
+        <source>Related articles</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

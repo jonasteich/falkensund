@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="messages.xlf">
+    <header/>
+    <body>
+      <trans-unit id="group.modules">
+        <source>Falkensund modules</source>
+      </trans-unit>
+      <trans-unit id="group.container">
+        <source>Layout containers</source>
+      </trans-unit>
+      <trans-unit id="group.pagetypes">
+        <source>Falkensund page types</source>
+      </trans-unit>
+      <trans-unit id="container.fs_columns_2">
+        <source>Two columns</source>
+      </trans-unit>
+      <trans-unit id="container.fs_columns_2.description">
+        <source>Two equal columns</source>
+      </trans-unit>
+      <trans-unit id="container.fs_columns_3">
+        <source>Three columns</source>
+      </trans-unit>
+      <trans-unit id="container.fs_columns_3.description">
+        <source>Three equal columns</source>
+      </trans-unit>
+      <trans-unit id="container.fs_section">
+        <source>Coloured section</source>
+      </trans-unit>
+      <trans-unit id="container.fs_section.description">
+        <source>Groups elements on a coloured background</source>
+      </trans-unit>
+      <trans-unit id="container.column.left">
+        <source>Left</source>
+      </trans-unit>
+      <trans-unit id="container.column.center">
+        <source>Center</source>
+      </trans-unit>
+      <trans-unit id="container.column.right">
+        <source>Right</source>
+      </trans-unit>
+      <trans-unit id="container.column.content">
+        <source>Content</source>
+      </trans-unit>
+      <trans-unit id="layout.default">
+        <source>Standard page</source>
+      </trans-unit>
+      <trans-unit id="layout.landing">
+        <source>Landing page</source>
+      </trans-unit>
+      <trans-unit id="layout.sidebar">
+        <source>Page with sidebar</source>
+      </trans-unit>
+      <trans-unit id="layout.article">
+        <source>Article</source>
+      </trans-unit>
+      <trans-unit id="layout.campaign">
+        <source>Campaign</source>
+      </trans-unit>
+      <trans-unit id="layout.portal">
+        <source>Customer portal</source>
+      </trans-unit>
+      <trans-unit id="column.stage">
+        <source>Stage</source>
+      </trans-unit>
+      <trans-unit id="column.main">
+        <source>Content</source>
+      </trans-unit>
+      <trans-unit id="column.sidebar">
+        <source>Sidebar</source>
+      </trans-unit>
+      <trans-unit id="column.closing">
+        <source>Closing call to action</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

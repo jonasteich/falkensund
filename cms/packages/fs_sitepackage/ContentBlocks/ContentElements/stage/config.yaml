@@ -1,0 +1,45 @@
+name: falkensund/stage
+typeName: fs_stage
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: eyebrow
+    type: Text
+    max: 80
+  - identifier: text
+    type: Textarea
+    enableRichtext: true
+    richtextConfiguration: 'fs_minimal'
+  - identifier: image
+    type: File
+    allowed: 'common-image-types'
+    relationship: 'oneToOne'
+  - identifier: cta_label
+    type: Text
+    max: 60
+  - identifier: cta_link
+    type: Link
+    nullable: true
+  - identifier: cta2_label
+    type: Text
+    max: 60
+  - identifier: cta2_link
+    type: Link
+    nullable: true
+  - identifier: variant
+    type: Select
+    renderType: 'selectSingle'
+    default: 'split'
+    items:
+      - value: 'split'
+      - value: 'full'
+      - value: 'compact'
+  - identifier: show_outages
+    type: Checkbox
+    renderType: 'checkboxToggle'
+    default: 0

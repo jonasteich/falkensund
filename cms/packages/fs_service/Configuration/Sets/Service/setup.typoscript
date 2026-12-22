@@ -1,0 +1,7 @@
+plugin.tx_fsservice.persistence.storagePid = {$falkensund.service.storagePid}
+
+tt_content.fsservice_portal =< lib.fsPlugin
+tt_content.fsservice_portal.fields.content.fields.data {
+    extensionName = FsService
+    pluginName = Portal
+}

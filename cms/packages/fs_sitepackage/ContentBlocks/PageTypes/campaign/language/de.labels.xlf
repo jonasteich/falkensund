@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Campaign</source>
+        <target>Kampagne</target>
+      </trans-unit>
+      <trans-unit id="theme.label" approved="yes">
+        <source>Campaign theme</source>
+        <target>Kampagnen-Design</target>
+      </trans-unit>
+      <trans-unit id="theme.items.sun.label" approved="yes">
+        <source>Sun</source>
+        <target>Sonne</target>
+      </trans-unit>
+      <trans-unit id="theme.items.tide.label" approved="yes">
+        <source>Tide</source>
+        <target>Flut</target>
+      </trans-unit>
+      <trans-unit id="theme.items.night.label" approved="yes">
+        <source>Night</source>
+        <target>Nacht</target>
+      </trans-unit>
+      <trans-unit id="claim.label" approved="yes">
+        <source>Claim</source>
+        <target>Claim</target>
+      </trans-unit>
+      <trans-unit id="campaign_end.label" approved="yes">
+        <source>End of campaign</source>
+        <target>Ende der Kampagne</target>
+      </trans-unit>
+      <trans-unit id="hashtag.label" approved="yes">
+        <source>Hashtag</source>
+        <target>Hashtag</target>
+      </trans-unit>
+      <trans-unit id="goal_target.label" approved="yes">
+        <source>Goal: target value</source>
+        <target>Ziel: Sollwert</target>
+      </trans-unit>
+      <trans-unit id="goal_current.label" approved="yes">
+        <source>Goal: current value</source>
+        <target>Ziel: Istwert</target>
+      </trans-unit>
+      <trans-unit id="goal_unit.label" approved="yes">
+        <source>Goal: unit</source>
+        <target>Ziel: Einheit</target>
+      </trans-unit>
+      <trans-unit id="ended_text.label" approved="yes">
+        <source>Text after the campaign</source>
+        <target>Text nach Kampagnenende</target>
+      </trans-unit>
+      <trans-unit id="successor.label" approved="yes">
+        <source>Successor page after end</source>
+        <target>Nachfolgeseite nach Ende</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

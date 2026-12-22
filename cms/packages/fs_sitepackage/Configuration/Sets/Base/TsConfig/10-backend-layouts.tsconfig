@@ -1,0 +1,178 @@
+mod.web_layout.BackendLayouts {
+    default {
+        title = fs_sitepackage.messages:layout.default
+        config.backend_layout {
+            colCount = 1
+            rowCount = 2
+            rows {
+                1.columns {
+                    1 {
+                        identifier = stage
+                        name = fs_sitepackage.messages:column.stage
+                        colPos = 1
+                        colspan = 1
+                        allowedContentTypes = fs_stage
+                    }
+                }
+                2.columns {
+                    1 {
+                        identifier = main
+                        name = fs_sitepackage.messages:column.main
+                        colPos = 0
+                        colspan = 1
+                        disallowedContentTypes = fs_stage
+                    }
+                }
+            }
+        }
+    }
+    landing {
+        title = fs_sitepackage.messages:layout.landing
+        config.backend_layout {
+            colCount = 1
+            rowCount = 3
+            rows {
+                1.columns {
+                    1 {
+                        identifier = stage
+                        name = fs_sitepackage.messages:column.stage
+                        colPos = 1
+                        colspan = 1
+                        allowedContentTypes = fs_stage
+                    }
+                }
+                2.columns {
+                    1 {
+                        identifier = main
+                        name = fs_sitepackage.messages:column.main
+                        colPos = 0
+                        colspan = 1
+                        disallowedContentTypes = fs_stage
+                    }
+                }
+                3.columns {
+                    1 {
+                        identifier = closing
+                        name = fs_sitepackage.messages:column.closing
+                        colPos = 3
+                        colspan = 1
+                        allowedContentTypes = fs_cta_banner,fs_newsletter
+                    }
+                }
+            }
+        }
+    }
+    sidebar {
+        title = fs_sitepackage.messages:layout.sidebar
+        config.backend_layout {
+            colCount = 3
+            rowCount = 2
+            rows {
+                1.columns {
+                    1 {
+                        identifier = stage
+                        name = fs_sitepackage.messages:column.stage
+                        colPos = 1
+                        colspan = 3
+                        allowedContentTypes = fs_stage
+                    }
+                }
+                2.columns {
+                    1 {
+                        identifier = main
+                        name = fs_sitepackage.messages:column.main
+                        colPos = 0
+                        colspan = 2
+                        disallowedContentTypes = fs_stage
+                    }
+                    2 {
+                        identifier = sidebar
+                        name = fs_sitepackage.messages:column.sidebar
+                        colPos = 2
+                        colspan = 1
+                        allowedContentTypes = text,textmedia,fs_contact,fs_downloads,fs_notice,fs_locations,fs_newsletter,fs_cta_banner,fs_outage_ticker,shortcut,menu_section,menu_related_pages,fs_article_teaser,fsevents_teaser
+                    }
+                }
+            }
+        }
+    }
+    article {
+        title = fs_sitepackage.messages:layout.article
+        config.backend_layout {
+            colCount = 3
+            rowCount = 1
+            rows {
+                1.columns {
+                    1 {
+                        identifier = main
+                        name = fs_sitepackage.messages:column.main
+                        colPos = 0
+                        colspan = 2
+                        allowedContentTypes = header,text,textmedia,table,fs_quote,fs_gallery,fs_video,fs_key_figures,fs_chart,fs_timeline,fs_downloads,fs_notice,shortcut
+                    }
+                    2 {
+                        identifier = sidebar
+                        name = fs_sitepackage.messages:column.sidebar
+                        colPos = 2
+                        colspan = 1
+                        allowedContentTypes = text,textmedia,fs_contact,fs_downloads,fs_notice,fs_locations,fs_newsletter,fs_cta_banner,fs_outage_ticker,shortcut,menu_section,menu_related_pages,fs_article_teaser,fsevents_teaser
+                    }
+                }
+            }
+        }
+    }
+    campaign {
+        title = fs_sitepackage.messages:layout.campaign
+        config.backend_layout {
+            colCount = 1
+            rowCount = 3
+            rows {
+                1.columns {
+                    1 {
+                        identifier = stage
+                        name = fs_sitepackage.messages:column.stage
+                        colPos = 1
+                        colspan = 1
+                        allowedContentTypes = fs_stage
+                    }
+                }
+                2.columns {
+                    1 {
+                        identifier = main
+                        name = fs_sitepackage.messages:column.main
+                        colPos = 0
+                        colspan = 1
+                        disallowedContentTypes = fs_stage,table,html
+                    }
+                }
+                3.columns {
+                    1 {
+                        identifier = closing
+                        name = fs_sitepackage.messages:column.closing
+                        colPos = 3
+                        colspan = 1
+                        allowedContentTypes = fs_cta_banner,fs_countdown,form_formframework,fs_newsletter
+                    }
+                }
+            }
+        }
+    }
+    portal {
+        title = fs_sitepackage.messages:layout.portal
+        config.backend_layout {
+            colCount = 1
+            rowCount = 1
+            rows {
+                1.columns {
+                    1 {
+                        identifier = main
+                        name = fs_sitepackage.messages:column.main
+                        colPos = 0
+                        colspan = 1
+                        allowedContentTypes = text,fs_notice,felogin_login,fsservice_portal,fs_contact,fs_accordion
+                    }
+                }
+            }
+        }
+    }
+}

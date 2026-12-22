@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Key figures</source>
+        <target>Kennzahlen</target>
+      </trans-unit>
+      <trans-unit id="description" approved="yes">
+        <source>Up to six figures with unit</source>
+        <target>Bis zu sechs Zahlen mit Einheit</target>
+      </trans-unit>
+      <trans-unit id="figures.label" approved="yes">
+        <source>Figures</source>
+        <target>Zahlen</target>
+      </trans-unit>
+      <trans-unit id="figures.value.label" approved="yes">
+        <source>Value</source>
+        <target>Wert</target>
+      </trans-unit>
+      <trans-unit id="figures.unit.label" approved="yes">
+        <source>Unit</source>
+        <target>Einheit</target>
+      </trans-unit>
+      <trans-unit id="figures.label.label" approved="yes">
+        <source>Label</source>
+        <target>Bezeichnung</target>
+      </trans-unit>
+      <trans-unit id="figures.trend.label" approved="yes">
+        <source>Trend</source>
+        <target>Trend</target>
+      </trans-unit>
+      <trans-unit id="figures.trend.items.none.label" approved="yes">
+        <source>None</source>
+        <target>Keiner</target>
+      </trans-unit>
+      <trans-unit id="figures.trend.items.up.label" approved="yes">
+        <source>Rising</source>
+        <target>Steigend</target>
+      </trans-unit>
+      <trans-unit id="figures.trend.items.down.label" approved="yes">
+        <source>Falling</source>
+        <target>Fallend</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

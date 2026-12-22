@@ -1,0 +1,36 @@
+name: falkensund/article-teaser
+typeName: fs_article_teaser
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: mode
+    type: Select
+    renderType: 'selectSingle'
+    default: 'latest'
+    items:
+      - value: 'latest'
+      - value: 'manual'
+  - identifier: limit
+    type: Number
+    default: 3
+    range:
+      lower: 1
+      upper: 12
+  - identifier: topic
+    type: Category
+    relationship: 'manyToMany'
+  - identifier: articles
+    type: Relation
+    allowed: 'pages'
+    maxitems: 12
+  - identifier: cta_label
+    type: Text
+    max: 60
+  - identifier: cta_link
+    type: Link
+    nullable: true

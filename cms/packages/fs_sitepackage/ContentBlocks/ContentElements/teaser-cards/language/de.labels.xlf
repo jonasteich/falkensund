@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Teaser cards</source>
+        <target>Teaser-Karten</target>
+      </trans-unit>
+      <trans-unit id="description" approved="yes">
+        <source>Grid of linked cards</source>
+        <target>Raster aus verlinkten Karten</target>
+      </trans-unit>
+      <trans-unit id="intro.label" approved="yes">
+        <source>Introduction</source>
+        <target>Einleitung</target>
+      </trans-unit>
+      <trans-unit id="columns.label" approved="yes">
+        <source>Columns</source>
+        <target>Spalten</target>
+      </trans-unit>
+      <trans-unit id="columns.items.2.label" approved="yes">
+        <source>2</source>
+        <target>2</target>
+      </trans-unit>
+      <trans-unit id="columns.items.3.label" approved="yes">
+        <source>3</source>
+        <target>3</target>
+      </trans-unit>
+      <trans-unit id="columns.items.4.label" approved="yes">
+        <source>4</source>
+        <target>4</target>
+      </trans-unit>
+      <trans-unit id="cards.label" approved="yes">
+        <source>Cards</source>
+        <target>Karten</target>
+      </trans-unit>
+      <trans-unit id="cards.title.label" approved="yes">
+        <source>Title</source>
+        <target>Titel</target>
+      </trans-unit>
+      <trans-unit id="cards.text.label" approved="yes">
+        <source>Text</source>
+        <target>Text</target>
+      </trans-unit>
+      <trans-unit id="cards.icon.label" approved="yes">
+        <source>Icon</source>
+        <target>Symbol</target>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.none.label" approved="yes">
+        <source>None</source>
+        <target>Keins</target>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.power.label" approved="yes">
+        <source>Power</source>
+        <target>Strom</target>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.gas.label" approved="yes">
+        <source>Gas</source>
+        <target>Gas</target>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.water.label" approved="yes">
+        <source>Water</source>
+        <target>Wasser</target>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.heat.label" approved="yes">
+        <source>Heat</source>
+        <target>Wärme</target>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.solar.label" approved="yes">
+        <source>Solar</source>
+        <target>Solar</target>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.mobility.label" approved="yes">
+        <source>Mobility</source>
+        <target>Mobilität</target>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.fiber.label" approved="yes">
+        <source>Fibre</source>
+        <target>Glasfaser</target>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.pool.label" approved="yes">
+        <source>Pool</source>
+        <target>Schwimmbad</target>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.service.label" approved="yes">
+        <source>Service</source>
+        <target>Service</target>
+      </trans-unit>
+      <trans-unit id="cards.image.label" approved="yes">
+        <source>Image</source>
+        <target>Bild</target>
+      </trans-unit>
+      <trans-unit id="cards.badge.label" approved="yes">
+        <source>Badge</source>
+        <target>Hinweis</target>
+      </trans-unit>
+      <trans-unit id="cards.link.label" approved="yes">
+        <source>Link</source>
+        <target>Link</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

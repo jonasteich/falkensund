@@ -1,0 +1,9 @@
+name: falkensund/forms
+label: 'Falkensund: Formulare'
+priority: 200
+
+persistenceManager:
+  allowedExtensionPaths:
+    1766391: 'EXT:fs_sitepackage/Resources/Private/Forms/'
+  allowSaveToExtensionPaths: false
+  allowDeleteFromExtensionPaths: false

@@ -1,0 +1,43 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" xmlns:be="http://typo3.org/ns/TYPO3/CMS/Backend/ViewHelpers" xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Module" />
+<f:section name="Content">
+    <h1><f:translate key="fs_service.module:title" /></h1>
+    <h2><f:translate key="fs_service.module:current" /></h2>
+    <f:if condition="{current}">
+        <f:then>
+            <f:for each="{current}" as="outage">
+                <div class="card card-size-fixed-small" style="max-width:52rem;margin-bottom:1rem">
+                    <div class="card-header">
+                        <div class="card-header-body">
+                            <h3 class="card-title">{outage.title}</h3>
+                            <span class="card-subtitle">
+                                <f:translate key="fs_service.messages:commodity.{outage.commodity}" /> ·
+                                <f:translate key="fs_service.messages:outage.state.{outage.state}" /> ·
+                                <f:translate key="fs_service.module:{f:if(condition: '{outage.starts_at} > {now}', then: 'from', else: 'since')}" /> <f:format.date format="d.m.Y H:i">@{outage.starts_at}</f:format.date>
+                                <f:if condition="{outage.expected_end} && {outage.expected_end} < {now}"><span class="badge badge-danger"><f:translate key="fs_service.module:overdue" /></span></f:if>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <form method="post" action="{f:be.uri(route: 'fs_service_outages.update')}">
+                            <input type="hidden" name="outage" value="{outage.uid}">
+                            <div class="input-group">
+                                <input class="form-control" name="message" maxlength="500" placeholder="{f:translate(key: 'fs_service.module:update_placeholder')}" aria-label="{f:translate(key: 'fs_service.module:update_placeholder')}">
+                                <button class="btn btn-default"><f:translate key="fs_service.module:post" /></button>
+                                <f:if condition="{outage.state} == 'reported'"><button class="btn btn-default" name="state" value="working"><f:translate key="fs_service.module:start_work" /></button></f:if>
+                                <button class="btn btn-primary" name="state" value="resolved"><f:translate key="fs_service.module:resolve" /></button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="card-footer"><be:link.editRecord table="tx_fsservice_outage" uid="{outage.uid}" returnUrl="{returnUrl}" class="btn btn-default btn-sm"><core:icon identifier="actions-open" /> <f:translate key="fs_service.module:edit" /></be:link.editRecord></div>
+                </div>
+            </f:for>
+        </f:then>
+        <f:else><f:be.infobox state="{f:constant(name: 'TYPO3\CMS\Core\Type\ContextualFeedbackSeverity::OK')}" title="{f:translate(key: 'fs_service.module:empty')}" /></f:else>
+    </f:if>
+    <f:if condition="{resolved}">
+        <h2><f:translate key="fs_service.module:recent" /></h2>
+        <ul><f:for each="{resolved}" as="outage"><li>{outage.title} – <f:format.date format="d.m.Y H:i">@{outage.resolved_at}</f:format.date></li></f:for></ul>
+    </f:if>
+</f:section>
+</html>

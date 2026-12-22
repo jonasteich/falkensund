@@ -1,0 +1,16 @@
+{
+  "name": "falkensund/fs-search",
+  "description": "Falkensund: full text search (Apache Solr) for a JSON frontend",
+  "type": "typo3-cms-extension",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": "^8.4",
+    "falkensund/fs-core": "*",
+    "apache-solr-for-typo3/solr": "^14.0",
+    "typo3/cms-core": "^14.3",
+    "typo3/cms-frontend": "^14.3"
+  },
+  "autoload": {"psr-4": {"Falkensund\\FsSearch\\": "Classes/"}},
+  "autoload-dev": {"psr-4": {"Falkensund\\FsSearch\\Tests\\": "Tests/"}},
+  "extra": {"typo3/cms": {"extension-key": "fs_search"}}
+}

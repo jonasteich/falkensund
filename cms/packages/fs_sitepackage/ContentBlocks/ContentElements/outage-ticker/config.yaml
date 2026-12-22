@@ -1,0 +1,25 @@
+name: falkensund/outage-ticker
+typeName: fs_outage_ticker
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: commodity
+    type: Select
+    renderType: 'selectSingle'
+    default: 'all'
+    items:
+      - value: 'all'
+      - value: 'power'
+      - value: 'gas'
+      - value: 'water'
+      - value: 'heat'
+      - value: 'fiber'
+  - identifier: show_planned
+    type: Checkbox
+    renderType: 'checkboxToggle'
+    default: 1

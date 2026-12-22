@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="module.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Outage centre</source>
+      </trans-unit>
+      <trans-unit id="short_description">
+        <source>Report and resolve outages</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Current outages at a glance. Changes are live immediately, independent of workspaces.</source>
+      </trans-unit>
+      <trans-unit id="create">
+        <source>Report outage</source>
+      </trans-unit>
+      <trans-unit id="resolve">
+        <source>Mark as resolved</source>
+      </trans-unit>
+      <trans-unit id="start_work">
+        <source>Repair started</source>
+      </trans-unit>
+      <trans-unit id="post">
+        <source>Post update</source>
+      </trans-unit>
+      <trans-unit id="update_placeholder">
+        <source>What is new?</source>
+      </trans-unit>
+      <trans-unit id="edit">
+        <source>Edit</source>
+      </trans-unit>
+      <trans-unit id="empty">
+        <source>No current outages.</source>
+      </trans-unit>
+      <trans-unit id="saved">
+        <source>Saved. The change is public now.</source>
+      </trans-unit>
+      <trans-unit id="failed">
+        <source>The change could not be saved.</source>
+      </trans-unit>
+      <trans-unit id="recent">
+        <source>Resolved in the last 7 days</source>
+      </trans-unit>
+      <trans-unit id="current">
+        <source>Current</source>
+      </trans-unit>
+      <trans-unit id="from">
+        <source>From</source>
+      </trans-unit>
+      <trans-unit id="since">
+        <source>Since</source>
+      </trans-unit>
+      <trans-unit id="overdue">
+        <source>overdue</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

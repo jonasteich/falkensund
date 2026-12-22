@@ -1,0 +1,241 @@
+import { expect, test } from '@playwright/test'
+import { accounts, clearMails, edit, mailTo, sql } from '../../lib/cms.ts'
+
+const customer = accounts.frontend['1']!
+const day = (offset: number) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin' }).format(new Date(Date.now() + offset * 86_400_000))
+
+test('menu works with the keyboard and closes with Escape', async ({ page }) => {
+  await page.goto('/')
+  const button = page.getByRole('button', { name: 'Energie', exact: true })
+  await button.focus()
+  await page.keyboard.press('Enter')
+  await expect(button).toHaveAttribute('aria-expanded', 'true')
+  await page.keyboard.press('Tab')
+  await page.keyboard.press('Tab')
+  await expect(page.getByRole('navigation', { name: 'Hauptmenü' }).getByRole('link', { name: 'Strom', exact: true })).toBeFocused()
+  await page.keyboard.press('Escape')
+  await expect(button).toHaveAttribute('aria-expanded', 'false')
+  await expect(button).toBeFocused()
+})
+
+test('language switch keeps the page, falls back to the home page without translation', async ({ page }) => {
+  await page.goto('/energie/strom')
+  await page.getByRole('navigation', { name: 'Sprache' }).getByRole('link', { name: 'English' }).click()
+  await expect(page).toHaveURL(/\/en\/energy\/power$/)
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en')
+  await expect(page.getByRole('button', { name: 'Energy', exact: true })).toBeVisible()
+  await page.goto('/magazin/neue-azubis')
+  await page.getByRole('navigation', { name: 'Sprache' }).getByRole('link', { name: 'English' }).click()
+  await expect(page).toHaveURL(/\/en\/?$/)
+})
+
+test('phone: menu button, links of the first row are inside', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 740 })
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Menü' }).click()
+  await page.getByRole('link', { name: 'Kontakt' }).click()
+  await expect(page).toHaveURL(/\/service\/kontakt$/)
+  await expect(page.getByRole('button', { name: 'Menü' })).toHaveAttribute('aria-expanded', 'false')
+})
+
+test('event: errors, registration, confirmation by mail, second click, cancellation', async ({ page, request }) => {
+  await clearMails(request)
+  await page.goto('/veranstaltungen')
+  await page.getByRole('link', { name: 'Wärmepumpe im Altbau – geht das?' }).click()
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Wärmepumpe im Altbau – geht das?')
+  await expect(page.getByRole('navigation', { name: 'Sie sind hier' })).toContainText('Wärmepumpe im Altbau')
+  const form = page.locator('#registration')
+  await form.getByRole('button', { name: 'Platz reservieren' }).click()
+  await expect(form.getByRole('alert')).toBeFocused()
+  await expect(form.getByLabel('Vorname')).toHaveAttribute('aria-invalid', 'true')
+
+  await form.getByLabel('Vorname').fill('Ute')
+  await form.getByLabel('Nachname').fill('Browser')
+  await form.getByLabel('E-Mail').fill('ute@test.example')
+  await form.getByLabel(/einverstanden/).check()
+  await form.getByRole('button', { name: 'Platz reservieren' }).click()
+  await expect(form.getByRole('status')).toContainText('Schauen Sie in Ihr Postfach')
+
+  const mail = await mailTo(request, 'ute@test.example', /./)
+  const link = /https:\/\/falkensund\.localhost\/\S+#\S+/.exec(mail.text)![0]
+  const sent: string[] = []
+  page.on('request', (item) => sent.push(item.url()))
+  await page.goto(link)
+  // Opening the link changes nothing: mail scanners open links, too.
+  await expect(page.getByText('Noch nicht bestätigt')).toBeVisible()
+  await page.getByRole('button', { name: 'Anmeldung bestätigen' }).click()
+  await expect(page.getByText('Ihr Platz ist sicher')).toBeVisible()
+  await page.reload()
+  await expect(page.getByText('Ihr Platz ist sicher')).toBeVisible()
+  await page.getByRole('button', { name: 'Anmeldung stornieren' }).click()
+  await expect(page.getByText('Storniert')).toBeVisible()
+  // The address of the page itself never carries the token
+  const token = link.split('#')[1]!
+  expect(sent.filter((url) => url.includes(token) && !url.includes('/_api/v1/event-registrations/') && !url.includes('#'))).toEqual([])
+})
+
+test('portal: login leads back, wrong password, readings, logout', async ({ page }) => {
+  // The API tests may have sent today's reading already.
+  sql('DELETE FROM tx_fsservice_reading WHERE read_on = CURDATE()')
+  await page.goto('/mein-konto')
+  await expect(page).toHaveURL(/\/anmelden\?return=(%2F|\/)mein-konto$/)
+  await page.getByLabel('E-Mail-Adresse').fill(customer.username)
+  await page.getByLabel('Passwort', { exact: false }).fill('falsch')
+  await page.getByRole('main').getByRole('button', { name: 'Anmelden' }).click()
+  await expect(page.getByRole('alert')).toHaveText('E-Mail oder Passwort stimmt nicht.')
+  await page.getByLabel('Passwort', { exact: false }).fill(customer.password)
+  await page.getByRole('main').getByRole('button', { name: 'Anmelden' }).click()
+  await expect(page).toHaveURL(/\/mein-konto$/)
+  await expect(page.getByText('Hallo Tomma Brandt')).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Mein Konto' })).toBeVisible()
+
+  const meter = page.locator('.meter').first()
+  const last = Number((await meter.locator('tbody td.amount').first().textContent())!.replace(/\D/g, ''))
+  await meter.getByLabel(/Zählerstand/).fill(String(last - 1))
+  await meter.getByRole('button', { name: 'Stand speichern' }).click()
+  await expect(meter.getByText('Der Stand ist niedriger als der letzte.')).toBeVisible()
+  await meter.getByLabel(/Zählerstand/).fill(String(last + 40))
+  await meter.getByRole('button', { name: 'Stand speichern' }).click()
+  await expect(meter.getByRole('status')).toContainText('Gespeichert')
+  await expect(meter.locator('tbody tr').first()).toContainText(new Intl.NumberFormat('de-DE').format(last + 40))
+  await meter.getByLabel(/Zählerstand/).fill(String(last + 50))
+  await meter.getByRole('button', { name: 'Stand speichern' }).click()
+  await expect(meter.getByText('Für diesen Tag gibt es schon einen Stand.')).toBeVisible()
+
+  await page.goto('/anmelden')
+  await page.getByRole('button', { name: 'Abmelden' }).click()
+  await expect(page.getByLabel('E-Mail-Adresse')).toBeVisible()
+  await page.goto('/mein-konto')
+  await expect(page).toHaveURL(/\/anmelden/)
+})
+
+test('login never leaves the website', async ({ page }) => {
+  await page.goto(`/anmelden?return=${encodeURIComponent('//evil.example/x')}`)
+  await page.getByLabel('E-Mail-Adresse').fill(customer.username)
+  await page.getByLabel('Passwort', { exact: false }).fill(customer.password)
+  await page.getByRole('main').getByRole('button', { name: 'Anmelden' }).click()
+  await expect(page).toHaveURL(/^https:\/\/falkensund\.localhost\/mein-konto$/)
+})
+
+test('forgotten password: set a new one with the link, old link is dead', async ({ page, request }) => {
+  const account = accounts.frontend['2']!
+  await clearMails(request)
+  await page.goto('/anmelden')
+  await page.getByRole('link', { name: 'Passwort vergessen?' }).click()
+  await expect(page.getByRole('heading', { name: 'Passwort vergessen?' })).toBeVisible()
+  await page.getByLabel('E-Mail-Adresse').fill(account.username)
+  await page.getByRole('button', { name: 'Link anfordern' }).click()
+  await expect(page.getByRole('status')).toContainText('ist die E-Mail mit dem Link unterwegs')
+  const mail = await mailTo(request, account.username, /./)
+  const link = /https:\/\/falkensund\.localhost\/anmelden\S+/.exec(mail.text)![0]
+  await page.goto(link)
+  const password = `Neu-${crypto.randomUUID()}!`
+  await page.getByLabel('Neues Passwort *', { exact: true }).fill(password)
+  await page.getByLabel('Neues Passwort wiederholen').fill(password)
+  await page.getByRole('button', { name: 'Passwort speichern' }).click()
+  await expect(page.getByRole('main').getByRole('button', { name: 'Anmelden' })).toBeVisible()
+  await page.goto('/anmelden')
+  await page.getByLabel('E-Mail-Adresse').fill(account.username)
+  await page.getByLabel('Passwort', { exact: false }).fill(password)
+  await page.getByRole('main').getByRole('button', { name: 'Anmelden' }).click()
+  await expect(page).toHaveURL(/\/mein-konto$/)
+  await page.context().clearCookies()
+  await page.goto(link)
+  await expect(page.getByLabel('Neues Passwort wiederholen')).toHaveCount(0)
+})
+
+test('contact form: conditional field, second step, thanks', async ({ page, request }) => {
+  await clearMails(request)
+  await page.goto('/service/kontakt')
+  await expect(page.getByLabel('Datum des Umzugs')).toHaveCount(0)
+  await page.getByLabel('Worum geht es?').selectOption('moving')
+  await page.getByLabel('Datum des Umzugs').fill('2027-02-01')
+  await page.getByRole('button', { name: 'Weiter' }).click()
+  await expect(page.getByRole('alert')).toBeFocused()
+  await expect(page.getByLabel('Datum des Umzugs')).toHaveValue('2027-02-01')
+  await page.getByLabel('Ihre Nachricht').fill('Wir ziehen in die Seilergasse.')
+  await page.getByRole('button', { name: 'Weiter' }).click()
+  await expect(page.getByText('Schritt 2 von 2')).toBeVisible()
+  await page.getByLabel('Name', { exact: false }).first().fill('Ute Browser')
+  await page.getByLabel('E-Mail').fill('ute@test.example')
+  await page.getByLabel(/Datenschutzhinweise/).check()
+  await page.getByRole('button', { name: 'Absenden' }).click()
+  await expect(page.getByRole('status')).toContainText('Vielen Dank!')
+  expect((await mailTo(request, 'service@falkensund.example', /Kontaktformular/)).text).toContain('Seilergasse')
+})
+
+test('newsletter: subscribe, confirm, unsubscribe', async ({ page, request }) => {
+  await clearMails(request)
+  await page.goto('/service/newsletter')
+  await page.getByLabel('E-Mail').fill('news@browser.example')
+  await page.getByRole('button', { name: 'Newsletter bestellen' }).click()
+  await expect(page.getByText('Ohne Ihre Zustimmung geht es nicht.')).toBeVisible()
+  await page.getByLabel(/Datenschutzhinweise/).check()
+  await page.getByRole('button', { name: 'Newsletter bestellen' }).click()
+  await expect(page.getByText('Schauen Sie in Ihr Postfach')).toBeVisible()
+  const link = /https:\/\/falkensund\.localhost\/\S+#\S+/.exec((await mailTo(request, 'news@browser.example', /./)).text)![0]
+  await page.goto(link)
+  await page.getByRole('button', { name: 'Newsletter bestätigen' }).click()
+  await expect(page.getByText('Sie bekommen den Newsletter.')).toBeVisible()
+  await page.reload()
+  await page.getByRole('button', { name: 'Newsletter abbestellen' }).click()
+  await expect(page.getByText('Sie bekommen keine weiteren E-Mails.')).toBeVisible()
+})
+
+test('tariffs: offers, foreign postcode, invalid input', async ({ page }) => {
+  await page.goto('/energie/strom')
+  await page.getByRole('button', { name: 'Preis berechnen' }).click()
+  await expect(page.getByLabel('Postleitzahl')).toHaveAttribute('aria-invalid', 'true')
+  await page.getByLabel('Postleitzahl').fill('10115')
+  await page.getByRole('button', { name: 'Preis berechnen' }).click()
+  await expect(page.getByText('In dieser Postleitzahl liefern wir nicht.')).toBeVisible()
+  await page.getByLabel('Postleitzahl').fill('24599')
+  await page.getByRole('button', { name: '3 Personen' }).click()
+  await page.getByRole('button', { name: 'Preis berechnen' }).click()
+  await expect(page.getByText('günstigster Preis')).toHaveCount(1)
+})
+
+test('search: correction, filter, suggestions lead to the page', async ({ page }) => {
+  await page.goto('/suche')
+  await page.getByRole('searchbox').or(page.getByRole('combobox')).fill('wärmepumpe')
+  await page.keyboard.press('Enter')
+  await expect(page).toHaveURL(/q=w/)
+  await expect(page.getByRole('heading', { name: /Treffer für „wärmepumpe“/ })).toBeVisible()
+  await page.getByRole('link', { name: /^Artikel \(/ }).click()
+  await expect(page.locator('.results li h3 a').first()).toHaveAttribute('href', /\/magazin\//)
+})
+
+test('live outages: saved in the back end, visible on the open page', async ({ page }) => {
+  await page.goto('/netze/stoerungen')
+  await expect(page.getByText('Stromausfall in der nördlichen Altstadt')).toBeVisible()
+  await page.waitForTimeout(500)
+  await page.evaluate(() => ((window as any).untouched = true))
+  const [[pid, commodity]] = sql("select pid, commodity from tx_fsservice_outage where deleted=0 and sys_language_uid=0 limit 1") as [[string, string]]
+  const saved = edit('stoerungsdienst', 0, { data: { tx_fsservice_outage: { NEW1: { pid: Number(pid), title: 'Rohrbruch am Fischmarkt', commodity, kind: 'incident', state: 'reported', starts_at: Math.floor(Date.now() / 1000) - 60, districts: 'altstadt' } } } })
+  expect(saved.errors).toEqual({})
+  await expect(page.getByText('Rohrbruch am Fischmarkt')).toBeVisible({ timeout: 20_000 })
+  expect(await page.evaluate(() => (window as any).untouched)).toBe(true)
+  edit('admin', 0, { cmd: { tx_fsservice_outage: { [saved.ids.NEW1!]: { delete: 1 } } } })
+})
+
+test('ended campaign shows the result only, unknown pages keep the menu', async ({ page }) => {
+  await page.goto('/winterwette')
+  await expect(page.getByText('Diese Kampagne ist zu Ende')).toBeVisible()
+  await page.getByRole('main').getByRole('link', { name: 'Falkensund heizt um' }).click()
+  await expect(page).toHaveURL(/\/heizt-um$/)
+  const response = await page.goto('/gibt-es-nicht')
+  expect(response!.status()).toBe(404)
+  await page.getByRole('link', { name: 'Kontakt' }).first().click()
+  await expect(page).toHaveURL(/\/service\/kontakt$/)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1)
+})
+
+test('security headers, unknown host, foreign origin', async ({ request }) => {
+  const headers = (await request.get('/')).headers()
+  expect(headers['content-security-policy']).toMatch(/script-src [^;]*'nonce-/)
+  expect(headers['x-content-type-options']).toBe('nosniff')
+  expect((await request.get('/_cms?path=/typo3/')).status()).toBe(404)
+  expect((await request.get(`/_cms?path=${encodeURIComponent('//evil.example/')}`)).status()).toBe(404)
+  expect((await request.post('/_cms?path=/anmelden', { headers: { origin: 'https://evil.example' }, form: { a: 'b' } })).status()).toBe(403)
+  expect((await request.post('/hooks/outage', { data: {} })).status()).toBeGreaterThanOrEqual(400)
+})

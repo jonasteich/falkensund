@@ -1,0 +1,4 @@
+name: falkensund/events
+label: 'Falkensund: Veranstaltungen'
+dependencies:
+  - falkensund/base

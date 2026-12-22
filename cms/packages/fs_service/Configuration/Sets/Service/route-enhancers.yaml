@@ -1,0 +1,17 @@
+routeEnhancers:
+  FsServicePortal:
+    type: Extbase
+    extension: FsService
+    plugin: Portal
+    defaultController: 'Portal::dashboard'
+    routes:
+      - routePath: '/{meter-label}/{meter}'
+        _controller: 'Portal::saveReading'
+        _arguments: {meter: meter}
+        requirements: {meter: '[1-9]\d*'}
+    aspects:
+      meter-label:
+        type: LocaleModifier
+        default: zaehler
+        localeMap:
+          - {locale: 'en_.*', value: meter}

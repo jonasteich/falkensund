@@ -1,0 +1,34 @@
+name: falkensund/cta-banner
+typeName: fs_cta_banner
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: text
+    type: Textarea
+    enableRichtext: true
+    richtextConfiguration: 'fs_minimal'
+  - identifier: cta_label
+    type: Text
+    max: 60
+  - identifier: cta_link
+    type: Link
+    nullable: true
+  - identifier: cta2_label
+    type: Text
+    max: 60
+  - identifier: cta2_link
+    type: Link
+    nullable: true
+  - identifier: tone
+    type: Select
+    renderType: 'selectSingle'
+    default: 'petrol'
+    items:
+      - value: 'petrol'
+      - value: 'signal'
+      - value: 'light'

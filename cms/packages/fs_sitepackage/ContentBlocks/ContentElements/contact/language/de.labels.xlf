@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Contact persons</source>
+        <target>Ansprechpersonen</target>
+      </trans-unit>
+      <trans-unit id="description" approved="yes">
+        <source>Selected people with contact details</source>
+        <target>Ausgewählte Personen mit Kontaktdaten</target>
+      </trans-unit>
+      <trans-unit id="intro.label" approved="yes">
+        <source>Introduction</source>
+        <target>Einleitung</target>
+      </trans-unit>
+      <trans-unit id="persons.label" approved="yes">
+        <source>People</source>
+        <target>Personen</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,31 @@
+name: falkensund/accordion
+typeName: fs_accordion
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: intro
+    type: Textarea
+    rows: 3
+  - identifier: faqs
+    type: Collection
+    table: 'tx_fssitepackage_faq'
+    labelField: 'question'
+    fields:
+      - identifier: question
+        type: Text
+        required: true
+      - identifier: answer
+        type: Textarea
+        required: true
+        enableRichtext: true
+        richtextConfiguration: 'fs_default'
+    minitems: 1
+  - identifier: faq_schema
+    type: Checkbox
+    renderType: 'checkboxToggle'
+    default: 1

@@ -1,0 +1,136 @@
+/*
+ * The website is a cross-section of the town: light "above ground" areas, petrol below, and the four
+ * pipe colours of the illustrations. Colour always means a commodity or a state, never decoration only.
+ */
+:root {
+  --petrol: #0b6b6b;
+  --petrol-deep: #074a4b;
+  --ink: #06292b;
+  --mint: #d0e6e2;
+  --mint-light: #ebf5f3;
+  --paper: #ffffff;
+  --line: #b4cdc9;
+  --muted: #47615f;
+  --signal: #ffd000;
+  --power: #ffd000;
+  --gas: #f29a1f;
+  --water: #2f7fd8;
+  --heat: #e8502f;
+  --fiber: #8a5ad6;
+  --alarm: #b3261e;
+  --alarm-light: #fbe4e0;
+  --ok: #1e6b3a;
+
+  --display: 'Barlow Semi Condensed', 'Arial Narrow', sans-serif;
+  --text: 'Atkinson Hyperlegible Next Variable', Verdana, sans-serif;
+
+  --step--1: 0.9rem;
+  --step-0: 1.0625rem;
+  --step-1: clamp(1.2rem, 1.13rem + 0.3vw, 1.35rem);
+  --step-2: clamp(1.45rem, 1.3rem + 0.7vw, 1.9rem);
+  --step-3: clamp(1.9rem, 1.55rem + 1.5vw, 2.8rem);
+  --step-4: clamp(2.5rem, 1.7rem + 3.5vw, 4.75rem);
+
+  --gutter: clamp(1.1rem, 4vw, 3rem);
+  --wide: 78rem;
+  --measure: 41rem;
+  --space: clamp(3rem, 2.2rem + 3.4vw, 5.5rem);
+  --pipe: 8px;
+}
+[data-theme='baeder'] {
+  --petrol: #12507d;
+  --petrol-deep: #0b3a5e;
+  --ink: #0a2438;
+  --mint: #cfe7f5;
+  --mint-light: #ecf6fc;
+  --line: #afcbdc;
+  --muted: #45596a;
+  --signal: #ffb38a;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1.5rem; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 var(--step-0)/1.6 var(--text); }
+html[data-language='ls'] body { font-size: 1.2rem; line-height: 1.8; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--display); font-weight: 600; line-height: 1.1; text-wrap: balance; }
+h1 { font-size: var(--step-4); line-height: 1; letter-spacing: -0.015em; }
+h2 { font-size: var(--step-3); letter-spacing: -0.01em; }
+h3, .item-title { font-size: var(--step-2); letter-spacing: 0; }
+p { margin: 0; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--petrol-deep); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; box-shadow: 0 0 0 3px var(--paper); }
+[id] { scroll-margin-top: 1.5rem; }
+::selection { background: var(--signal); color: #06292b; }
+
+.wrap { width: min(100% - 2 * var(--gutter), var(--wide)); margin-inline: auto; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.plain-list { list-style: none; margin: 0; padding: 0; }
+.muted { color: var(--muted); }
+.lead { font-size: var(--step-1); line-height: 1.5; }
+.stack > * + * { margin-top: 1.25rem; }
+
+/* Regions of a page. Elements bring their own inner spacing, the region only sets the rhythm. */
+.region > .element + .element { margin-top: var(--space); }
+.region { padding-block: var(--space); }
+.element-head { max-width: 48rem; margin-bottom: 1.75rem; }
+.element-head > * + * { margin-top: 0.75rem; }
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3rem; padding: 0.55rem 1.4rem;
+  border: 2px solid var(--ink); border-radius: 999px; background: var(--ink); color: #fff;
+  font: 600 1.1rem/1.2 var(--display); text-decoration: none; transition: background-color 0.15s, color 0.15s;
+}
+.button:hover { background: var(--petrol); border-color: var(--petrol); }
+.button--signal { background: var(--signal); border-color: var(--signal); color: #06292b; }
+.button--signal:hover { background: #fff; border-color: #fff; color: #06292b; }
+.button--quiet { background: transparent; color: var(--ink); }
+.button--quiet:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
+.button[aria-disabled='true'], .button:disabled { opacity: 0.55; cursor: progress; }
+
+/* Areas below ground */
+.ground { background: var(--petrol); color: #fff; }
+.ground a:not(.button) { color: #fff; }
+.ground .button { border-color: #fff; background: transparent; }
+.ground .button:hover { background: #fff; color: var(--ink); }
+.ground .button--signal { background: var(--signal); border-color: var(--signal); color: #06292b; }
+.ground .muted { color: var(--mint); }
+.ground :focus-visible { outline-color: #fff; box-shadow: 0 0 0 3px var(--ink); }
+
+.field { display: grid; gap: 0.35rem; }
+.field > label, .field > .label { font-weight: 650; }
+.field input:not([type='checkbox'], [type='radio']), .field select, .field textarea {
+  width: 100%; min-height: 3rem; padding: 0.6rem 0.8rem; border: 2px solid var(--muted); border-radius: 6px; background: #fff; color: #06292b;
+}
+.field textarea { min-height: 9rem; resize: vertical; }
+.field [aria-invalid='true'] { border-color: var(--alarm) !important; }
+.field-error { color: var(--alarm); font-weight: 650; }
+.field-hint { color: var(--muted); font-size: var(--step--1); }
+.check { display: grid; grid-template-columns: 1.5rem 1fr; gap: 0.7rem; align-items: start; }
+.check input { width: 1.5rem; height: 1.5rem; margin: 0.1rem 0 0; accent-color: var(--petrol); }
+
+.rich > * + * { margin-top: 1em; }
+.rich > :is(h2, h3, h4) { margin-top: 1.6em; }
+.rich h2 { font-size: var(--step-2); }
+.rich h3 { font-size: var(--step-1); }
+.rich ul, .rich ol { padding-left: 1.3em; }
+.rich li + li { margin-top: 0.35em; }
+.rich li::marker { color: var(--petrol); font-weight: 700; }
+
+.scroll-x { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+caption { padding-bottom: 0.6rem; text-align: left; color: var(--muted); }
+th, td { padding: 0.7rem 1rem 0.7rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+thead th { border-bottom: 2px solid var(--ink); font-family: var(--display); font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+@media print {
+  .site-header nav, .site-footer nav, .button { display: none; }
+}
+
+.nowrap { white-space: nowrap; }

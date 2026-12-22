@@ -1,0 +1,40 @@
+name: falkensund/chart
+typeName: fs_chart
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: text
+    type: Textarea
+    rows: 3
+  - identifier: chart_type
+    type: Select
+    renderType: 'selectSingle'
+    default: 'donut'
+    items:
+      - value: 'donut'
+      - value: 'bar'
+  - identifier: unit
+    type: Text
+    max: 20
+  - identifier: slices
+    type: Collection
+    table: 'tx_fssitepackage_slice'
+    labelField: 'label'
+    fields:
+      - identifier: label
+        type: Text
+        required: true
+      - identifier: amount
+        type: Number
+        default: 0
+        format: 'decimal'
+        required: true
+    minitems: 2
+    maxitems: 8
+  - identifier: source
+    type: Text

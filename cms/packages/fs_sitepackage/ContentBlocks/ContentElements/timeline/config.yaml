@@ -1,0 +1,37 @@
+name: falkensund/timeline
+typeName: fs_timeline
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: intro
+    type: Textarea
+    rows: 3
+  - identifier: milestones
+    type: Collection
+    table: 'tx_fssitepackage_milestone'
+    labelField: 'title'
+    fields:
+      - identifier: period
+        type: Text
+        required: true
+        max: 40
+      - identifier: title
+        type: Text
+        required: true
+      - identifier: text
+        type: Textarea
+        rows: 3
+      - identifier: state
+        type: Select
+        renderType: 'selectSingle'
+        default: 'planned'
+        items:
+          - value: 'done'
+          - value: 'current'
+          - value: 'planned'
+    minitems: 1

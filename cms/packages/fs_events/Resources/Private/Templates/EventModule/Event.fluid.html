@@ -1,0 +1,46 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" xmlns:core="http://typo3.org/ns/TYPO3/CMS/Core/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Module" />
+<f:section name="Content">
+    <h1>{event.title}</h1>
+    <p>
+        <f:format.date format="d.m.Y H:i">@{event.starts_at}</f:format.date> ·
+        <f:translate key="fs_events.module:seats" />: {occupancy.occupied}<f:if condition="!{occupancy.unlimited}"> / {occupancy.capacity}</f:if> ·
+        <f:translate key="fs_events.module:waiting" />: {occupancy.waiting}
+    </p>
+    <f:if condition="{registrations}">
+        <f:then>
+            <div class="table-fit">
+                <table class="table table-striped table-hover">
+                    <thead>
+                        <tr>
+                            <th><f:translate key="fs_events.module:name" /></th>
+                            <th><f:translate key="fs_events.messages:registration.email" /></th>
+                            <th><f:translate key="fs_events.module:seats" /></th>
+                            <th><f:translate key="fs_events.messages:registration.status" /></th>
+                            <th class="col-control"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <f:for each="{registrations}" as="registration">
+                            <tr>
+                                <td><f:if condition="{registration.email}"><f:then>{registration.firstName} {registration.lastName}</f:then><f:else><em><f:translate key="fs_events.module:anonymised" /></em></f:else></f:if></td>
+                                <td>{registration.email}</td>
+                                <td>{registration.seats}</td>
+                                <td><f:translate key="fs_events.messages:registration.status.{registration.status.value}" /></td>
+                                <td class="col-control">
+                                    <f:if condition="{mayEdit} && {registration.status.active}">
+                                        <form method="post" action="{f:be.uri(route: 'fs_events_registrations.cancel')}">
+                                            <button class="btn btn-default btn-sm" name="registration" value="{registration.uid}"><core:icon identifier="actions-close" /> <f:translate key="fs_events.module:cancel" /></button>
+                                        </form>
+                                    </f:if>
+                                </td>
+                            </tr>
+                        </f:for>
+                    </tbody>
+                </table>
+            </div>
+        </f:then>
+        <f:else><f:be.infobox state="{f:constant(name: 'TYPO3\CMS\Core\Type\ContextualFeedbackSeverity::INFO')}" title="{f:translate(key: 'fs_events.module:no_registrations')}" /></f:else>
+    </f:if>
+</f:section>
+</html>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Article teaser</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Latest or hand-picked articles</source>
+      </trans-unit>
+      <trans-unit id="mode.label">
+        <source>Selection</source>
+      </trans-unit>
+      <trans-unit id="mode.items.latest.label">
+        <source>Latest articles</source>
+      </trans-unit>
+      <trans-unit id="mode.items.manual.label">
+        <source>Hand-picked</source>
+      </trans-unit>
+      <trans-unit id="limit.label">
+        <source>Number of articles</source>
+      </trans-unit>
+      <trans-unit id="topic.label">
+        <source>Limit to topic</source>
+      </trans-unit>
+      <trans-unit id="articles.label">
+        <source>Articles</source>
+      </trans-unit>
+      <trans-unit id="cta_label.label">
+        <source>Button label</source>
+      </trans-unit>
+      <trans-unit id="cta_link.label">
+        <source>Button target</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Quote</source>
+        <target>Zitat</target>
+      </trans-unit>
+      <trans-unit id="description" approved="yes">
+        <source>Statement of a person</source>
+        <target>Aussage einer Person</target>
+      </trans-unit>
+      <trans-unit id="quote.label" approved="yes">
+        <source>Quote</source>
+        <target>Zitat</target>
+      </trans-unit>
+      <trans-unit id="person.label" approved="yes">
+        <source>Person</source>
+        <target>Person</target>
+      </trans-unit>
+      <trans-unit id="source.label" approved="yes">
+        <source>Source (if no person)</source>
+        <target>Quelle (falls keine Person)</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

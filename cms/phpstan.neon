@@ -1,0 +1,18 @@
+parameters:
+    level: 8
+    paths:
+        - packages
+    excludePaths:
+        # Configuration files are loaded by TYPO3 in its own scope
+        - packages/*/Configuration/*
+        - packages/*/ext_localconf.php
+        - packages/*/ContentBlocks/*
+    ignoreErrors:
+        # The core creates every error handler with the status and the configuration of the site
+        -
+            identifier: constructor.unusedParameter
+            path: packages/fs_core/Classes/Error/JsonErrorHandler.php
+    typo3:
+        requestGetAttributeMapping:
+            solr.indexingInstructions: ApacheSolrForTypo3\Solr\IndexQueue\IndexingInstructions
+    tmpDir: var/phpstan

@@ -1,0 +1,22 @@
+categories:
+  falkensund.service:
+    label: 'Kundenservice'
+    parent: falkensund
+settings:
+  falkensund.service.storagePid:
+    label: 'Ordner mit Tarifen, Störungen und Zählern'
+    category: falkensund.service
+    type: page
+    default: 0
+  falkensund.service.newsletterPid:
+    label: 'Seite mit Newsletter-Modul'
+    description: 'Ziel der Bestätigungslinks'
+    category: falkensund.service
+    type: page
+    default: 0
+  falkensund.service.zipCodes:
+    label: 'Versorgte Postleitzahlen'
+    description: 'Durch Komma getrennt'
+    category: falkensund.service
+    type: string
+    default: ''

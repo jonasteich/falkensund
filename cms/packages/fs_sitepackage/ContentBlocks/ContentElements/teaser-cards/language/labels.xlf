@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Teaser cards</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Grid of linked cards</source>
+      </trans-unit>
+      <trans-unit id="intro.label">
+        <source>Introduction</source>
+      </trans-unit>
+      <trans-unit id="columns.label">
+        <source>Columns</source>
+      </trans-unit>
+      <trans-unit id="columns.items.2.label">
+        <source>2</source>
+      </trans-unit>
+      <trans-unit id="columns.items.3.label">
+        <source>3</source>
+      </trans-unit>
+      <trans-unit id="columns.items.4.label">
+        <source>4</source>
+      </trans-unit>
+      <trans-unit id="cards.label">
+        <source>Cards</source>
+      </trans-unit>
+      <trans-unit id="cards.title.label">
+        <source>Title</source>
+      </trans-unit>
+      <trans-unit id="cards.text.label">
+        <source>Text</source>
+      </trans-unit>
+      <trans-unit id="cards.icon.label">
+        <source>Icon</source>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.none.label">
+        <source>None</source>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.power.label">
+        <source>Power</source>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.gas.label">
+        <source>Gas</source>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.water.label">
+        <source>Water</source>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.heat.label">
+        <source>Heat</source>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.solar.label">
+        <source>Solar</source>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.mobility.label">
+        <source>Mobility</source>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.fiber.label">
+        <source>Fibre</source>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.pool.label">
+        <source>Pool</source>
+      </trans-unit>
+      <trans-unit id="cards.icon.items.service.label">
+        <source>Service</source>
+      </trans-unit>
+      <trans-unit id="cards.image.label">
+        <source>Image</source>
+      </trans-unit>
+      <trans-unit id="cards.badge.label">
+        <source>Badge</source>
+      </trans-unit>
+      <trans-unit id="cards.link.label">
+        <source>Link</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

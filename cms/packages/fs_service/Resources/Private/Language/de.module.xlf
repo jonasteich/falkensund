@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="module.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Outage centre</source>
+        <target>Störungszentrale</target>
+      </trans-unit>
+      <trans-unit id="short_description" approved="yes">
+        <source>Report and resolve outages</source>
+        <target>Störungen melden und beheben</target>
+      </trans-unit>
+      <trans-unit id="description" approved="yes">
+        <source>Current outages at a glance. Changes are live immediately, independent of workspaces.</source>
+        <target>Aktuelle Störungen auf einen Blick. Änderungen sind sofort öffentlich, unabhängig von Arbeitsbereichen.</target>
+      </trans-unit>
+      <trans-unit id="create" approved="yes">
+        <source>Report outage</source>
+        <target>Störung melden</target>
+      </trans-unit>
+      <trans-unit id="resolve" approved="yes">
+        <source>Mark as resolved</source>
+        <target>Als behoben melden</target>
+      </trans-unit>
+      <trans-unit id="start_work" approved="yes">
+        <source>Repair started</source>
+        <target>Reparatur begonnen</target>
+      </trans-unit>
+      <trans-unit id="post" approved="yes">
+        <source>Post update</source>
+        <target>Zwischenstand posten</target>
+      </trans-unit>
+      <trans-unit id="update_placeholder" approved="yes">
+        <source>What is new?</source>
+        <target>Was gibt es Neues?</target>
+      </trans-unit>
+      <trans-unit id="edit" approved="yes">
+        <source>Edit</source>
+        <target>Bearbeiten</target>
+      </trans-unit>
+      <trans-unit id="empty" approved="yes">
+        <source>No current outages.</source>
+        <target>Keine aktuellen Störungen.</target>
+      </trans-unit>
+      <trans-unit id="saved" approved="yes">
+        <source>Saved. The change is public now.</source>
+        <target>Gespeichert. Die Änderung ist jetzt öffentlich.</target>
+      </trans-unit>
+      <trans-unit id="failed" approved="yes">
+        <source>The change could not be saved.</source>
+        <target>Die Änderung konnte nicht gespeichert werden.</target>
+      </trans-unit>
+      <trans-unit id="recent" approved="yes">
+        <source>Resolved in the last 7 days</source>
+        <target>In den letzten 7 Tagen behoben</target>
+      </trans-unit>
+      <trans-unit id="current" approved="yes">
+        <source>Current</source>
+        <target>Aktuell</target>
+      </trans-unit>
+      <trans-unit id="from" approved="yes">
+        <source>From</source>
+        <target>Ab</target>
+      </trans-unit>
+      <trans-unit id="since" approved="yes">
+        <source>Since</source>
+        <target>Seit</target>
+      </trans-unit>
+      <trans-unit id="overdue" approved="yes">
+        <source>overdue</source>
+        <target>überfällig</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

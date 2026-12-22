@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Timeline</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Milestones of a project</source>
+      </trans-unit>
+      <trans-unit id="intro.label">
+        <source>Introduction</source>
+      </trans-unit>
+      <trans-unit id="milestones.label">
+        <source>Milestones</source>
+      </trans-unit>
+      <trans-unit id="milestones.period.label">
+        <source>Period</source>
+      </trans-unit>
+      <trans-unit id="milestones.title.label">
+        <source>Title</source>
+      </trans-unit>
+      <trans-unit id="milestones.text.label">
+        <source>Text</source>
+      </trans-unit>
+      <trans-unit id="milestones.state.label">
+        <source>State</source>
+      </trans-unit>
+      <trans-unit id="milestones.state.items.done.label">
+        <source>Done</source>
+      </trans-unit>
+      <trans-unit id="milestones.state.items.current.label">
+        <source>In progress</source>
+      </trans-unit>
+      <trans-unit id="milestones.state.items.planned.label">
+        <source>Planned</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,108 @@
+{
+  "name": "falkensund/cms",
+  "description": "Stadtwerke Falkensund - headless TYPO3 v14 reference project",
+  "type": "project",
+  "license": "GPL-2.0-or-later",
+  "repositories": [
+    {
+      "type": "path",
+      "url": "packages/*"
+    }
+  ],
+  "require": {
+    "php": "^8.4",
+    "apache-solr-for-typo3/solr": "^14.0",
+    "b13/container": "^4.1",
+    "falkensund/fs-core": "@dev",
+    "falkensund/fs-events": "@dev",
+    "falkensund/fs-magazine": "@dev",
+    "falkensund/fs-search": "@dev",
+    "falkensund/fs-service": "@dev",
+    "falkensund/fs-sitepackage": "@dev",
+    "falkensund/fs-sites": "@dev",
+    "friendsoftypo3/content-blocks": "^2.4",
+    "friendsoftypo3/headless": "^5.0",
+    "typo3/cms-adminpanel": "^14.3",
+    "typo3/cms-backend": "^14.3",
+    "typo3/cms-belog": "^14.3",
+    "typo3/cms-beuser": "^14.3",
+    "typo3/cms-core": "^14.3",
+    "typo3/cms-dashboard": "^14.3",
+    "typo3/cms-extbase": "^14.3",
+    "typo3/cms-extensionmanager": "^14.3",
+    "typo3/cms-felogin": "^14.3",
+    "typo3/cms-filelist": "^14.3",
+    "typo3/cms-filemetadata": "^14.3",
+    "typo3/cms-fluid": "^14.3",
+    "typo3/cms-fluid-styled-content": "^14.3",
+    "typo3/cms-form": "^14.3",
+    "typo3/cms-frontend": "^14.3",
+    "typo3/cms-impexp": "^14.3",
+    "typo3/cms-info": "^14.3",
+    "typo3/cms-install": "^14.3",
+    "typo3/cms-linkvalidator": "^14.3",
+    "typo3/cms-lowlevel": "^14.3",
+    "typo3/cms-reactions": "^14.3",
+    "typo3/cms-recycler": "^14.3",
+    "typo3/cms-redirects": "^14.3",
+    "typo3/cms-reports": "^14.3",
+    "typo3/cms-rte-ckeditor": "^14.3",
+    "typo3/cms-scheduler": "^14.3",
+    "typo3/cms-seo": "^14.3",
+    "typo3/cms-setup": "^14.3",
+    "typo3/cms-styleguide": "^14.3",
+    "typo3/cms-sys-note": "^14.3",
+    "typo3/cms-tstemplate": "^14.3",
+    "typo3/cms-viewpage": "^14.3",
+    "typo3/cms-webhooks": "^14.3",
+    "typo3/cms-workspaces": "^14.3"
+  },
+  "require-dev": {
+    "falkensund/fs-demo": "@dev",
+    "phpstan/extension-installer": "^1.4",
+    "phpstan/phpstan": "^2",
+    "phpunit/phpunit": "^12.5",
+    "saschaegerer/phpstan-typo3": "^3.1",
+    "typo3/coding-standards": "^0.9.0",
+    "typo3/testing-framework": "^9.7"
+  },
+  "config": {
+    "platform": {
+      "php": "8.4.0"
+    },
+    "sort-packages": true,
+    "allow-plugins": {
+      "typo3/class-alias-loader": true,
+      "typo3/cms-composer-installers": true,
+      "phpstan/extension-installer": true
+    }
+  },
+  "extra": {
+    "typo3/cms": {
+      "web-dir": "public"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "autoload-dev": {
+    "psr-4": {
+      "Falkensund\\FsCore\\Tests\\": "packages/fs_core/Tests/",
+      "Falkensund\\FsEvents\\Tests\\": "packages/fs_events/Tests/",
+      "Falkensund\\FsService\\Tests\\": "packages/fs_service/Tests/",
+      "Falkensund\\FsMagazine\\Tests\\": "packages/fs_magazine/Tests/"
+    }
+  },
+  "scripts": {
+    "check": [
+      "@check:style",
+      "@check:types",
+      "@test:unit",
+      "@test:functional"
+    ],
+    "check:style": "php-cs-fixer fix --dry-run --diff",
+    "check:types": "phpstan analyse --memory-limit=2G --no-progress",
+    "fix:style": "php-cs-fixer fix",
+    "test:unit": "phpunit -c tests/unit.xml",
+    "test:functional": "phpunit -c tests/functional.xml"
+  }
+}

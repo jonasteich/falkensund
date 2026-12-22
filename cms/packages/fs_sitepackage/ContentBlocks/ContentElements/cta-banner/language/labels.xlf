@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Call to action</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Highlighted call to action, can be time-controlled</source>
+      </trans-unit>
+      <trans-unit id="text.label">
+        <source>Text</source>
+      </trans-unit>
+      <trans-unit id="cta_label.label">
+        <source>Button label</source>
+      </trans-unit>
+      <trans-unit id="cta_link.label">
+        <source>Button target</source>
+      </trans-unit>
+      <trans-unit id="cta2_label.label">
+        <source>Second button label</source>
+      </trans-unit>
+      <trans-unit id="cta2_link.label">
+        <source>Second button target</source>
+      </trans-unit>
+      <trans-unit id="tone.label">
+        <source>Colour</source>
+      </trans-unit>
+      <trans-unit id="tone.items.petrol.label">
+        <source>Petrol</source>
+      </trans-unit>
+      <trans-unit id="tone.items.signal.label">
+        <source>Signal yellow</source>
+      </trans-unit>
+      <trans-unit id="tone.items.light.label">
+        <source>Light</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

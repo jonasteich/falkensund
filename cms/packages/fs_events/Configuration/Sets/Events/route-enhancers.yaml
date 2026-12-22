@@ -1,0 +1,68 @@
+routeEnhancers:
+  FsEventsCalendar:
+    type: Extbase
+    extension: FsEvents
+    plugin: Calendar
+    defaultController: 'Event::list'
+    routes:
+      - routePath: '/{page-label}/{page}'
+        _controller: 'Event::list'
+        _arguments: {page: page}
+      - routePath: '/{topic-label}/{category}'
+        _controller: 'Event::list'
+        _arguments: {category: category}
+      - routePath: '/{topic-label}/{category}/{page-label}/{page}'
+        _controller: 'Event::list'
+        _arguments: {category: category, page: page}
+      - routePath: '/{month-label}/{month}'
+        _controller: 'Event::list'
+        _arguments: {month: month}
+      - routePath: '/{event}'
+        _controller: 'Event::show'
+        _arguments: {event: event}
+      - routePath: '/{event}/{register-label}'
+        _controller: 'Event::register'
+        _arguments: {event: event}
+      - routePath: '/{event}/{calendar-label}'
+        _controller: 'Event::calendar'
+        _arguments: {event: event}
+    aspects:
+      page-label:
+        type: LocaleModifier
+        default: seite
+        localeMap:
+          - {locale: 'en_.*', value: page}
+      topic-label:
+        type: LocaleModifier
+        default: thema
+        localeMap:
+          - {locale: 'en_.*', value: topic}
+      month-label:
+        type: LocaleModifier
+        default: monat
+        localeMap:
+          - {locale: 'en_.*', value: month}
+      register-label:
+        type: LocaleModifier
+        default: anmelden
+        localeMap:
+          - {locale: 'en_.*', value: register}
+      calendar-label:
+        type: LocaleModifier
+        default: kalender
+        localeMap:
+          - {locale: 'en_.*', value: calendar}
+      page:
+        type: StaticRangeMapper
+        start: '1'
+        end: '200'
+      category:
+        type: PersistedAliasMapper
+        tableName: sys_category
+        routeFieldName: fs_slug
+      event:
+        type: PersistedAliasMapper
+        tableName: tx_fsevents_event
+        routeFieldName: slug
+      month:
+        type: FsEventsMonth

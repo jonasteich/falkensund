@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Accordion / FAQ</source>
+        <target>Akkordeon / FAQ</target>
+      </trans-unit>
+      <trans-unit id="description" approved="yes">
+        <source>Expandable questions and answers</source>
+        <target>Aufklappbare Fragen und Antworten</target>
+      </trans-unit>
+      <trans-unit id="intro.label" approved="yes">
+        <source>Introduction</source>
+        <target>Einleitung</target>
+      </trans-unit>
+      <trans-unit id="faqs.label" approved="yes">
+        <source>Entries</source>
+        <target>Einträge</target>
+      </trans-unit>
+      <trans-unit id="faqs.question.label" approved="yes">
+        <source>Question</source>
+        <target>Frage</target>
+      </trans-unit>
+      <trans-unit id="faqs.answer.label" approved="yes">
+        <source>Answer</source>
+        <target>Antwort</target>
+      </trans-unit>
+      <trans-unit id="faq_schema.label" approved="yes">
+        <source>Publish as FAQ structured data</source>
+        <target>Als FAQ-Strukturdaten ausgeben</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

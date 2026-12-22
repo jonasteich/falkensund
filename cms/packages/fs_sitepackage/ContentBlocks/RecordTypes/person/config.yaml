@@ -1,0 +1,22 @@
+name: falkensund/person
+table: tx_fssitepackage_person
+labelField: name
+prefixFields: false
+security:
+  ignorePageTypeRestriction: false
+fields:
+  - identifier: name
+    type: Text
+    required: true
+  - identifier: role
+    type: Text
+  - identifier: department
+    type: Text
+  - identifier: phone
+    type: Text
+  - identifier: email
+    type: Email
+  - identifier: image
+    type: File
+    allowed: 'common-image-types'
+    relationship: 'oneToOne'

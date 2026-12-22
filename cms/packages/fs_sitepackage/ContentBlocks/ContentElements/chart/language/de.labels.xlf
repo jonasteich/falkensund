@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Chart</source>
+        <target>Diagramm</target>
+      </trans-unit>
+      <trans-unit id="description" approved="yes">
+        <source>Accessible chart with data table</source>
+        <target>Barrierefreies Diagramm mit Datentabelle</target>
+      </trans-unit>
+      <trans-unit id="text.label" approved="yes">
+        <source>Description</source>
+        <target>Beschreibung</target>
+      </trans-unit>
+      <trans-unit id="chart_type.label" approved="yes">
+        <source>Type</source>
+        <target>Typ</target>
+      </trans-unit>
+      <trans-unit id="chart_type.items.donut.label" approved="yes">
+        <source>Donut</source>
+        <target>Ring</target>
+      </trans-unit>
+      <trans-unit id="chart_type.items.bar.label" approved="yes">
+        <source>Bars</source>
+        <target>Balken</target>
+      </trans-unit>
+      <trans-unit id="unit.label" approved="yes">
+        <source>Unit</source>
+        <target>Einheit</target>
+      </trans-unit>
+      <trans-unit id="slices.label" approved="yes">
+        <source>Data</source>
+        <target>Daten</target>
+      </trans-unit>
+      <trans-unit id="slices.label.label" approved="yes">
+        <source>Label</source>
+        <target>Bezeichnung</target>
+      </trans-unit>
+      <trans-unit id="slices.amount.label" approved="yes">
+        <source>Value</source>
+        <target>Wert</target>
+      </trans-unit>
+      <trans-unit id="source.label" approved="yes">
+        <source>Source</source>
+        <target>Quelle</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

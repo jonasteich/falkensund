@@ -1,0 +1,15 @@
+{
+  "name": "falkensund/fs-sites",
+  "description": "Falkensund: composition root - one site set per website",
+  "type": "typo3-cms-extension",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": "^8.4",
+    "falkensund/fs-events": "*",
+    "falkensund/fs-magazine": "*",
+    "falkensund/fs-search": "*",
+    "falkensund/fs-service": "*",
+    "falkensund/fs-sitepackage": "*"
+  },
+  "extra": {"typo3/cms": {"extension-key": "fs_sites"}}
+}

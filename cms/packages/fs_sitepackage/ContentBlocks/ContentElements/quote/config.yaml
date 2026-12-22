@@ -1,0 +1,18 @@
+name: falkensund/quote
+typeName: fs_quote
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: quote
+    type: Textarea
+    required: true
+    rows: 4
+  - identifier: person
+    type: Relation
+    allowed: 'tx_fssitepackage_person'
+    relationship: 'manyToOne'
+  - identifier: source
+    type: Text

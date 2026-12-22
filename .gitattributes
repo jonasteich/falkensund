@@ -1,0 +1,5 @@
+# Scripts run in Linux containers, also when checked out on Windows
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.woff2 binary

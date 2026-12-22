@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="form.xlf">
+    <header/>
+    <body>
+      <trans-unit id="contact.element.contact.renderingOptions.submitButtonLabel" approved="yes">
+        <source>Send</source>
+        <target>Absenden</target>
+      </trans-unit>
+      <trans-unit id="contact.element.concern.properties.label" approved="yes">
+        <source>Your concern</source>
+        <target>Anliegen</target>
+      </trans-unit>
+      <trans-unit id="contact.element.concern.renderingOptions.nextButtonLabel" approved="yes">
+        <source>Next</source>
+        <target>Weiter</target>
+      </trans-unit>
+      <trans-unit id="contact.element.concern.renderingOptions.previousButtonLabel" approved="yes">
+        <source>Back</source>
+        <target>Zurück</target>
+      </trans-unit>
+      <trans-unit id="contact.element.person.properties.label" approved="yes">
+        <source>Your details</source>
+        <target>Ihre Daten</target>
+      </trans-unit>
+      <trans-unit id="contact.element.person.renderingOptions.nextButtonLabel" approved="yes">
+        <source>Next</source>
+        <target>Weiter</target>
+      </trans-unit>
+      <trans-unit id="contact.element.person.renderingOptions.previousButtonLabel" approved="yes">
+        <source>Back</source>
+        <target>Zurück</target>
+      </trans-unit>
+      <trans-unit id="contact.element.topic.properties.label" approved="yes">
+        <source>What is it about?</source>
+        <target>Worum geht es?</target>
+      </trans-unit>
+      <trans-unit id="contact.element.topic.properties.prependOptionLabel" approved="yes">
+        <source>Please choose</source>
+        <target>Bitte wählen</target>
+      </trans-unit>
+      <trans-unit id="contact.element.topic.properties.options.contract" approved="yes">
+        <source>Contract and bill</source>
+        <target>Vertrag und Rechnung</target>
+      </trans-unit>
+      <trans-unit id="contact.element.topic.properties.options.moving" approved="yes">
+        <source>Moving house</source>
+        <target>Umzug</target>
+      </trans-unit>
+      <trans-unit id="contact.element.topic.properties.options.meter" approved="yes">
+        <source>Meter</source>
+        <target>Zähler</target>
+      </trans-unit>
+      <trans-unit id="contact.element.topic.properties.options.other" approved="yes">
+        <source>Something else</source>
+        <target>Etwas anderes</target>
+      </trans-unit>
+      <trans-unit id="contact.element.movingDate.properties.label" approved="yes">
+        <source>Moving date</source>
+        <target>Datum des Umzugs</target>
+      </trans-unit>
+      <trans-unit id="contact.element.message.properties.label" approved="yes">
+        <source>Your message</source>
+        <target>Ihre Nachricht</target>
+      </trans-unit>
+      <trans-unit id="contact.element.name.properties.label" approved="yes">
+        <source>Name</source>
+        <target>Name</target>
+      </trans-unit>
+      <trans-unit id="contact.element.email.properties.label" approved="yes">
+        <source>E-mail</source>
+        <target>E-Mail</target>
+      </trans-unit>
+      <trans-unit id="contact.element.customerNumber.properties.label" approved="yes">
+        <source>Customer number (if you have one)</source>
+        <target>Kundennummer (wenn vorhanden)</target>
+      </trans-unit>
+      <trans-unit id="contact.element.customerNumber.properties.elementDescription" approved="yes">
+        <source>Top right on your bill.</source>
+        <target>Steht oben rechts auf Ihrer Rechnung.</target>
+      </trans-unit>
+      <trans-unit id="contact.element.privacy.properties.label" approved="yes">
+        <source>I have read the privacy notice.</source>
+        <target>Ich habe die Datenschutzhinweise gelesen.</target>
+      </trans-unit>
+      <trans-unit id="contact.finisher.Confirmation.message" approved="yes">
+        <source>Thank you! We will get back to you within two working days.</source>
+        <target>Vielen Dank! Wir melden uns innerhalb von zwei Werktagen.</target>
+      </trans-unit>
+      <trans-unit id="contact.finisher.EmailToReceiver.subject" approved="yes">
+        <source>Contact form: {topic}</source>
+        <target>Kontaktformular: {topic}</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

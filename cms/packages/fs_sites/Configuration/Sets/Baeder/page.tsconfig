@@ -1,0 +1,2 @@
+# Versorger-Module gehören nicht auf die Bäder-Site
+TCEFORM.tt_content.CType.removeItems := addToList(fs_outage_ticker,fs_tariff_calculator,fs_newsletter,fsservice_portal)

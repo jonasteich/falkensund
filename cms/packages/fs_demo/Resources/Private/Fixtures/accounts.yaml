@@ -1,0 +1,12 @@
+# Demo accounts, development only. All share the password FS_DEMO_PASSWORD, which "ddev setup" generates.
+backend:
+  2: { username: admin, name: Admin, admin: 1 }
+  10: { username: redaktion, name: Leyla Aydın, groups: '1' }
+  11: { username: chefredaktion, name: Merle Janssen, groups: '4' }
+  12: { username: stoerungsdienst, name: Henning Voss, groups: '3' }
+  13: { username: baeder, name: Bente Lorenz, groups: '2' }
+  14: { username: uebersetzung, name: Ida Kröger, groups: '5' }
+frontend:
+  1: { username: tomma@kundschaft.example, name: Tomma Brandt }
+  2: { username: karl@kundschaft.example, name: Karl-Heinz Petersen }
+  3: { username: ehemalig@kundschaft.example, name: Ehemalige Kundin, endtime: '@-10 days' }

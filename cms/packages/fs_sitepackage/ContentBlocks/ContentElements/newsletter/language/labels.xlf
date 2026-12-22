@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Newsletter sign-up</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Double opt-in form</source>
+      </trans-unit>
+      <trans-unit id="text.label">
+        <source>Text</source>
+      </trans-unit>
+      <trans-unit id="consent_text.label">
+        <source>Consent text</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,35 @@
+name: falkensund/key-figures
+typeName: fs_key_figures
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: figures
+    type: Collection
+    table: 'tx_fssitepackage_figure'
+    labelField: 'label'
+    fields:
+      - identifier: value
+        type: Text
+        required: true
+        max: 20
+      - identifier: unit
+        type: Text
+        max: 20
+      - identifier: label
+        type: Text
+        required: true
+      - identifier: trend
+        type: Select
+        renderType: 'selectSingle'
+        default: 'none'
+        items:
+          - value: 'none'
+          - value: 'up'
+          - value: 'down'
+    minitems: 1
+    maxitems: 6

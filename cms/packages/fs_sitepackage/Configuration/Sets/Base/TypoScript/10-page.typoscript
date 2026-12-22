@@ -1,0 +1,56 @@
+config {
+    sendCacheHeaders = 1
+    # Rendered pages must not outlive the next midnight-independent record switch; hard limit one day.
+    cache_period = 86400
+    # Link to protected pages directly. The frontend turns their 403 into the login with a way back.
+    typolinkLinkAccessRestrictedPages = NONE
+}
+
+page.10.fields {
+    type {
+        1766391001 = TEXT
+        1766391001.value = Article
+        1766391002 = TEXT
+        1766391002.value = Campaign
+    }
+
+    title = TEXT
+    title.field = title
+
+    subtitle = TEXT
+    subtitle.field = subtitle
+
+    abstract = TEXT
+    abstract.field = abstract
+
+    updatedAt = TEXT
+    updatedAt {
+        field = tstamp
+        # 0 until the core has rendered the page once
+        override.field = SYS_LASTCHANGED
+        override.if.isTrue.field = SYS_LASTCHANGED
+        date = c
+    }
+
+    media >
+    media = JSON
+    media.dataProcessing.10 = fs-files
+    media.dataProcessing.10 {
+        fieldName = media
+        as = media
+    }
+
+    # Page type specific fields (fs_*) of article and campaign pages
+    properties = JSON
+    properties {
+        if.value = 1766391001,1766391002
+        if.isInList.field = doktype
+        dataProcessing.10 = fs-record
+        dataProcessing.10 {
+            as = properties
+            columns = fs_*, categories
+        }
+    }
+}
+
+page.10.fields.breadcrumbs.dataProcessing.10.excludeDoktypes = 254,199

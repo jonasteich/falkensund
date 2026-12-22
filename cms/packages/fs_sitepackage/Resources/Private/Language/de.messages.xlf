@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="messages.xlf">
+    <header/>
+    <body>
+      <trans-unit id="group.modules" approved="yes">
+        <source>Falkensund modules</source>
+        <target>Falkensund-Module</target>
+      </trans-unit>
+      <trans-unit id="group.container" approved="yes">
+        <source>Layout containers</source>
+        <target>Layout-Container</target>
+      </trans-unit>
+      <trans-unit id="group.pagetypes" approved="yes">
+        <source>Falkensund page types</source>
+        <target>Falkensund-Seitentypen</target>
+      </trans-unit>
+      <trans-unit id="container.fs_columns_2" approved="yes">
+        <source>Two columns</source>
+        <target>Zwei Spalten</target>
+      </trans-unit>
+      <trans-unit id="container.fs_columns_2.description" approved="yes">
+        <source>Two equal columns</source>
+        <target>Zwei gleich breite Spalten</target>
+      </trans-unit>
+      <trans-unit id="container.fs_columns_3" approved="yes">
+        <source>Three columns</source>
+        <target>Drei Spalten</target>
+      </trans-unit>
+      <trans-unit id="container.fs_columns_3.description" approved="yes">
+        <source>Three equal columns</source>
+        <target>Drei gleich breite Spalten</target>
+      </trans-unit>
+      <trans-unit id="container.fs_section" approved="yes">
+        <source>Coloured section</source>
+        <target>Farbige Sektion</target>
+      </trans-unit>
+      <trans-unit id="container.fs_section.description" approved="yes">
+        <source>Groups elements on a coloured background</source>
+        <target>Gruppiert Elemente auf farbigem Hintergrund</target>
+      </trans-unit>
+      <trans-unit id="container.column.left" approved="yes">
+        <source>Left</source>
+        <target>Links</target>
+      </trans-unit>
+      <trans-unit id="container.column.center" approved="yes">
+        <source>Center</source>
+        <target>Mitte</target>
+      </trans-unit>
+      <trans-unit id="container.column.right" approved="yes">
+        <source>Right</source>
+        <target>Rechts</target>
+      </trans-unit>
+      <trans-unit id="container.column.content" approved="yes">
+        <source>Content</source>
+        <target>Inhalt</target>
+      </trans-unit>
+      <trans-unit id="layout.default" approved="yes">
+        <source>Standard page</source>
+        <target>Standardseite</target>
+      </trans-unit>
+      <trans-unit id="layout.landing" approved="yes">
+        <source>Landing page</source>
+        <target>Einstiegsseite</target>
+      </trans-unit>
+      <trans-unit id="layout.sidebar" approved="yes">
+        <source>Page with sidebar</source>
+        <target>Seite mit Randspalte</target>
+      </trans-unit>
+      <trans-unit id="layout.article" approved="yes">
+        <source>Article</source>
+        <target>Artikel</target>
+      </trans-unit>
+      <trans-unit id="layout.campaign" approved="yes">
+        <source>Campaign</source>
+        <target>Kampagne</target>
+      </trans-unit>
+      <trans-unit id="layout.portal" approved="yes">
+        <source>Customer portal</source>
+        <target>Kundenportal</target>
+      </trans-unit>
+      <trans-unit id="column.stage" approved="yes">
+        <source>Stage</source>
+        <target>Bühne</target>
+      </trans-unit>
+      <trans-unit id="column.main" approved="yes">
+        <source>Content</source>
+        <target>Inhalt</target>
+      </trans-unit>
+      <trans-unit id="column.sidebar" approved="yes">
+        <source>Sidebar</source>
+        <target>Randspalte</target>
+      </trans-unit>
+      <trans-unit id="column.closing" approved="yes">
+        <source>Closing call to action</source>
+        <target>Abschluss-Aufruf</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

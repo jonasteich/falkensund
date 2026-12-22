@@ -1,0 +1,23 @@
+name: falkensund/video
+typeName: fs_video
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: video
+    type: File
+    allowed: 'youtube,vimeo,mp4'
+    relationship: 'oneToOne'
+    minitems: 1
+  - identifier: poster
+    type: File
+    allowed: 'common-image-types'
+    relationship: 'oneToOne'
+  - identifier: transcript
+    type: Textarea
+    enableRichtext: true
+    richtextConfiguration: 'fs_minimal'

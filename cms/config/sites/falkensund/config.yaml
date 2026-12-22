@@ -1,0 +1,75 @@
+base: '%env(FS_API_BASE)%'
+baseVariants: []
+rootPageId: 1
+websiteTitle: 'Stadtwerke Falkensund'
+dependencies:
+  - falkensund/stadtwerke
+frontendBase: '%env(FS_FRONTEND_BASE)%'
+headless: 1
+solr_enabled_read: true
+solr_scheme_read: http
+solr_host_read: '%env(FS_SOLR_HOST)%'
+solr_port_read: '8983'
+solr_path_read: /
+solr_use_write_connection: false
+languages:
+  -
+    title: Deutsch
+    enabled: true
+    languageId: 0
+    solr_core_read: core_de
+    base: /
+    locale: de_DE.UTF-8
+    navigationTitle: Deutsch
+    websiteTitle: 'Stadtwerke Falkensund'
+    flag: de
+  -
+    title: English
+    enabled: true
+    languageId: 1
+    solr_core_read: core_en
+    base: /en/
+    locale: en_GB.UTF-8
+    navigationTitle: English
+    websiteTitle: 'Falkensund Utilities'
+    fallbackType: strict
+    fallbacks: ''
+    flag: gb
+  -
+    title: 'Leichte Sprache'
+    enabled: true
+    languageId: 2
+    solr_core_read: core_de_simple
+    base: /leichte-sprache/
+    locale: de_DE.UTF-8
+    hreflang: de-simple
+    navigationTitle: 'Leichte Sprache'
+    websiteTitle: 'Stadtwerke Falkensund'
+    fallbackType: fallback
+    fallbacks: '0'
+    flag: de
+errorHandling:
+  -
+    errorCode: 404
+    errorHandler: PHP
+    errorPhpClassFQCN: Falkensund\FsCore\Error\JsonErrorHandler
+  -
+    errorCode: 403
+    errorHandler: PHP
+    errorPhpClassFQCN: Falkensund\FsCore\Error\JsonErrorHandler
+  -
+    errorCode: 503
+    errorHandler: PHP
+    errorPhpClassFQCN: Falkensund\FsCore\Error\JsonErrorHandler
+routes:
+  -
+    route: robots.txt
+    type: staticText
+    content: "User-agent: *\nDisallow: /\n"
+routeEnhancers:
+  PageTypeSuffix:
+    type: PageType
+    default: ''
+    map:
+      sitemap.xml: 1533906435
+      feed.xml: 1766391100

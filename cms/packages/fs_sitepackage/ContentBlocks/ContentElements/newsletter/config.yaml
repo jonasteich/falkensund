@@ -1,0 +1,18 @@
+name: falkensund/newsletter
+typeName: fs_newsletter
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: text
+    type: Textarea
+    rows: 3
+  - identifier: consent_text
+    type: Textarea
+    required: true
+    enableRichtext: true
+    richtextConfiguration: 'fs_minimal'

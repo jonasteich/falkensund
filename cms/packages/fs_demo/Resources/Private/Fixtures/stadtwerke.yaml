@@ -1,0 +1,362 @@
+- id: 1
+  title: Stadtwerke Falkensund
+  nav_title: Start
+  slug: /
+  root: 1
+  # New pages belong to the editors of this site, whoever creates them. Everybody with this page tree as a mount
+  # (translators) may work on the content.
+  TSconfig: "TCEMAIN.permissions.groupid = 1\nTCEMAIN.permissions.group = show,editcontent,edit,new,delete\nTCEMAIN.permissions.everybody = show,editcontent"
+  perms_groupid: 1
+  perms_group: 27
+  perms_everybody: 17
+  layout: landing
+  abstract: Strom, Wärme, Wasser und Glasfaser für Falkensund.
+  en: {title: Falkensund Utilities, nav_title: Home, abstract: 'Power, heat, water and fibre for Falkensund.'}
+  ls: {title: Stadtwerke Falkensund, nav_title: Start, abstract: Wir bringen Strom und Wasser zu Ihnen.}
+  content:
+    - {type: fs_stage, col: 1, fs_variant: full, fs_eyebrow: 'Strom, Wärme, Wasser, Glasfaser', header: Was unter Falkensund steckt, fs_text: '<p>412 Kilometer Leitungen, damit oben alles läuft. Finden Sie Ihren Tarif, melden Sie Ihren Zählerstand oder sehen Sie nach, wo gerade gebaut wird.</p>', files: {fs_image: hafen.jpg}, fs_cta_label: Tarif berechnen, fs_cta_link: 't3://page?uid=11', fs_cta2_label: Zählerstand melden, fs_cta2_link: 't3://page?uid=71', fs_show_outages: 1, en: {fs_eyebrow: 'Power, heat, water, fibre', header: What lies beneath Falkensund, fs_text: '<p>412 kilometres of lines keep everything running above. Find your tariff, submit your meter reading or check where work is under way.</p>', fs_cta_label: Calculate tariff, fs_cta2_label: Submit meter reading}, ls: {fs_eyebrow: Ihre Stadtwerke, header: Wir sind für Sie da, fs_text: '<p>Wir bringen Strom zu Ihnen.</p><p>Wir bringen Wasser zu Ihnen.</p><p>Wir helfen bei Störungen.</p>', fs_cta_label: Strom, fs_cta2_label: Zähler melden}}
+    - type: fs_teaser_cards
+      header: Alles aus einer Hand
+      fs_intro: Vier Netze, ein Team, eine Rechnung.
+      fs_columns: 4
+      en: {header: Everything from one source, fs_intro: 'Four networks, one team, one bill.'}
+      items:
+        fs_cards:
+          - {title: Strom, text: Ökostrom aus dem Windpark vor der Küste., icon: power, link: 't3://page?uid=11', en: {title: Power, text: Green electricity from the offshore wind farm.}}
+          - {title: Fernwärme, text: Wärme aus dem Sund statt aus dem Heizkeller., icon: heat, link: 't3://page?uid=13', en: {title: District heating, text: Heat from the sea instead of the boiler room.}}
+          - {title: Trinkwasser, text: Aus sieben Brunnen im Quellental., icon: water, link: 't3://page?uid=21', en: {title: Drinking water, text: From seven wells in the Quellental valley.}}
+          - {title: Glasfaser, text: 'Bis 2028 bekommt jedes Haus einen Anschluss.', icon: fiber, badge: Neu am Nordufer, link: 't3://page?uid=22', en: {title: Fibre, text: Every house will be connected by 2028., badge: New on the north shore}}
+    - {type: fs_outage_ticker, header: Läuft gerade alles?, fs_commodity: all, fs_show_planned: 1, en: {header: Is everything running?}, ls: {header: Gibt es eine Störung?}}
+    - type: fs_section
+      header: Falkensund heizt um
+      fs_tone: petrol
+      en: {header: Falkensund is changing its heating}
+      children:
+        201:
+          - {type: textmedia, header: Bis 2035 ohne Gasheizung, header_layout: 3, imageorient: 25, bodytext: '<p>Eine Großwärmepumpe holt Wärme aus dem Wasser des Sunds. Schon 1.860 Haushalte sind angeschlossen, jede Woche kommen elf dazu.</p><p><a href="t3://page?uid=60">Zur Kampagne</a></p>', files: {assets: waerme.jpg}, en: {header: No gas boilers by 2035, bodytext: '<p>A large heat pump draws heat from the waters of the sound. 1,860 households are already connected and eleven more join every week.</p><p><a href="t3://page?uid=60">Visit the campaign</a></p>'}}
+    - type: fs_key_figures
+      header: Falkensund in Zahlen
+      en: {header: Falkensund in figures}
+      items:
+        fs_figures:
+          - {value: '412', unit: km, label: Leitungen unter der Stadt, en: {label: lines beneath the city}}
+          - {value: '78', unit: '%', label: Strom aus Wind und Sonne, trend: up, en: {label: power from wind and sun}}
+          - {value: '4,2', unit: Min., label: Stromausfall pro Haushalt und Jahr, trend: down, en: {value: '4.2', unit: min, label: power cuts per household and year}}
+    - {type: fs_article_teaser, header: Aus dem Magazin, fs_mode: latest, fs_limit: 3, fs_cta_label: Alle Artikel, fs_cta_link: 't3://page?uid=40', en: {header: From the magazine, fs_cta_label: All articles}}
+    - {type: fsevents_teaser, header: Kommen Sie vorbei, flex: {settings.limit: 3}, en: {header: Come and see us}}
+    - {type: fs_newsletter, col: 3, header: Einmal im Monat Post aus der Leitwarte, fs_text: 'Baustellen, Termine und ein Spartipp, der wirklich etwas bringt.', fs_consent_text: '<p>Ich möchte den Newsletter bekommen und habe die <a href="t3://page?uid=101">Datenschutzhinweise</a> gelesen. Abmelden geht jederzeit.</p>', en: {header: Monthly mail from the control room, fs_text: 'Construction sites, dates and one savings tip that really works.', fs_consent_text: '<p>I want to receive the newsletter and have read the <a href="t3://page?uid=101">privacy notice</a>. I can unsubscribe at any time.</p>'}}
+  children:
+    - id: 10
+      title: Energie
+      slug: /energie
+      abstract: Strom, Gas, Fernwärme und Laden.
+      en: {title: Energy, slug: /energy, abstract: 'Power, gas, heating and charging.'}
+      content:
+        - {type: fs_stage, col: 1, fs_variant: compact, header: Energie für Falkensund, fs_text: '<p>Was Sie brauchen und was es kostet.</p>', en: {header: Energy for Falkensund, fs_text: '<p>What you need and what it costs.</p>'}}
+        - type: fs_teaser_cards
+          header: ''
+          fs_columns: 2
+          en: {header: ''}
+          items:
+            fs_cards:
+              - {title: Strom, text: 'Drei Tarife, alle ohne Kleingedrucktes.', link: 't3://page?uid=11', files: {image: wind.jpg}, en: {title: Power, text: 'Three tariffs, no small print.'}}
+              - {title: Gas, text: Solange Sie es noch brauchen., link: 't3://page?uid=12', files: {image: nacht.jpg}, en: {title: Gas, text: As long as you still need it.}}
+              - {title: Fernwärme, text: Ein Anschluss statt Heizkeller., link: 't3://page?uid=13', files: {image: waerme.jpg}, en: {title: District heating, text: One connection instead of a boiler room.}}
+              - {title: Elektromobilität, text: 38 Ladepunkte in der Stadt., link: 't3://page?uid=14', files: {image: laden.jpg}, en: {title: Electric mobility, text: 38 charging points in the city.}}
+      children:
+        - id: 11
+          title: Strom
+          slug: /energie/strom
+          abstract: Ökostrom aus dem Windpark im Sund. Tarif berechnen und wechseln.
+          en: {title: Power, slug: /energy/power, abstract: Green electricity from the wind farm in the sound.}
+          content:
+            - {type: fs_stage, col: 1, fs_variant: split, fs_eyebrow: Strom, header: Der Wind steht gut, fs_text: '<p>78 Prozent unseres Stroms entstehen in Sichtweite. Den Rest kaufen wir aus Wasserkraft dazu.</p>', files: {fs_image: wind.jpg}, en: {fs_eyebrow: Power, header: The wind is in our favour, fs_text: '<p>78 percent of our electricity is generated within sight. The rest comes from hydropower.</p>'}}
+            - {type: fs_tariff_calculator, header: Was kostet Ihr Strom?, fs_intro: Postleitzahl und Jahresverbrauch genügen. Der Verbrauch steht auf Ihrer letzten Rechnung., fs_commodity: power, fs_default_consumption: 2500, fs_cta_link: 't3://page?uid=31', en: {header: What does your electricity cost?, fs_intro: Your postcode and annual consumption are enough. You will find it on your last bill.}}
+            - type: fs_chart
+              header: Woher unser Strom kommt
+              fs_text: Strommix 2025
+              fs_chart_type: donut
+              fs_unit: '%'
+              fs_source: 'Stromkennzeichnung 2025, eigene Erzeugung und Zukauf'
+              en: {header: Where our electricity comes from, fs_text: Electricity mix 2025, fs_source: 'Electricity labelling 2025, own generation and purchases'}
+              items:
+                fs_slices:
+                  - {label: Wind, amount: 61, en: {label: Wind}}
+                  - {label: Sonne, amount: 17, en: {label: Sun}}
+                  - {label: Wasserkraft, amount: 22, en: {label: Hydropower}}
+            - type: fs_steps
+              header: So wechseln Sie
+              fs_intro: Das dauert ungefähr fünf Minuten.
+              en: {header: How to switch, fs_intro: It takes about five minutes.}
+              items:
+                fs_steps:
+                  - {title: Tarif wählen, text: Rechnen Sie oben Ihren Preis aus., en: {title: Choose a tariff, text: Calculate your price above.}}
+                  - {title: Zählernummer eingeben, text: Sie steht auf dem Zähler und auf der Rechnung., en: {title: Enter your meter number, text: It is on your meter and on your bill.}}
+                  - {title: Zurücklehnen, text: 'Wir kündigen beim alten Anbieter. Der Strom fließt ohne Pause weiter.', en: {title: Sit back, text: We cancel with your old supplier. The power stays on.}}
+            - type: fs_accordion
+              header: Fragen zum Strom
+              fs_faq_schema: 1
+              en: {header: Questions about electricity}
+              items:
+                fs_faqs:
+                  - {question: Bin ich während des Wechsels ohne Strom?, answer: '<p>Nein. Sie werden immer versorgt, auch wenn beim Wechsel etwas schiefgeht.</p>', en: {question: Will I be without power while switching?, answer: '<p>No. You are always supplied, even if something goes wrong.</p>'}}
+                  - {question: Was passiert bei einem Umzug?, answer: '<p>Sagen Sie uns zwei Wochen vorher Bescheid, am einfachsten über das <a href="t3://page?uid=31">Kontaktformular</a>.</p>', en: {question: What happens when I move?, answer: '<p>Tell us two weeks in advance, preferably with the <a href="t3://page?uid=31">contact form</a>.</p>'}}
+                  - {question: Warum ist der Grundpreis so unterschiedlich?, answer: '<p>Ein hoher Grundpreis lohnt sich bei hohem Verbrauch, weil die Kilowattstunde dann weniger kostet.</p>', en: {question: Why do base prices differ so much?, answer: '<p>A higher base price pays off with high consumption, because each kilowatt hour costs less.</p>'}}
+        - id: 12
+          title: Gas
+          slug: /energie/gas
+          en: {title: Gas, slug: /energy/gas}
+          content:
+            - {type: fs_stage, col: 1, fs_variant: compact, header: Gas, fs_text: '<p>Wir liefern Gas, solange Sie es brauchen. Und helfen beim Umstieg.</p>', en: {header: Gas, fs_text: '<p>We supply gas as long as you need it. And help you switch.</p>'}}
+            - {type: fs_notice, header: Gasgeruch?, fs_level: danger, fs_text: '<p>Fenster auf, kein Licht schalten, Haus verlassen. Dann von draußen anrufen: <a href="tel:045592002222">04559 200-2222</a>.</p>', en: {header: Smell of gas?, fs_text: '<p>Open the windows, do not touch light switches, leave the house. Then call from outside: <a href="tel:045592002222">04559 200-2222</a>.</p>'}}
+            - {type: fs_tariff_calculator, header: Gaspreis berechnen, fs_commodity: gas, fs_default_consumption: 12000, fs_cta_link: 't3://page?uid=31', en: {header: Calculate your gas price}}
+        - id: 13
+          title: Fernwärme
+          slug: /energie/fernwaerme
+          layout: sidebar
+          abstract: Wärme aus dem Wasser des Sunds.
+          en: {title: District heating, slug: /energy/district-heating, abstract: Heat from the waters of the sound.}
+          content:
+            - {type: fs_stage, col: 1, fs_variant: split, fs_eyebrow: Fernwärme, header: Wärme aus vier Grad kaltem Wasser, fs_text: '<p>Klingt widersprüchlich, funktioniert aber seit drei Wintern.</p>', files: {fs_image: waerme.jpg}, en: {fs_eyebrow: District heating, header: Heat from water at four degrees, fs_text: '<p>It sounds contradictory, but it has worked for three winters.</p>'}}
+            - {type: text, header: Ein Kühlschrank rückwärts, bodytext: '<p>Die Großwärmepumpe am Hafen saugt jede Sekunde 800 Liter Meerwasser an und entzieht ihm zwei Grad Wärme. Verdichtet wird daraus 85 Grad heißes Wasser, das durch 64 Kilometer Rohr in die Häuser fließt.</p><p>In Ihrem Keller bleibt eine Übergabestation von der Größe eines Rucksacks. Kein Kessel, kein Schornstein, kein Tank.</p>', en: {header: A fridge in reverse, bodytext: '<p>Every second the large heat pump at the harbour draws in 800 litres of seawater and takes two degrees of heat from it. Compressed, this becomes water at 85 degrees, which flows into the houses through 64 kilometres of pipe.</p>'}}
+            - type: fs_columns_2
+              header: ''
+              en: {header: ''}
+              children:
+                201: [{type: text, header: Was es kostet, header_layout: 3, bodytext: '<p>Der Anschluss kostet 4.900 Euro, 40 Prozent davon übernimmt derzeit die Förderung.</p>', en: {header: What it costs, bodytext: '<p>The connection costs 4,900 euros, 40 percent of which is currently covered by funding.</p>'}}]
+                202: [{type: text, header: Wie lange es dauert, header_layout: 3, bodytext: '<p>Vom Antrag bis zur warmen Heizung vergehen im Schnitt 14 Wochen. Gebuddelt wird an zwei Tagen.</p>', en: {header: How long it takes, bodytext: '<p>On average it takes 14 weeks from application to warm radiators. Digging takes two days.</p>'}}]
+            - type: fs_timeline
+              header: Der Ausbauplan
+              en: {header: Expansion plan}
+              items:
+                fs_milestones:
+                  - {period: '2023', title: Wärmepumpe geht ans Netz, text: Die ersten 340 Haushalte am Hafen., state: done, en: {title: Heat pump goes online, text: The first 340 households at the harbour.}}
+                  - {period: '2026', title: Altstadt, text: 'Seilergasse, Pierstraße, Am Speicher.', state: current, en: {title: Old town}}
+                  - {period: '2029', title: Nordufer und Sundblick, text: Zusammen mit den Glasfaserarbeiten., state: planned, en: {title: North shore and Sundblick, text: Together with the fibre works.}}
+            - {type: fs_contact, col: 2, header: Fragen zum Anschluss?, fs_intro: Idris Okonjo kennt jedes Rohr., fs_persons: '2', en: {header: Questions about your connection?, fs_intro: Idris Okonjo knows every pipe.}}
+            - {type: fsevents_teaser, col: 2, header: Termine zum Thema Wärme, flex: {settings.limit: 2, settings.category: 3}, en: {header: Dates on heating}}
+        - id: 14
+          title: Elektromobilität
+          slug: /energie/elektromobilitaet
+          en: {title: Electric mobility, slug: /energy/electric-mobility}
+          content:
+            - {type: fs_stage, col: 1, fs_variant: split, header: 38-mal laden, fs_text: '<p>Am Hafen, am Bahnhof, vor dem Hallenbad. Mit Karte, App oder Bankkarte.</p>', files: {fs_image: laden.jpg}, en: {header: 38 places to charge, fs_text: '<p>At the harbour, at the station, in front of the pool. By card, app or bank card.</p>'}}
+            - {type: table, header: Preise an unseren Säulen, table_header_position: 1, bodytext: "Leistung|Mit Falkenstrom|Ohne Vertrag\nbis 22 kW|39 ct/kWh|49 ct/kWh\nab 50 kW|52 ct/kWh|62 ct/kWh", en: {header: Prices at our stations, bodytext: "Power|With Falkenstrom|Without contract\nup to 22 kW|39 ct/kWh|49 ct/kWh\nfrom 50 kW|52 ct/kWh|62 ct/kWh"}}
+    - id: 20
+      title: Netze
+      slug: /netze
+      abstract: Wasser, Glasfaser und alles, was gerade gebaut wird.
+      en: {title: Networks, slug: /networks, abstract: 'Water, fibre and everything under construction.'}
+      content:
+        - {type: fs_stage, col: 1, fs_variant: compact, header: Unsere Netze, fs_text: '<p>Fünf Leitungsnetze liegen unter der Stadt. Wir halten sie in Schuss.</p>', en: {header: Our networks, fs_text: '<p>Five networks lie beneath the city. We keep them in shape.</p>'}}
+        - {type: menu_subpages, header: Mehr erfahren, pages: '20', en: {header: Find out more}}
+      children:
+        - id: 21
+          title: Trinkwasser
+          slug: /netze/trinkwasser
+          en: {title: Drinking water, slug: /networks/drinking-water}
+          content:
+            - {type: fs_stage, col: 1, fs_variant: split, fs_eyebrow: Wasser, header: Sieben Brunnen im Quellental, fs_text: '<p>Unser Wasser ist 60 Jahre alt, wenn es bei Ihnen ankommt. So lange braucht der Regen bis zum Brunnen.</p>', files: {fs_image: wasserwerk.jpg}, en: {fs_eyebrow: Water, header: Seven wells in the Quellental valley, fs_text: '<p>Our water is 60 years old when it reaches you. That is how long rain takes to reach the well.</p>'}}
+            - {type: table, header: Werte im Reinwasser, table_header_position: 1, bodytext: "Stoff|Gemessen|Grenzwert\nHärte|14 °dH (mittel)|–\nNitrat|4,1 mg/l|50 mg/l\nNatrium|18 mg/l|200 mg/l", table_caption: 'Messung vom Oktober 2026', en: {header: Values in our drinking water, bodytext: "Substance|Measured|Limit\nHardness|14 °dH (medium)|–\nNitrate|4.1 mg/l|50 mg/l\nSodium|18 mg/l|200 mg/l", table_caption: Measured in October 2026}}
+        - id: 22
+          title: Glasfaser
+          slug: /netze/glasfaser
+          en: {title: Fibre, slug: /networks/fibre}
+          content:
+            - {type: fs_stage, col: 1, fs_variant: split, fs_eyebrow: Glasfaser, header: 'Einmal graben, alles verlegen', fs_text: '<p>Wo wir für Fernwärme aufmachen, legen wir Glasfaser gleich mit.</p>', files: {fs_image: glasfaser.jpg}, en: {fs_eyebrow: Fibre, header: 'Dig once, lay everything', fs_text: '<p>Where we dig for district heating, we lay fibre as well.</p>'}}
+            - type: fs_chart
+              header: Ausbau nach Stadtteil
+              fs_text: Angeschlossene Häuser
+              fs_chart_type: bar
+              fs_unit: '%'
+              fs_source: Stand November 2026
+              en: {header: Roll-out by district, fs_text: Connected houses, fs_source: As of November 2026}
+              items:
+                fs_slices:
+                  - {label: Hafenviertel, amount: 96, en: {label: Harbour}}
+                  - {label: Altstadt, amount: 71, en: {label: Old town}}
+                  - {label: Nordufer, amount: 38, en: {label: North shore}}
+                  - {label: Sundblick, amount: 12, en: {label: Sundblick}}
+        - id: 23
+          title: Störungen und Baustellen
+          slug: /netze/stoerungen
+          abstract: Aktuelle Störungen, geplante Arbeiten und Rufnummern.
+          en: {title: Outages and works, slug: /networks/outages, abstract: 'Current outages, planned works and phone numbers.'}
+          ls: {title: Störungen, slug: /stoerungen, abstract: Hier steht was gerade nicht funktioniert.}
+          content:
+            - {type: fs_stage, col: 1, fs_variant: compact, header: Störungen und Baustellen, fs_text: '<p>Diese Seite kommt direkt aus unserer Leitwarte.</p>', en: {header: Outages and works, fs_text: '<p>This page comes straight from our control room.</p>'}, ls: {header: Störungen, fs_text: '<p>Haben Sie keinen Strom?</p><p>Haben Sie kein Wasser?</p><p>Schauen Sie hier nach.</p>'}}
+            - {type: fs_outage_ticker, header: Aktuelle Lage, fs_commodity: all, fs_show_planned: 1, en: {header: Current situation}, ls: {header: Das ist gerade los}}
+            - {type: fs_notice, header: Störung melden, fs_level: warning, fs_text: '<p>Tag und Nacht unter <a href="tel:045592002222">04559 200-2222</a>. Bei Gasgeruch bitte immer von draußen anrufen.</p>', en: {header: Report an outage, fs_text: '<p>Day and night on <a href="tel:045592002222">04559 200-2222</a>. If you smell gas, always call from outside.</p>'}, ls: {header: Rufen Sie uns an, fs_text: '<p>Die Nummer ist: <a href="tel:045592002222">04559 200-2222</a>.</p><p>Sie können am Tag anrufen.</p><p>Sie können in der Nacht anrufen.</p>'}}
+    - id: 30
+      title: Service
+      slug: /service
+      abstract: 'Kontakt, Kundencenter, Fragen und Antworten.'
+      en: {title: Service, slug: /service, abstract: 'Contact, customer centre, questions and answers.'}
+      content:
+        - {type: fs_stage, col: 1, fs_variant: compact, header: Wie können wir helfen?, en: {header: How can we help?}}
+        - type: fs_teaser_cards
+          header: ''
+          fs_columns: 3
+          en: {header: ''}
+          items:
+            fs_cards:
+              - {title: Zählerstand melden, text: 'Im Kundenportal, dauert eine Minute.', icon: service, link: 't3://page?uid=71', en: {title: Submit a meter reading, text: 'In the customer portal, takes a minute.'}}
+              - {title: Nachricht schreiben, text: Antwort in zwei Werktagen., icon: service, link: 't3://page?uid=31', en: {title: Send a message, text: Reply within two working days.}}
+              - {title: Vorbeikommen, text: 'Kundencenter am Hafen, Pierstraße 12.', icon: service, link: 't3://page?uid=34', en: {title: Visit us, text: 'Harbour customer centre, Pierstraße 12.'}}
+      children:
+        - id: 31
+          title: Kontakt
+          slug: /service/kontakt
+          layout: sidebar
+          en: {title: Contact, slug: /service/contact}
+          ls: {title: Kontakt, slug: /kontakt}
+          content:
+            - {type: fs_stage, col: 1, fs_variant: compact, header: Schreiben Sie uns, en: {header: Write to us}, ls: {header: So erreichen Sie uns, fs_text: '<p>Sie können uns anrufen.</p><p>Sie können uns schreiben.</p>'}}
+            - {type: form_formframework, header: Kontaktformular, form: 'EXT:fs_sitepackage/Resources/Private/Forms/contact.form.yaml', en: {header: Contact form}}
+            - {type: fs_contact, col: 2, header: Lieber persönlich?, fs_intro: 'Merle Janssen und ihr Team, Montag bis Freitag ab 9 Uhr.', fs_persons: '1', en: {header: Prefer to talk?, fs_intro: 'Merle Janssen and her team, Monday to Friday from 9 am.'}}
+        - {id: 32, title: Newsletter, slug: /service/newsletter, en: {title: Newsletter, slug: /service/newsletter}, content: [{type: fs_stage, col: 1, fs_variant: compact, header: Newsletter, en: {header: Newsletter}}, {type: fs_newsletter, header: Post aus der Leitwarte, fs_text: Einmal im Monat. Welche Themen möchten Sie lesen?, fs_consent_text: '<p>Ich möchte den Newsletter bekommen und habe die <a href="t3://page?uid=101">Datenschutzhinweise</a> gelesen. Abmelden geht jederzeit.</p>', en: {header: Mail from the control room, fs_text: Once a month. Which topics would you like to read?, fs_consent_text: '<p>I want to receive the newsletter and have read the <a href="t3://page?uid=101">privacy notice</a>.</p>'}}]}
+        - id: 34
+          title: Kundencenter
+          slug: /service/kundencenter
+          en: {title: Customer centre, slug: /service/customer-centre}
+          content:
+            - {type: fs_stage, col: 1, fs_variant: compact, header: Kundencenter am Hafen, en: {header: Harbour customer centre}}
+            - {type: fs_locations, header: Anfahrt und Öffnungszeiten, fs_locations: '1', en: {header: Directions and opening hours}}
+            - {type: text, header: Ablesekalender 2027, fe_group: '1', bodytext: '<p>Nur für unsere Kundschaft: Straßen im Bezirk Hafen lesen wir vom 11. bis 15. Januar ab.</p>', en: {header: Meter reading calendar 2027, bodytext: '<p>For our customers only: we read meters in the harbour district from 11 to 15 January.</p>'}}
+            - {type: fs_downloads, header: Formulare zum Mitnehmen, files: {fs_files: einzugsermaechtigung.txt}, en: {header: Forms to take away}}
+    - id: 40
+      title: Magazin
+      slug: /magazin
+      abstract: Geschichten aus dem Untergrund.
+      en: {title: Magazine, slug: /magazine, abstract: Stories from underground.}
+      content:
+        - {type: fs_stage, col: 1, fs_variant: compact, header: Magazin, fs_text: '<p>Geschichten aus dem Untergrund.</p>', en: {header: Magazine, fs_text: '<p>Stories from underground.</p>'}}
+        - {type: fsmagazine_list, header: '', en: {header: ''}}
+      children:
+        - id: 41
+          type: article
+          title: Drei Häuser, eine Wärmepumpe
+          subtitle: Wie die Seilergasse gemeinsam ihre Heizkeller leerräumte
+          slug: /magazin/drei-haeuser-eine-waermepumpe
+          abstract: 'In der Seilergasse teilen sich drei Familien einen Anschluss. Ein Besuch zwischen Rohren, Kuchen und Kostenvoranschlägen.'
+          categories: '2,3'
+          fs_article_type: story
+          fs_published_at: '@-3 days 08:00'
+          fs_author: 3
+          fs_featured: 1
+          fs_related: '42,43'
+          files: {media: waerme.jpg}
+          en: {title: 'Three houses, one heat pump', subtitle: How Seilergasse cleared out its boiler rooms together, slug: /magazine/three-houses-one-heat-pump, abstract: 'In Seilergasse three families share one connection. A visit between pipes, cake and cost estimates.'}
+          content:
+            - {type: text, header: '', bodytext: '<p>Im Keller von Hausnummer 4 riecht es noch nach Öl, aber der Tank ist weg. An seiner Stelle steht jetzt ein Tischkicker.</p><p>„Wir haben uns einmal im Monat zum Kuchen getroffen und irgendwann nur noch über Heizungen geredet“, erzählt Anwohnerin Tomma Brandt. Drei Häuser, gebaut 1908, 1911 und 1954, drei Heizungen am Ende ihres Lebens.</p>', en: {bodytext: '<p>The cellar of number 4 still smells of oil, but the tank is gone. A table football stands in its place.</p><p>“We used to meet for cake once a month and at some point we only talked about heating,” says resident Tomma Brandt.</p>'}}
+            - {type: fs_quote, fs_quote: Allein hätte ich mich nicht getraut. Zu dritt war es fast ein Straßenfest., fs_source: 'Tomma Brandt, Seilergasse 4', en: {fs_quote: I would not have dared on my own. With three of us it was almost a street party., fs_source: 'Tomma Brandt, Seilergasse 4'}}
+            - {type: text, header: Was der Umstieg gekostet hat, bodytext: '<p>Pro Haus waren es nach Abzug der Förderung 9.400 Euro. Im ersten Winter sank die Rechnung um 31 Prozent. Der Graben war nach zwei Tagen wieder zu.</p>', en: {header: What the switch cost, bodytext: '<p>After funding it came to 9,400 euros per house. In the first winter the bill dropped by 31 percent.</p>'}}
+            - type: fs_key_figures
+              header: Die Seilergasse in Zahlen
+              en: {header: Seilergasse in figures}
+              items:
+                fs_figures:
+                  - {value: '3', unit: Häuser, label: an einem Anschluss, en: {unit: houses, label: on one connection}}
+                  - {value: '31', unit: '%', label: weniger Heizkosten, trend: down, en: {label: lower heating costs}}
+        - id: 42
+          type: article
+          title: Warum wir nachts Wasser suchen
+          subtitle: Mit Horchgerät und Thermoskanne unterwegs
+          slug: /magazin/warum-wir-nachts-wasser-suchen
+          abstract: Lecks hört man am besten, wenn die Stadt schläft. Unterwegs mit dem Suchtrupp.
+          categories: '4,6'
+          fs_article_type: story
+          fs_published_at: '@-17 days 08:00'
+          fs_author: 3
+          files: {media: nacht.jpg}
+          en: {title: Why we look for water at night, subtitle: Out with a listening device and a thermos flask, slug: /magazine/why-we-look-for-water-at-night, abstract: Leaks are easiest to hear when the city sleeps.}
+          content:
+            - {type: text, header: '', bodytext: '<p>Um zwei Uhr früh verbraucht Falkensund so gut wie kein Wasser. Fließt trotzdem etwas, ist irgendwo ein Rohr undicht. Dann rückt Henning Voss mit seinem Team aus.</p><p>Das Horchgerät sieht aus wie ein Spazierstock mit Kopfhörern. „Ein Leck klingt wie leises Zischen“, sagt er. „Ein Kühlschrank leider auch.“</p>', en: {bodytext: '<p>At two in the morning Falkensund uses next to no water. If something is still flowing, there is a leaking pipe somewhere.</p>'}}
+            - {type: textmedia, header: '', imageorient: 0, bodytext: '', files: {assets: baustelle.jpg}, en: {header: ''}}
+        - {id: 43, type: article, title: 'Fünf Spartipps und einer, der nichts bringt', subtitle: Nachgemessen statt nachgeplappert, slug: /magazin/fuenf-spartipps, abstract: 'Wir haben sechs bekannte Tipps in echten Wohnungen gemessen.', categories: '5', fs_article_type: story, fs_published_at: '@-40 days 08:00', fs_author: 3, files: {media: solar.jpg}, en: {title: Five savings tips and one that does nothing, subtitle: Measured instead of repeated, slug: /magazine/five-savings-tips, abstract: We measured six well-known tips in real flats.}, content: [{type: text, header: '', bodytext: '<ol><li>Heizung ein Grad kälter: minus 6 Prozent.</li><li>Sparduschkopf: minus 38 Euro im Monat bei vier Personen.</li><li>Kühlschrank auf 7 Grad: minus 11 Euro im Jahr.</li><li>Wäsche an der Luft trocknen: minus 90 Euro im Jahr.</li><li>Dichtung am Fenster erneuern: minus 4 Prozent.</li></ol><p>Und der sechste? Handy-Ladegeräte ausstecken. Ersparnis: 40 Cent im Jahr.</p>', en: {bodytext: '<ol><li>Heating one degree lower: minus 6 percent.</li><li>Water-saving shower head: minus 38 euros a month for four people.</li></ol>'}}]}
+        - {id: 44, type: article, title: Preise für Strom sinken zum 1. Februar, subtitle: Pressemitteilung, slug: /magazin/strompreise-sinken, abstract: 'Der Arbeitspreis im Tarif Falkenstrom Grün sinkt um 1,2 Cent.', categories: '2', fs_article_type: press, fs_published_at: '@-1 day 10:00', files: {media: wind.jpg}, en: {title: Electricity prices drop on 1 February, subtitle: Press release, slug: /magazine/electricity-prices-drop, abstract: The unit price of Falkenstrom Green falls by 1.2 cents.}, content: [{type: text, header: '', bodytext: '<p>Die Stadtwerke Falkensund senken zum 1. Februar den Preis für Strom. Grund sind gesunkene Netzentgelte und ein windreicher Herbst.</p>', en: {bodytext: '<p>Falkensund Utilities will lower the price of electricity on 1 February.</p>'}}]}
+        - {id: 45, type: article, title: Geheim bis nächste Woche, subtitle: Geplante Veröffentlichung, slug: /magazin/geheim, abstract: Dieser Artikel darf erst in sieben Tagen erscheinen., categories: '6', fs_article_type: news, fs_published_at: '@+7 days 08:00', content: [{type: text, header: '', bodytext: '<p>Noch nicht öffentlich.</p>'}]}
+        - {id: 46, type: article, title: Neue Azubis in der Leitwarte, subtitle: Sechs junge Leute und 412 Kilometer Leitung, slug: /magazin/neue-azubis, abstract: 'Seit September lernen sechs Azubis, was unter der Stadt passiert.', categories: '6', fs_article_type: news, fs_published_at: '@-60 days 08:00', fs_author: 3, files: {media: werkstatt.jpg}, content: [{type: text, header: '', bodytext: '<p>Den ersten Kurzschluss gab es am zweiten Tag, im Übungsraum und mit Absicht.</p>'}]}
+    - id: 50
+      title: Veranstaltungen
+      slug: /veranstaltungen
+      en: {title: Events, slug: /events}
+      content:
+        - {type: fs_stage, col: 1, fs_variant: compact, header: Veranstaltungen, fs_text: '<p>Führungen, Infoabende, Reparaturtreffen.</p>', en: {header: Events, fs_text: '<p>Tours, information evenings, repair sessions.</p>'}}
+        - {type: fsevents_calendar, header: '', en: {header: ''}}
+    - {id: 51, title: Anmeldung verwalten, slug: /anmeldung, hidden_in_menu: 1, no_index: 1, en: {title: Manage registration, slug: /registration}, content: [{type: fsevents_manage, header: Ihre Anmeldung, bodytext: '', en: {header: Your registration}}]}
+    - id: 60
+      type: campaign
+      title: Falkensund heizt um
+      slug: /heizt-um
+      hidden_in_menu: 1
+      subtitle: Die Wärmekampagne
+      abstract: 3.000 Haushalte bis zum Sommer.
+      fs_theme: sun
+      fs_claim: 3.000 Haushalte. Ein Sund. Null Schornsteine.
+      fs_campaign_end: '@+120 days 23:59'
+      fs_hashtag: heiztum
+      fs_goal_target: 3000
+      fs_goal_current: 1860
+      fs_goal_unit: Haushalte
+      categories: '3'
+      files: {media: waerme.jpg}
+      en: {title: Falkensund changes its heating, slug: /new-heating, subtitle: The heating campaign, abstract: 3000 households by summer., fs_claim: '3,000 households. One sound. Zero chimneys.', fs_goal_unit: households}
+      content:
+        - {type: fs_stage, col: 1, fs_variant: full, fs_eyebrow: '#heiztum', header: Falkensund heizt um, fs_text: '<p>3.000 Haushalte. Ein Sund. Null Schornsteine.</p>', files: {fs_image: waerme.jpg}, fs_cta_label: Zum Infoabend, fs_cta_link: 't3://page?uid=50', en: {header: Falkensund changes its heating, fs_text: '<p>3,000 households. One sound. Zero chimneys.</p>', fs_cta_label: To the information evening}}
+        - {type: fs_countdown, header: So lange gilt der Umstiegsbonus, fs_target: '@+120 days 23:59', fs_text: "500 Euro für alle, die sich vorher anmelden.", fs_expired_text: Die Bonusaktion ist beendet., fs_cta_label: Bonus sichern, fs_cta_link: 't3://page?uid=31', en: {header: The switching bonus ends in, fs_text: 500 euros for everyone who signs up before., fs_expired_text: The bonus campaign has ended., fs_cta_label: Get the bonus}}
+        - {type: fs_quote, fs_quote: Ich habe den Heizkeller vermisst. Ungefähr eine Stunde lang., fs_source: 'Karl-Heinz Petersen, Am Speicher', en: {fs_quote: I missed the boiler room. For about an hour., fs_source: 'Karl-Heinz Petersen, Am Speicher'}}
+        - {type: fs_cta_banner, col: 3, header: Steht Ihre Straße schon auf dem Plan?, fs_text: Wir schauen nach und melden uns in zwei Tagen., fs_cta_label: Adresse prüfen lassen, fs_cta_link: 't3://page?uid=31', fs_tone: signal, en: {header: Is your street on the plan yet?, fs_text: We will check and get back to you in two days., fs_cta_label: Have your address checked}}
+    - {id: 61, type: campaign, title: Winterwette 2025, slug: /winterwette, hidden_in_menu: 1, subtitle: Abgeschlossene Kampagne, fs_theme: night, fs_claim: Schaffen wir 10 Prozent weniger?, fs_campaign_end: '@-200 days 23:59', fs_goal_target: 10, fs_goal_current: 12, fs_goal_unit: Prozent gespart, fs_ended_text: '<p>Wette gewonnen! Zusammen haben wir 12 Prozent gespart. Danke an alle, die mitgemacht haben.</p>', fs_successor: 't3://page?uid=60', files: {media: nacht.jpg}, content: [{type: fs_stage, col: 1, fs_variant: full, header: Winterwette 2025, files: {fs_image: nacht.jpg}}, {type: text, header: Jetzt mitwetten, bodytext: '<p>Dieser Aufruf ist nach dem Ende der Kampagne nicht mehr zu sehen.</p>'}]}
+    - id: 70
+      title: Anmelden
+      slug: /anmelden
+      layout: portal
+      hidden_in_menu: 1
+      no_index: 1
+      en: {title: Log in, slug: /log-in}
+      content:
+        - {type: felogin_login, header: Kundenportal, en: {header: Customer portal}}
+      children:
+        - {id: 71, title: Mein Konto, slug: /mein-konto, layout: portal, hidden_in_menu: 1, no_index: 1, fe_group: '1', en: {title: My account, slug: /my-account}, content: [{type: fsservice_portal, header: Meine Zähler, en: {header: My meters}}]}
+    - {id: 80, title: Suche, slug: /suche, hidden_in_menu: 1, no_index: 1, en: {title: Search, slug: /search}, ls: {title: Suche, slug: /suche}, content: [{type: fs_search, header: Suche, en: {header: Search}, ls: {header: Suche}}]}
+    - id: 90
+      title: Meta-Navigation
+      doktype: 254
+      slug: /meta
+      en: {title: Meta navigation, slug: /meta}
+      children:
+        - {id: 91, title: Störungen, doktype: 4, shortcut: 23, slug: /meta/stoerungen, en: {title: Outages, slug: /meta/outages}}
+        - {id: 92, title: Kontakt, doktype: 4, shortcut: 31, slug: /meta/kontakt, en: {title: Contact, slug: /meta/contact}}
+        - {id: 93, title: Bäder, doktype: 3, link: 't3://page?uid=500', slug: /meta/baeder, en: {title: Pools, slug: /meta/pools}}
+    - id: 95
+      title: Fußzeile
+      doktype: 254
+      slug: /fuss
+      en: {title: Footer, slug: /footer}
+      children:
+        - id: 96
+          title: Unternehmen
+          doktype: 254
+          slug: /unternehmen-menue
+          en: {title: Company, slug: /company-menu}
+          children:
+            - id: 97
+              title: Über uns
+              slug: /ueber-uns
+              en: {title: About us, slug: /about-us}
+              content:
+                - {type: fs_stage, col: 1, fs_variant: split, header: 214 Leute und ein Leitungsplan, fs_text: '<p>Seit 1894 halten wir Falkensund am Laufen.</p>', files: {fs_image: werkstatt.jpg}, en: {header: 214 people and one network map, fs_text: '<p>We have kept Falkensund running since 1894.</p>'}}
+                - {type: fs_contact, header: Das Leitungsteam, fs_persons: '1,2,4', en: {header: The management team}}
+                - {type: fs_gallery, header: Bei der Arbeit, files: {fs_images: 'baustelle.jpg,wasserwerk.jpg,werkstatt.jpg,nacht.jpg'}, en: {header: At work}}
+            - {id: 98, title: Magazin, doktype: 4, shortcut: 40, slug: /menue-magazin, en: {title: Magazine, slug: /menu-magazine}}
+        - id: 99
+          title: Rechtliches
+          doktype: 254
+          slug: /rechtliches-menue
+          en: {title: Legal, slug: /legal-menu}
+          children:
+            - {id: 100, title: Impressum, slug: /impressum, en: {title: Imprint, slug: /imprint}, content: [{type: text, header: Impressum, bodytext: '<p>Stadtwerke Falkensund, Pierstraße 12, 24599 Falkensund.</p><p>Stadt und Unternehmen sind erfunden. Diese Website ist eine Demo für TYPO3 14.</p>', en: {header: Imprint, bodytext: '<p>Falkensund Utilities, Pierstraße 12, 24599 Falkensund.</p><p>City and company are fictional. This website is a demo for TYPO3 14.</p>'}}]}
+            - {id: 101, title: Datenschutz, slug: /datenschutz, en: {title: Privacy, slug: /privacy}, content: [{type: text, header: Datenschutz, bodytext: '<p>Wir speichern nur, was wir für den jeweiligen Zweck brauchen.</p><ul><li>Newsletter: E-Mail-Adresse und Themen, bis Sie sich abmelden. Unbestätigte Adressen löschen wir nach 7 Tagen.</li><li>Veranstaltungen: Name, E-Mail-Adresse und Plätze, bis 90 Tage nach dem Termin.</li><li>Kundenportal: Zählerstände, solange Ihr Vertrag läuft.</li></ul>', en: {header: Privacy, bodytext: '<p>We only store what we need for the respective purpose.</p><ul><li>Newsletter: e-mail address and topics until you unsubscribe.</li><li>Events: name, e-mail address and seats until 90 days after the event.</li></ul>'}}]}
+            - {id: 102, title: Barrierefreiheit, slug: /barrierefreiheit, en: {title: Accessibility, slug: /accessibility}, content: [{type: text, header: Barrierefreiheit, bodytext: '<p>Diese Website soll für alle nutzbar sein, mit Tastatur, Vorlesesoftware und starker Vergrößerung. Wenn etwas nicht klappt, schreiben Sie uns.</p>', en: {header: Accessibility, bodytext: '<p>This website should work for everyone, with a keyboard, a screen reader and strong magnification. If something does not work, write to us.</p>'}}]}
+    - {id: 200, title: Daten, doktype: 254, slug: /daten, no_translation: 1, children: [{id: 201, title: Veranstaltungen, doktype: 254, slug: /daten/veranstaltungen}, {id: 202, title: Kundenservice, doktype: 254, perms_groupid: 3, perms_group: 17, slug: /daten/service}, {id: 203, title: Personen und Orte, doktype: 254, slug: /daten/orte}, {id: 204, title: Kundschaft, doktype: 254, slug: /daten/kundschaft}]}

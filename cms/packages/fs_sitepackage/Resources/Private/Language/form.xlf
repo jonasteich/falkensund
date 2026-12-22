@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="form.xlf">
+    <header/>
+    <body>
+      <trans-unit id="contact.element.contact.renderingOptions.submitButtonLabel">
+        <source>Send</source>
+      </trans-unit>
+      <trans-unit id="contact.element.concern.properties.label">
+        <source>Your concern</source>
+      </trans-unit>
+      <trans-unit id="contact.element.concern.renderingOptions.nextButtonLabel">
+        <source>Next</source>
+      </trans-unit>
+      <trans-unit id="contact.element.concern.renderingOptions.previousButtonLabel">
+        <source>Back</source>
+      </trans-unit>
+      <trans-unit id="contact.element.person.properties.label">
+        <source>Your details</source>
+      </trans-unit>
+      <trans-unit id="contact.element.person.renderingOptions.nextButtonLabel">
+        <source>Next</source>
+      </trans-unit>
+      <trans-unit id="contact.element.person.renderingOptions.previousButtonLabel">
+        <source>Back</source>
+      </trans-unit>
+      <trans-unit id="contact.element.topic.properties.label">
+        <source>What is it about?</source>
+      </trans-unit>
+      <trans-unit id="contact.element.topic.properties.prependOptionLabel">
+        <source>Please choose</source>
+      </trans-unit>
+      <trans-unit id="contact.element.topic.properties.options.contract">
+        <source>Contract and bill</source>
+      </trans-unit>
+      <trans-unit id="contact.element.topic.properties.options.moving">
+        <source>Moving house</source>
+      </trans-unit>
+      <trans-unit id="contact.element.topic.properties.options.meter">
+        <source>Meter</source>
+      </trans-unit>
+      <trans-unit id="contact.element.topic.properties.options.other">
+        <source>Something else</source>
+      </trans-unit>
+      <trans-unit id="contact.element.movingDate.properties.label">
+        <source>Moving date</source>
+      </trans-unit>
+      <trans-unit id="contact.element.message.properties.label">
+        <source>Your message</source>
+      </trans-unit>
+      <trans-unit id="contact.element.name.properties.label">
+        <source>Name</source>
+      </trans-unit>
+      <trans-unit id="contact.element.email.properties.label">
+        <source>E-mail</source>
+      </trans-unit>
+      <trans-unit id="contact.element.customerNumber.properties.label">
+        <source>Customer number (if you have one)</source>
+      </trans-unit>
+      <trans-unit id="contact.element.customerNumber.properties.elementDescription">
+        <source>Top right on your bill.</source>
+      </trans-unit>
+      <trans-unit id="contact.element.privacy.properties.label">
+        <source>I have read the privacy notice.</source>
+      </trans-unit>
+      <trans-unit id="contact.finisher.Confirmation.message">
+        <source>Thank you! We will get back to you within two working days.</source>
+      </trans-unit>
+      <trans-unit id="contact.finisher.EmailToReceiver.subject">
+        <source>Contact form: {topic}</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

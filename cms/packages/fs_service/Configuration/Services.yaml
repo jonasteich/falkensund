@@ -1,0 +1,25 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Falkensund\FsService\:
+    resource: '../Classes/*'
+    exclude:
+      - '../Classes/Domain/Model/*'
+      - '../Classes/Newsletter/{NewsletterMail,Subscription}.php'
+      - '../Classes/Meter/{ReadingRequest,ReadingRejected}.php'
+      - '../Classes/Tariff/Tariff.php'
+
+  dashboard.widget.fsOutages:
+    class: 'Falkensund\FsService\Dashboard\OutageWidget'
+    tags:
+      - name: dashboard.widget
+        identifier: 'fsOutages'
+        groupNames: 'content'
+        title: 'fs_service.messages:widget.outages.title'
+        description: 'fs_service.messages:widget.outages.description'
+        iconIdentifier: 'fs-service-module'
+        height: 'medium'
+        width: 'medium'

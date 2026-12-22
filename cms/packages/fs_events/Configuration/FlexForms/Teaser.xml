@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<T3DataStructure>
+    <sheets>
+        <sDEF>
+            <ROOT>
+                <sheetTitle>core.form.tabs:general</sheetTitle>
+                <type>array</type>
+                <el>
+                    <settings.limit>
+                        <label>fs_events.messages:flexform.limit</label>
+                        <config>
+                            <type>number</type>
+                            <default>3</default>
+                            <range>
+                                <lower>1</lower>
+                                <upper>12</upper>
+                            </range>
+                        </config>
+                    </settings.limit>
+                    <settings.category>
+                        <label>fs_events.messages:flexform.category</label>
+                        <config>
+                            <type>category</type>
+                            <relationship>oneToOne</relationship>
+                        </config>
+                    </settings.category>
+                </el>
+            </ROOT>
+        </sDEF>
+    </sheets>
+</T3DataStructure>

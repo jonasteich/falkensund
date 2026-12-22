@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Outage ticker</source>
+        <target>Störungsticker</target>
+      </trans-unit>
+      <trans-unit id="description" approved="yes">
+        <source>Live list of current and planned outages</source>
+        <target>Live-Liste aktueller und geplanter Störungen</target>
+      </trans-unit>
+      <trans-unit id="commodity.label" approved="yes">
+        <source>Commodity</source>
+        <target>Sparte</target>
+      </trans-unit>
+      <trans-unit id="commodity.items.all.label" approved="yes">
+        <source>All</source>
+        <target>Alle</target>
+      </trans-unit>
+      <trans-unit id="commodity.items.power.label" approved="yes">
+        <source>Power</source>
+        <target>Strom</target>
+      </trans-unit>
+      <trans-unit id="commodity.items.gas.label" approved="yes">
+        <source>Gas</source>
+        <target>Gas</target>
+      </trans-unit>
+      <trans-unit id="commodity.items.water.label" approved="yes">
+        <source>Water</source>
+        <target>Wasser</target>
+      </trans-unit>
+      <trans-unit id="commodity.items.heat.label" approved="yes">
+        <source>Heat</source>
+        <target>Wärme</target>
+      </trans-unit>
+      <trans-unit id="commodity.items.fiber.label" approved="yes">
+        <source>Fibre</source>
+        <target>Glasfaser</target>
+      </trans-unit>
+      <trans-unit id="show_planned.label" approved="yes">
+        <source>Include planned maintenance</source>
+        <target>Geplante Wartungen anzeigen</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

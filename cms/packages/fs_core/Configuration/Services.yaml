@@ -1,0 +1,21 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Falkensund\FsCore\:
+    resource: '../Classes/*'
+    exclude:
+      - '../Classes/DependencyInjection/*'
+      - '../Classes/Api/{ApiRoute,ApiProblem,ApiRequest}.php'
+
+  Falkensund\FsCore\DataProcessing\RecordJsonProcessor:
+    tags:
+      - { name: data.processor, identifier: fs-record }
+  Falkensund\FsCore\DataProcessing\FilesJsonProcessor:
+    tags:
+      - { name: data.processor, identifier: fs-files }
+  Falkensund\FsCore\DataProcessing\ContainerJsonProcessor:
+    tags:
+      - { name: data.processor, identifier: fs-container }

@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+## Description: Create or update the database schema
+## Usage: database
+## Example: "ddev database"
+set -euo pipefail
+cd /var/www/html/cms
+rm -rf var/cache
+if [ -z "$(mysql -N -B -e "SHOW TABLES LIKE 'be_users'")" ]; then
+    # No other core command works on an empty database. "setup" replaces settings.php, ours has to survive.
+    settings=config/system/settings.php
+    backup=$(mktemp)
+    cp "$settings" "$backup"
+    trap 'cat "$backup" > "$settings"; rm -f "$backup"' EXIT
+    vendor/bin/typo3 setup --force --no-interaction --server-type=other \
+        --driver=mysqli --host=db --port=3306 --dbname=db --username=db --password=db
+    cat "$backup" > "$settings"
+    rm -rf var/cache
+fi
+# Flush first: with an outdated schema in the cache new columns would be missed without any error.
+vendor/bin/typo3 cache:flush
+vendor/bin/typo3 extension:setup
+vendor/bin/typo3 language:update --no-interaction

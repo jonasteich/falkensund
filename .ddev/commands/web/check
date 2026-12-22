@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+## Description: Code style, static analysis, unit and functional tests
+## Usage: check
+## Example: "ddev check"
+set -euo pipefail
+cd /var/www/html/cms
+composer check
+cd /var/www/html/frontend
+npx nuxt prepare
+npx eslint .
+npx vue-tsc -b --noEmit
+npx vitest run

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Key figures</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Up to six figures with unit</source>
+      </trans-unit>
+      <trans-unit id="figures.label">
+        <source>Figures</source>
+      </trans-unit>
+      <trans-unit id="figures.value.label">
+        <source>Value</source>
+      </trans-unit>
+      <trans-unit id="figures.unit.label">
+        <source>Unit</source>
+      </trans-unit>
+      <trans-unit id="figures.label.label">
+        <source>Label</source>
+      </trans-unit>
+      <trans-unit id="figures.trend.label">
+        <source>Trend</source>
+      </trans-unit>
+      <trans-unit id="figures.trend.items.none.label">
+        <source>None</source>
+      </trans-unit>
+      <trans-unit id="figures.trend.items.up.label">
+        <source>Rising</source>
+      </trans-unit>
+      <trans-unit id="figures.trend.items.down.label">
+        <source>Falling</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

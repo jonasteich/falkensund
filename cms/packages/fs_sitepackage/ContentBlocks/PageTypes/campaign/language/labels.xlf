@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Campaign</source>
+      </trans-unit>
+      <trans-unit id="theme.label">
+        <source>Campaign theme</source>
+      </trans-unit>
+      <trans-unit id="theme.items.sun.label">
+        <source>Sun</source>
+      </trans-unit>
+      <trans-unit id="theme.items.tide.label">
+        <source>Tide</source>
+      </trans-unit>
+      <trans-unit id="theme.items.night.label">
+        <source>Night</source>
+      </trans-unit>
+      <trans-unit id="claim.label">
+        <source>Claim</source>
+      </trans-unit>
+      <trans-unit id="campaign_end.label">
+        <source>End of campaign</source>
+      </trans-unit>
+      <trans-unit id="hashtag.label">
+        <source>Hashtag</source>
+      </trans-unit>
+      <trans-unit id="goal_target.label">
+        <source>Goal: target value</source>
+      </trans-unit>
+      <trans-unit id="goal_current.label">
+        <source>Goal: current value</source>
+      </trans-unit>
+      <trans-unit id="goal_unit.label">
+        <source>Goal: unit</source>
+      </trans-unit>
+      <trans-unit id="ended_text.label">
+        <source>Text after the campaign</source>
+      </trans-unit>
+      <trans-unit id="successor.label">
+        <source>Successor page after end</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,37 @@
+routeEnhancers:
+  FsMagazineList:
+    type: Extbase
+    extension: FsMagazine
+    plugin: List
+    defaultController: 'Article::list'
+    routes:
+      - routePath: '/{page-label}/{page}'
+        _controller: 'Article::list'
+        _arguments: {page: page}
+      - routePath: '/{topic-label}/{topic}'
+        _controller: 'Article::list'
+        _arguments: {topic: topic}
+      - routePath: '/{topic-label}/{topic}/{page-label}/{page}'
+        _controller: 'Article::list'
+        _arguments: {topic: topic, page: page}
+    aspects:
+      page-label:
+        type: LocaleModifier
+        default: seite
+        localeMap:
+          - locale: 'en_.*'
+            value: page
+      topic-label:
+        type: LocaleModifier
+        default: thema
+        localeMap:
+          - locale: 'en_.*'
+            value: topic
+      page:
+        type: StaticRangeMapper
+        start: '1'
+        end: '500'
+      topic:
+        type: PersistedAliasMapper
+        tableName: sys_category
+        routeFieldName: fs_slug

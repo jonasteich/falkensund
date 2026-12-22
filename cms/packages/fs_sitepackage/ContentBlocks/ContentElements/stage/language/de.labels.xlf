@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Stage</source>
+        <target>Bühne</target>
+      </trans-unit>
+      <trans-unit id="description" approved="yes">
+        <source>Large page opener with image and up to two buttons</source>
+        <target>Großer Seiteneinstieg mit Bild und bis zu zwei Buttons</target>
+      </trans-unit>
+      <trans-unit id="eyebrow.label" approved="yes">
+        <source>Eyebrow</source>
+        <target>Dachzeile</target>
+      </trans-unit>
+      <trans-unit id="text.label" approved="yes">
+        <source>Text</source>
+        <target>Text</target>
+      </trans-unit>
+      <trans-unit id="image.label" approved="yes">
+        <source>Image</source>
+        <target>Bild</target>
+      </trans-unit>
+      <trans-unit id="cta_label.label" approved="yes">
+        <source>Button label</source>
+        <target>Button-Text</target>
+      </trans-unit>
+      <trans-unit id="cta_link.label" approved="yes">
+        <source>Button target</source>
+        <target>Button-Ziel</target>
+      </trans-unit>
+      <trans-unit id="cta2_label.label" approved="yes">
+        <source>Second button label</source>
+        <target>Zweiter Button-Text</target>
+      </trans-unit>
+      <trans-unit id="cta2_link.label" approved="yes">
+        <source>Second button target</source>
+        <target>Zweites Button-Ziel</target>
+      </trans-unit>
+      <trans-unit id="variant.label" approved="yes">
+        <source>Variant</source>
+        <target>Variante</target>
+      </trans-unit>
+      <trans-unit id="variant.items.split.label" approved="yes">
+        <source>Image on the right</source>
+        <target>Bild rechts</target>
+      </trans-unit>
+      <trans-unit id="variant.items.full.label" approved="yes">
+        <source>Full-width image</source>
+        <target>Bild vollflächig</target>
+      </trans-unit>
+      <trans-unit id="variant.items.compact.label" approved="yes">
+        <source>Compact, no image</source>
+        <target>Kompakt ohne Bild</target>
+      </trans-unit>
+      <trans-unit id="show_outages.label" approved="yes">
+        <source>Show live grid status</source>
+        <target>Live-Netzstatus anzeigen</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

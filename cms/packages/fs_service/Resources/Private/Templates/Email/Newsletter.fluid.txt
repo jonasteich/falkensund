@@ -1,0 +1,9 @@
+<f:layout name="Falkensund" />
+<f:section name="Main">{headline -> f:format.raw()}
+
+{greeting -> f:format.raw()}
+
+{text -> f:format.raw()}
+
+{action}: {actionUrl -> f:format.raw()}
+</f:section>

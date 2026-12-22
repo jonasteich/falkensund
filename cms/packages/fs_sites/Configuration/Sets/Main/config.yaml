@@ -1,0 +1,8 @@
+name: falkensund/stadtwerke
+label: 'Falkensund: Stadtwerke'
+dependencies:
+  - falkensund/base
+  - falkensund/magazine
+  - falkensund/events
+  - falkensund/search
+  - falkensund/service

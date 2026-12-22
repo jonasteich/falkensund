@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="module.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Events</source>
+      </trans-unit>
+      <trans-unit id="short_description">
+        <source>Registrations and seats</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Overview of all events with registrations, waiting lists and participant export.</source>
+      </trans-unit>
+      <trans-unit id="empty">
+        <source>No upcoming events with registration on pages you can access.</source>
+      </trans-unit>
+      <trans-unit id="seats">
+        <source>Seats</source>
+      </trans-unit>
+      <trans-unit id="waiting">
+        <source>Waiting</source>
+      </trans-unit>
+      <trans-unit id="unlimited">
+        <source>unlimited</source>
+      </trans-unit>
+      <trans-unit id="open">
+        <source>Show registrations</source>
+      </trans-unit>
+      <trans-unit id="back">
+        <source>All events</source>
+      </trans-unit>
+      <trans-unit id="export">
+        <source>Export CSV</source>
+      </trans-unit>
+      <trans-unit id="cancel">
+        <source>Cancel registration</source>
+      </trans-unit>
+      <trans-unit id="cancelled">
+        <source>The registration has been cancelled. The person is informed by e-mail.</source>
+      </trans-unit>
+      <trans-unit id="no_registrations">
+        <source>Nobody has registered yet.</source>
+      </trans-unit>
+      <trans-unit id="past">
+        <source>Include past events</source>
+      </trans-unit>
+      <trans-unit id="upcoming">
+        <source>Only upcoming events</source>
+      </trans-unit>
+      <trans-unit id="name">
+        <source>Name</source>
+      </trans-unit>
+      <trans-unit id="anonymised">
+        <source>Data removed</source>
+      </trans-unit>
+      <trans-unit id="time">
+        <source>Start</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

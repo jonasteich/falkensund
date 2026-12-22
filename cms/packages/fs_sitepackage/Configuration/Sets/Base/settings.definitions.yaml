@@ -1,0 +1,66 @@
+categories:
+  falkensund:
+    label: 'Falkensund'
+  falkensund.navigation:
+    label: 'Navigation'
+    parent: falkensund
+  falkensund.contact:
+    label: 'Kontakt'
+    parent: falkensund
+  falkensund.storage:
+    label: 'Speicherorte'
+    parent: falkensund
+settings:
+  falkensund.theme:
+    label: 'Frontend-Theme'
+    category: falkensund
+    type: string
+    default: 'stadtwerke'
+    enum:
+      stadtwerke: 'Stadtwerke'
+      baeder: 'Bäder'
+  falkensund.navigation.metaPid:
+    label: 'Ordner der Meta-Navigation'
+    category: falkensund.navigation
+    type: page
+    default: 0
+  falkensund.navigation.footerPid:
+    label: 'Ordner der Fußzeilen-Navigation'
+    category: falkensund.navigation
+    type: page
+    default: 0
+  falkensund.navigation.searchPid:
+    label: 'Suchseite'
+    category: falkensund.navigation
+    type: page
+    default: 0
+  falkensund.navigation.loginPid:
+    label: 'Login-Seite'
+    category: falkensund.navigation
+    type: page
+    default: 0
+  falkensund.navigation.accountPid:
+    label: 'Login-Seite'
+    category: falkensund.navigation
+    type: page
+    default: 0
+  falkensund.contact.phone:
+    label: 'Service-Telefon'
+    category: falkensund.contact
+    type: string
+    default: ''
+  falkensund.contact.emergencyPhone:
+    label: 'Störungs-Hotline'
+    category: falkensund.contact
+    type: string
+    default: ''
+  falkensund.contact.email:
+    label: 'E-Mail'
+    category: falkensund.contact
+    type: string
+    default: ''
+  falkensund.contact.address:
+    label: 'Anschrift'
+    category: falkensund.contact
+    type: string
+    default: ''

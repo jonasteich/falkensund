@@ -1,0 +1,66 @@
+# Without this flag EXT:solr refuses to index pages.
+config.index_enable = 1
+
+plugin.tx_solr {
+    index.queue {
+        pages {
+            # Default is "1,7": articles and campaigns have page types of their own.
+            allowedPageTypes = 1,1766391001,1766391002
+            additionalWhereClause = doktype IN (1,1766391001,1766391002) AND no_search = 0
+            fields {
+                title_textEdgeNgramS = title
+                kind_stringS = CASE
+                kind_stringS {
+                    key.field = doktype
+                    default = TEXT
+                    default.value = page
+                    1766391001 = TEXT
+                    1766391001.value = article
+                    1766391002 = TEXT
+                    1766391002.value = campaign
+                }
+            }
+        }
+
+        events = 1
+        events {
+            type = tx_fsevents_event
+            additionalWhereClause = ends_at > UNIX_TIMESTAMP()
+            fields {
+                title = title
+                title_textEdgeNgramS = title
+                abstract = teaser
+                content = SOLR_CONTENT
+                content.cObject = COA
+                content.cObject {
+                    10 = TEXT
+                    10.field = teaser
+                    10.noTrimWrap = || |
+                    20 = TEXT
+                    20.field = description
+                }
+                kind_stringS = TEXT
+                kind_stringS.value = event
+                startsAt_dateS = TEXT
+                startsAt_dateS {
+                    field = starts_at
+                    date = Y-m-d\TH:i:s\Z
+                    date.GMT = 1
+                }
+                visibleUntil_dateS = TEXT
+                visibleUntil_dateS {
+                    field = ends_at
+                    date = Y-m-d\TH:i:s\Z
+                    date.GMT = 1
+                }
+                url = TEXT
+                url.typolink {
+                    parameter = {$falkensund.events.listPid}
+                    additionalParams = &tx_fsevents_calendar[controller]=Event&tx_fsevents_calendar[action]=show&tx_fsevents_calendar[event]={field:uid}
+                    additionalParams.insertData = 1
+                    returnLast = url
+                }
+            }
+        }
+    }
+}

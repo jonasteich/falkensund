@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="mail.xlf">
+    <header/>
+    <body>
+      <trans-unit id="confirm.subject" approved="yes">
+        <source>Please confirm your subscription</source>
+        <target>Bitte bestätigen Sie Ihr Newsletter-Abo</target>
+      </trans-unit>
+      <trans-unit id="confirm.text" approved="yes">
+        <source>Someone, hopefully you, wants to receive our newsletter at this address. Please confirm within 7 days. Without confirmation we delete the address.</source>
+        <target>Mit dieser Adresse wurde unser Newsletter bestellt. Wenn Sie das waren, bestätigen Sie bitte innerhalb von 7 Tagen. Ohne Bestätigung löschen wir die Adresse.</target>
+      </trans-unit>
+      <trans-unit id="confirm.action" approved="yes">
+        <source>Confirm subscription</source>
+        <target>Abo bestätigen</target>
+      </trans-unit>
+      <trans-unit id="active.subject" approved="yes">
+        <source>You are already subscribed</source>
+        <target>Sie bekommen unseren Newsletter schon</target>
+      </trans-unit>
+      <trans-unit id="active.text" approved="yes">
+        <source>This address already receives our newsletter. We have not changed your topics. Use the link to unsubscribe.</source>
+        <target>Diese Adresse bekommt unseren Newsletter bereits. Ihre Themen haben wir nicht geändert. Über den Link können Sie sich abmelden.</target>
+      </trans-unit>
+      <trans-unit id="active.action" approved="yes">
+        <source>Manage subscription</source>
+        <target>Abo verwalten</target>
+      </trans-unit>
+      <trans-unit id="greeting" approved="yes">
+        <source>Hello,</source>
+        <target>Guten Tag,</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

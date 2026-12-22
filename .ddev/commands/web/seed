@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+## Description: Reset pages, content and accounts to the demo state
+## Usage: seed
+## Example: "ddev seed"
+set -euo pipefail
+cd /var/www/html/cms
+vendor/bin/typo3 fs:demo:seed --reset
+vendor/bin/typo3 fs:search:index --rebuild

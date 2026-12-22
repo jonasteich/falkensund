@@ -1,0 +1,7 @@
+"pages"
+,"uid","pid","title","doktype","perms_everybody"
+,1,0,"Störungen",254,31
+"be_users"
+,"uid","pid","username","admin","disable"
+,1,0,"admin",1,0
+,2,0,"guest",0,0

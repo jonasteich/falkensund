@@ -1,0 +1,10 @@
+name: falkensund/base
+label: 'Falkensund: Basis (headless)'
+dependencies:
+  - typo3/email
+  - typo3/felogin
+  - typo3/form
+  - typo3/redirects
+  - typo3/seo-sitemap
+  - friendsoftypo3/headless
+hidden: true

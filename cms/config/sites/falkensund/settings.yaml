@@ -1,0 +1,16 @@
+falkensund:
+  theme: stadtwerke
+  navigation: {metaPid: 90, footerPid: 95, searchPid: 80, loginPid: 70, accountPid: 71}
+  contact:
+    phone: '04559 200-100'
+    emergencyPhone: '04559 200-2222'
+    email: service@falkensund.example
+    address: "Stadtwerke Falkensund\nPierstraße 12\n24599 Falkensund"
+  events: {storagePid: 201, listPid: 50, managePid: 51}
+  service: {storagePid: 202, newsletterPid: 32, zipCodes: '24599,24601'}
+  magazine: {itemsPerPage: 4}
+felogin:
+  pid: '204'
+  showForgotPassword: true
+  emailFrom: service@falkensund.example
+  emailFromName: 'Stadtwerke Falkensund'

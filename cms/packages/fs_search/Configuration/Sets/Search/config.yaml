@@ -1,0 +1,6 @@
+name: falkensund/search
+label: 'Falkensund: Suche'
+dependencies:
+  - falkensund/base
+  - falkensund/events
+  - apache-solr-for-typo3/solr

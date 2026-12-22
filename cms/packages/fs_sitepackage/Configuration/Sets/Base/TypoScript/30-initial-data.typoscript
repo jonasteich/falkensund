@@ -1,0 +1,70 @@
+# ?type=834 – everything a page shell needs once per site and language
+lib.fsMenu = JSON
+lib.fsMenu.dataProcessing.10 = headless-menu
+lib.fsMenu.dataProcessing.10 {
+    special = directory
+    levels = 1
+    expandAll = 1
+    includeSpacer = 1
+    titleField = nav_title // title
+    as = items
+}
+
+initialData.10.fields {
+    navigation >
+    navigation {
+        fields {
+            main =< lib.fsMenu
+            main.dataProcessing.10 {
+                special.value.data = leveluid:0
+                levels = 3
+                additionalFields = subtitle,abstract
+            }
+            meta =< lib.fsMenu
+            meta.if.isTrue = {$falkensund.navigation.metaPid}
+            meta.dataProcessing.10.special.value = {$falkensund.navigation.metaPid}
+            footer =< lib.fsMenu
+            footer.if.isTrue = {$falkensund.navigation.footerPid}
+            footer.dataProcessing.10 {
+                special.value = {$falkensund.navigation.footerPid}
+                levels = 2
+                # Column headings are folders
+                excludeDoktypes = 6
+            }
+        }
+    }
+    site {
+        fields {
+            title = TEXT
+            title.data = siteLanguage:websiteTitle // site:websiteTitle
+            theme = TEXT
+            theme.value = {$falkensund.theme}
+            phone = TEXT
+            phone.value = {$falkensund.contact.phone}
+            emergencyPhone = TEXT
+            emergencyPhone.value = {$falkensund.contact.emergencyPhone}
+            email = TEXT
+            email.value = {$falkensund.contact.email}
+            address = TEXT
+            # Constants are single-line
+            address.data = siteSettings:falkensund.contact.address
+            home = TEXT
+            home.typolink.parameter.data = leveluid:0
+            home.typolink.returnLast = url
+            search = TEXT
+            search.if.isTrue = {$falkensund.navigation.searchPid}
+            search.typolink.parameter = {$falkensund.navigation.searchPid}
+            search.typolink.returnLast = url
+            login = TEXT
+            login.if.isTrue = {$falkensund.navigation.loginPid}
+            login.typolink.parameter = {$falkensund.navigation.loginPid}
+            login.typolink.returnLast = url
+            account = TEXT
+            account.if.isTrue = {$falkensund.navigation.accountPid}
+            account.typolink.parameter = {$falkensund.navigation.accountPid}
+            account.typolink.returnLast = url
+        }
+    }
+    language = TEXT
+    language.data = siteLanguage:locale
+}

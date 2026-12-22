@@ -1,0 +1,12 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Falkensund\FsEvents\:
+    resource: '../Classes/*'
+    exclude:
+      - '../Classes/Domain/Model/*'
+      - '../Classes/Registration/{Registration,RegistrationRequest,RegistrationException,Occupancy}.php'
+      - '../Classes/Mail/RegistrationMail.php'

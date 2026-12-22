@@ -1,0 +1,59 @@
+name: falkensund/teaser-cards
+typeName: fs_teaser_cards
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: intro
+    type: Textarea
+    rows: 3
+  - identifier: columns
+    type: Select
+    renderType: 'selectSingle'
+    default: '3'
+    items:
+      - value: '2'
+      - value: '3'
+      - value: '4'
+  - identifier: cards
+    type: Collection
+    table: 'tx_fssitepackage_card'
+    labelField: 'title'
+    fields:
+      - identifier: title
+        type: Text
+        required: true
+      - identifier: text
+        type: Textarea
+        rows: 3
+      - identifier: icon
+        type: Select
+        renderType: 'selectSingle'
+        default: 'none'
+        items:
+          - value: 'none'
+          - value: 'power'
+          - value: 'gas'
+          - value: 'water'
+          - value: 'heat'
+          - value: 'solar'
+          - value: 'mobility'
+          - value: 'fiber'
+          - value: 'pool'
+          - value: 'service'
+      - identifier: image
+        type: File
+        allowed: 'common-image-types'
+        relationship: 'oneToOne'
+      - identifier: badge
+        type: Text
+        max: 30
+      - identifier: link
+        type: Link
+        nullable: true
+    minitems: 1
+    maxitems: 12

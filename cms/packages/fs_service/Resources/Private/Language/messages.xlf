@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="messages.xlf">
+    <header/>
+    <body>
+      <trans-unit id="commodity.power">
+        <source>Electricity</source>
+      </trans-unit>
+      <trans-unit id="commodity.gas">
+        <source>Gas</source>
+      </trans-unit>
+      <trans-unit id="commodity.water">
+        <source>Water</source>
+      </trans-unit>
+      <trans-unit id="commodity.heat">
+        <source>District heating</source>
+      </trans-unit>
+      <trans-unit id="commodity.fiber">
+        <source>Fibre</source>
+      </trans-unit>
+      <trans-unit id="commodity.light">
+        <source>Street lighting</source>
+      </trans-unit>
+      <trans-unit id="commodity">
+        <source>Utility</source>
+      </trans-unit>
+      <trans-unit id="outage">
+        <source>Outage</source>
+      </trans-unit>
+      <trans-unit id="outage.title">
+        <source>Title</source>
+      </trans-unit>
+      <trans-unit id="outage.kind">
+        <source>Kind</source>
+      </trans-unit>
+      <trans-unit id="outage.kind.incident">
+        <source>Incident</source>
+      </trans-unit>
+      <trans-unit id="outage.kind.planned">
+        <source>Planned work</source>
+      </trans-unit>
+      <trans-unit id="outage.state">
+        <source>State</source>
+      </trans-unit>
+      <trans-unit id="outage.state.reported">
+        <source>Reported</source>
+      </trans-unit>
+      <trans-unit id="outage.state.working">
+        <source>Being repaired</source>
+      </trans-unit>
+      <trans-unit id="outage.state.resolved">
+        <source>Resolved</source>
+      </trans-unit>
+      <trans-unit id="outage.description">
+        <source>Description</source>
+      </trans-unit>
+      <trans-unit id="outage.districts">
+        <source>Districts (one per line)</source>
+      </trans-unit>
+      <trans-unit id="outage.streets">
+        <source>Streets</source>
+      </trans-unit>
+      <trans-unit id="outage.starts_at">
+        <source>Start</source>
+      </trans-unit>
+      <trans-unit id="outage.expected_end">
+        <source>Expected end</source>
+      </trans-unit>
+      <trans-unit id="outage.resolved_at">
+        <source>Resolved at</source>
+      </trans-unit>
+      <trans-unit id="outage.external_id">
+        <source>ID in the control system</source>
+      </trans-unit>
+      <trans-unit id="outage.updates">
+        <source>Updates</source>
+      </trans-unit>
+      <trans-unit id="outage_update">
+        <source>Update</source>
+      </trans-unit>
+      <trans-unit id="outage_update.happened_at">
+        <source>Time</source>
+      </trans-unit>
+      <trans-unit id="outage_update.message">
+        <source>Message</source>
+      </trans-unit>
+      <trans-unit id="tariff">
+        <source>Tariff</source>
+      </trans-unit>
+      <trans-unit id="tariff.name">
+        <source>Name</source>
+      </trans-unit>
+      <trans-unit id="tariff.description">
+        <source>Description</source>
+      </trans-unit>
+      <trans-unit id="tariff.base_price">
+        <source>Base price (€/month)</source>
+      </trans-unit>
+      <trans-unit id="tariff.unit_price">
+        <source>Unit price (ct/kWh or ct/m³)</source>
+      </trans-unit>
+      <trans-unit id="tariff.valid_from">
+        <source>Valid from</source>
+      </trans-unit>
+      <trans-unit id="tariff.valid_until">
+        <source>Valid until</source>
+      </trans-unit>
+      <trans-unit id="tariff.min_consumption">
+        <source>Minimum consumption per year</source>
+      </trans-unit>
+      <trans-unit id="tariff.max_consumption">
+        <source>Maximum consumption per year (0 = no limit)</source>
+      </trans-unit>
+      <trans-unit id="tariff.green">
+        <source>Green energy</source>
+      </trans-unit>
+      <trans-unit id="tariff.contract_months">
+        <source>Contract period in months</source>
+      </trans-unit>
+      <trans-unit id="tariff.features">
+        <source>Benefits (one per line)</source>
+      </trans-unit>
+      <trans-unit id="subscription">
+        <source>Newsletter subscription</source>
+      </trans-unit>
+      <trans-unit id="subscription.email">
+        <source>E-mail</source>
+      </trans-unit>
+      <trans-unit id="subscription.status">
+        <source>Status</source>
+      </trans-unit>
+      <trans-unit id="subscription.status.pending">
+        <source>Waiting for confirmation</source>
+      </trans-unit>
+      <trans-unit id="subscription.status.active">
+        <source>Active</source>
+      </trans-unit>
+      <trans-unit id="subscription.status.unsubscribed">
+        <source>Unsubscribed</source>
+      </trans-unit>
+      <trans-unit id="subscription.topics">
+        <source>Topics</source>
+      </trans-unit>
+      <trans-unit id="subscription.site">
+        <source>Website</source>
+      </trans-unit>
+      <trans-unit id="subscription.language">
+        <source>Language</source>
+      </trans-unit>
+      <trans-unit id="subscription.expires_at">
+        <source>Link valid until</source>
+      </trans-unit>
+      <trans-unit id="subscription.confirmed_at">
+        <source>Confirmed at</source>
+      </trans-unit>
+      <trans-unit id="subscription.nonce">
+        <source>Token generation</source>
+      </trans-unit>
+      <trans-unit id="meter">
+        <source>Meter</source>
+      </trans-unit>
+      <trans-unit id="meter.number">
+        <source>Meter number</source>
+      </trans-unit>
+      <trans-unit id="meter.owner">
+        <source>Customer</source>
+      </trans-unit>
+      <trans-unit id="meter.address">
+        <source>Address</source>
+      </trans-unit>
+      <trans-unit id="reading">
+        <source>Meter reading</source>
+      </trans-unit>
+      <trans-unit id="reading.meter">
+        <source>Meter</source>
+      </trans-unit>
+      <trans-unit id="reading.value">
+        <source>Reading</source>
+      </trans-unit>
+      <trans-unit id="reading.read_on">
+        <source>Read on</source>
+      </trans-unit>
+      <trans-unit id="reading.source">
+        <source>Source</source>
+      </trans-unit>
+      <trans-unit id="reading.source.customer">
+        <source>Customer</source>
+      </trans-unit>
+      <trans-unit id="reading.source.company">
+        <source>Company</source>
+      </trans-unit>
+      <trans-unit id="reading.source.estimate">
+        <source>Estimate</source>
+      </trans-unit>
+      <trans-unit id="reading.needs_review">
+        <source>Needs review</source>
+      </trans-unit>
+      <trans-unit id="palette.time">
+        <source>Time</source>
+      </trans-unit>
+      <trans-unit id="palette.price">
+        <source>Price</source>
+      </trans-unit>
+      <trans-unit id="palette.range">
+        <source>Consumption</source>
+      </trans-unit>
+      <trans-unit id="plugin.portal">
+        <source>Customer portal</source>
+      </trans-unit>
+      <trans-unit id="plugin.portal.description">
+        <source>Meters and readings of the logged-in customer</source>
+      </trans-unit>
+      <trans-unit id="reaction.outage">
+        <source>Report outage from the control system</source>
+      </trans-unit>
+      <trans-unit id="webhook.outage">
+        <source>Outage published, changed or resolved</source>
+      </trans-unit>
+      <trans-unit id="widget.outages.title">
+        <source>Current outages</source>
+      </trans-unit>
+      <trans-unit id="widget.outages.description">
+        <source>Outages that are not resolved yet</source>
+      </trans-unit>
+      <trans-unit id="widget.outages.empty">
+        <source>No current outages.</source>
+      </trans-unit>
+      <trans-unit id="widget.outages.commodity">
+        <source>Only this utility</source>
+      </trans-unit>
+      <trans-unit id="widget.outages.commodity.all">
+        <source>All</source>
+      </trans-unit>
+      <trans-unit id="task.maintain">
+        <source>Falkensund: service maintenance</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

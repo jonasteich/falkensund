@@ -1,0 +1,26 @@
+name: falkensund/countdown
+typeName: fs_countdown
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: target
+    type: DateTime
+    format: 'datetime'
+    required: true
+  - identifier: text
+    type: Textarea
+    rows: 3
+  - identifier: expired_text
+    type: Textarea
+    rows: 3
+  - identifier: cta_label
+    type: Text
+    max: 60
+  - identifier: cta_link
+    type: Link
+    nullable: true

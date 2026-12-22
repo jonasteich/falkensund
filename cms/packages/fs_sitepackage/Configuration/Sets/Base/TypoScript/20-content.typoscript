@@ -1,0 +1,78 @@
+# Children are delivered inside their container, not a second time on page level
+lib.content.select.where = {#tx_container_parent} = 0
+
+# Envelope for all Content Blocks: { id, type, colPos, appearance, content: { …fields } }
+lib.fsContentElement =< lib.contentElement
+lib.fsContentElement {
+    fields.content = JSON
+    fields.content.dataProcessing.10 = fs-record
+    fields.content.dataProcessing.10.as = content
+}
+
+tt_content {
+    fs_stage =< lib.fsContentElement
+    fs_teaser_cards =< lib.fsContentElement
+    fs_accordion =< lib.fsContentElement
+    fs_key_figures =< lib.fsContentElement
+    fs_quote =< lib.fsContentElement
+    fs_timeline =< lib.fsContentElement
+    fs_steps =< lib.fsContentElement
+    fs_contact =< lib.fsContentElement
+    fs_cta_banner =< lib.fsContentElement
+    fs_countdown =< lib.fsContentElement
+    fs_chart =< lib.fsContentElement
+    fs_downloads =< lib.fsContentElement
+    fs_video =< lib.fsContentElement
+    fs_notice =< lib.fsContentElement
+    fs_gallery =< lib.fsContentElement
+    fs_locations =< lib.fsContentElement
+    fs_outage_ticker =< lib.fsContentElement
+    fs_tariff_calculator =< lib.fsContentElement
+    fs_newsletter =< lib.fsContentElement
+    fs_search =< lib.fsContentElement
+}
+
+# Layout containers (EXT:container)
+lib.fsContainer =< lib.fsContentElement
+lib.fsContainer.fields.content {
+    fields {
+        header = TEXT
+        header.field = header
+        tone = TEXT
+        tone.field = fs_tone
+    }
+    dataProcessingMerge = 1
+    dataProcessing.10 = fs-container
+    dataProcessing.10.as = columns
+}
+tt_content {
+    fs_columns_2 =< lib.fsContainer
+    fs_columns_3 =< lib.fsContainer
+    fs_section =< lib.fsContainer
+}
+
+# Core media elements deliver the same file shape as the modules
+tt_content.textmedia.fields.content.fields {
+    # "gallery >" would be ignored: the reference below lib.galleryContentElement is resolved later
+    gallery = TEXT
+    gallery.dataProcessing >
+    imageOrientation = INT
+    imageOrientation.field = imageorient
+    media = JSON
+    media.dataProcessing.10 = fs-files
+    media.dataProcessing.10 {
+        fieldName = assets
+        as = media
+    }
+}
+
+# Extbase plugins: tt_content.<plugin> =< lib.fsPlugin  +  data { extensionName, pluginName }
+lib.fsPlugin =< lib.contentElementWithHeader
+lib.fsPlugin.fields.content.fields.data = EXTBASEPLUGIN
+
+# EXT:felogin and EXT:headless both use key 10, so the load order of the sets would decide
+plugin.tx_felogin_login.view {
+    templateRootPaths.20 = EXT:headless/Resources/Private/FeLogin/Templates/
+    templateRootPaths.30 = EXT:fs_sitepackage/Resources/Private/FeLogin/Templates/
+    partialRootPaths.20 = EXT:headless/Resources/Private/FeLogin/Partials/
+}

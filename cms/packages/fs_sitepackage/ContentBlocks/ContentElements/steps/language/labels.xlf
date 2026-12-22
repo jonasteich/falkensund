@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Steps</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Ordered process, e.g. moving house</source>
+      </trans-unit>
+      <trans-unit id="intro.label">
+        <source>Introduction</source>
+      </trans-unit>
+      <trans-unit id="steps.label">
+        <source>Steps</source>
+      </trans-unit>
+      <trans-unit id="steps.title.label">
+        <source>Title</source>
+      </trans-unit>
+      <trans-unit id="steps.text.label">
+        <source>Text</source>
+      </trans-unit>
+      <trans-unit id="steps.link.label">
+        <source>Link</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

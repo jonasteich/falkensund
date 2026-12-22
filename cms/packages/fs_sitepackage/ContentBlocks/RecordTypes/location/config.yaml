@@ -1,0 +1,74 @@
+name: falkensund/location
+table: tx_fssitepackage_location
+labelField: name
+prefixFields: false
+security:
+  ignorePageTypeRestriction: false
+fields:
+  - identifier: name
+    type: Text
+    required: true
+  - identifier: street
+    type: Text
+  - identifier: zip
+    type: Text
+    max: 5
+  - identifier: city
+    type: Text
+  - identifier: phone
+    type: Text
+  - identifier: latitude
+    type: Text
+    max: 12
+  - identifier: longitude
+    type: Text
+    max: 12
+  - identifier: image
+    type: File
+    allowed: 'common-image-types'
+    relationship: 'oneToOne'
+  - identifier: opening_hours
+    type: Collection
+    table: 'tx_fssitepackage_opening_hour'
+    labelField: ['weekday', 'opens', 'closes']
+    fields:
+      - identifier: weekday
+        type: Select
+        renderType: 'selectSingle'
+        default: '1'
+        items:
+          - value: '1'
+          - value: '2'
+          - value: '3'
+          - value: '4'
+          - value: '5'
+          - value: '6'
+          - value: '7'
+      - identifier: opens
+        type: Text
+        required: true
+        max: 5
+        placeholder: '08:00'
+      - identifier: closes
+        type: Text
+        required: true
+        max: 5
+        placeholder: '17:00'
+  - identifier: exceptions
+    type: Collection
+    table: 'tx_fssitepackage_opening_exception'
+    labelField: ['day', 'note']
+    fields:
+      - identifier: day
+        type: DateTime
+        format: 'date'
+        dbType: 'date'
+        required: true
+      - identifier: opens
+        type: Text
+        max: 5
+      - identifier: closes
+        type: Text
+        max: 5
+      - identifier: note
+        type: Text

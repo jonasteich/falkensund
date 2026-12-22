@@ -1,0 +1,12 @@
+config: "cms/vendor/apache-solr-for-typo3/solr/Resources/Private/Solr/solr.xml"
+typo3lib: "cms/vendor/apache-solr-for-typo3/solr/Resources/Private/Solr/typo3lib"
+configsets:
+  - name: "ext_solr_14_0_0"
+    path: "cms/vendor/apache-solr-for-typo3/solr/Resources/Private/Solr/configsets/ext_solr_14_0_0"
+    cores:
+      - name: "core_de"
+        schema: "german/schema.xml"
+      - name: "core_en"
+        schema: "english/schema.xml"
+      - name: "core_de_simple"
+        schema: "german/schema.xml"

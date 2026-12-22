@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Countdown</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Counts down to a date and then switches the text</source>
+      </trans-unit>
+      <trans-unit id="target.label">
+        <source>Target date</source>
+      </trans-unit>
+      <trans-unit id="text.label">
+        <source>Text while running</source>
+      </trans-unit>
+      <trans-unit id="expired_text.label">
+        <source>Text after expiry</source>
+      </trans-unit>
+      <trans-unit id="cta_label.label">
+        <source>Button label</source>
+      </trans-unit>
+      <trans-unit id="cta_link.label">
+        <source>Button target</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,9 @@
+falkensund:
+  theme: baeder
+  navigation: {metaPid: 0, footerPid: 590, searchPid: 580, loginPid: 0, accountPid: 0}
+  contact:
+    phone: '04559 300-100'
+    emergencyPhone: ''
+    email: baeder@falkensund.example
+    address: "Bäder Falkensund\nFördestraße 40\n24599 Falkensund"
+  events: {storagePid: 601, listPid: 520, managePid: 521}

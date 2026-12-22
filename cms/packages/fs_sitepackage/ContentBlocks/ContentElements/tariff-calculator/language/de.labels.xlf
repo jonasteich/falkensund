@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Tariff calculator</source>
+        <target>Tarifrechner</target>
+      </trans-unit>
+      <trans-unit id="description" approved="yes">
+        <source>Calculates annual costs per tariff</source>
+        <target>Berechnet Jahreskosten je Tarif</target>
+      </trans-unit>
+      <trans-unit id="intro.label" approved="yes">
+        <source>Introduction</source>
+        <target>Einleitung</target>
+      </trans-unit>
+      <trans-unit id="commodity.label" approved="yes">
+        <source>Commodity</source>
+        <target>Sparte</target>
+      </trans-unit>
+      <trans-unit id="commodity.items.power.label" approved="yes">
+        <source>Power</source>
+        <target>Strom</target>
+      </trans-unit>
+      <trans-unit id="commodity.items.gas.label" approved="yes">
+        <source>Gas</source>
+        <target>Gas</target>
+      </trans-unit>
+      <trans-unit id="default_consumption.label" approved="yes">
+        <source>Preset consumption (kWh)</source>
+        <target>Voreingestellter Verbrauch (kWh)</target>
+      </trans-unit>
+      <trans-unit id="cta_link.label" approved="yes">
+        <source>Order page</source>
+        <target>Bestellseite</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

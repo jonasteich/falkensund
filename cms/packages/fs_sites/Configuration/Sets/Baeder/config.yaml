@@ -1,0 +1,7 @@
+name: falkensund/baeder
+label: 'Falkensund: Bäder'
+dependencies:
+  - falkensund/base
+  - falkensund/magazine
+  - falkensund/events
+  - falkensund/search

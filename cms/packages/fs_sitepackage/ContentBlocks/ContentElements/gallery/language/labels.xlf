@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Gallery</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Images with captions</source>
+      </trans-unit>
+      <trans-unit id="images.label">
+        <source>Images</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

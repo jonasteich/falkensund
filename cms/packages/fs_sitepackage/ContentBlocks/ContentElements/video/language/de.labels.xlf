@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Video with consent</source>
+        <target>Video mit Einwilligung</target>
+      </trans-unit>
+      <trans-unit id="description" approved="yes">
+        <source>External video, loads only after consent</source>
+        <target>Externes Video, lädt erst nach Einwilligung</target>
+      </trans-unit>
+      <trans-unit id="video.label" approved="yes">
+        <source>Video</source>
+        <target>Video</target>
+      </trans-unit>
+      <trans-unit id="poster.label" approved="yes">
+        <source>Preview image</source>
+        <target>Vorschaubild</target>
+      </trans-unit>
+      <trans-unit id="transcript.label" approved="yes">
+        <source>Transcript</source>
+        <target>Transkript</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

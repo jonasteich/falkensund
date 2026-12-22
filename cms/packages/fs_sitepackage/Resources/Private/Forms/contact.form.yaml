@@ -1,0 +1,139 @@
+type: Form
+identifier: contact
+label: Kontakt
+prototypeName: standard
+renderingOptions:
+  submitButtonLabel: Absenden
+  translation:
+    translationFiles:
+      20: 'EXT:fs_sitepackage/Resources/Private/Language/form.xlf'
+finishers:
+  -
+    identifier: EmailToReceiver
+    options:
+      subject: 'Kontaktformular: {topic}'
+      recipients:
+        service@falkensund.example: 'Kundenservice'
+      senderAddress: website@falkensund.example
+      senderName: 'Website Stadtwerke Falkensund'
+      replyToRecipients:
+        '{email}': '{name}'
+      addHtmlPart: true
+      attachUploads: false
+      title: 'Neue Nachricht über das Kontaktformular'
+  -
+    identifier: Confirmation
+    options:
+      message: 'Vielen Dank! Wir melden uns innerhalb von zwei Werktagen.'
+renderables:
+  -
+    type: Page
+    identifier: concern
+    label: Anliegen
+    renderingOptions:
+      nextButtonLabel: Weiter
+      previousButtonLabel: Zurück
+    renderables:
+      -
+        type: SingleSelect
+        identifier: topic
+        label: 'Worum geht es?'
+        properties:
+          prependOptionLabel: 'Bitte wählen'
+          options:
+            contract: 'Vertrag und Rechnung'
+            moving: 'Umzug'
+            meter: 'Zähler'
+            other: 'Etwas anderes'
+          fluidAdditionalAttributes:
+            required: required
+        validators:
+          -
+            identifier: NotEmpty
+      -
+        type: Date
+        identifier: movingDate
+        label: 'Datum des Umzugs'
+        defaultValue: ''
+        properties:
+          displayFormat: d.m.Y
+        renderingOptions:
+          enabled: false
+        variants:
+          -
+            identifier: show-for-moving
+            condition: 'traverse(formValues, "topic") == "moving"'
+            renderingOptions:
+              enabled: true
+      -
+        type: Textarea
+        identifier: message
+        label: 'Ihre Nachricht'
+        properties:
+          fluidAdditionalAttributes:
+            required: required
+            maxlength: '2000'
+        validators:
+          -
+            identifier: NotEmpty
+          -
+            identifier: StringLength
+            options:
+              maximum: 2000
+  -
+    type: Page
+    identifier: person
+    label: 'Ihre Daten'
+    renderingOptions:
+      nextButtonLabel: Weiter
+      previousButtonLabel: Zurück
+    renderables:
+      -
+        type: Text
+        identifier: name
+        label: Name
+        properties:
+          fluidAdditionalAttributes:
+            required: required
+            autocomplete: name
+        validators:
+          -
+            identifier: NotEmpty
+          -
+            identifier: StringLength
+            options:
+              maximum: 120
+      -
+        type: Email
+        identifier: email
+        label: E-Mail
+        properties:
+          fluidAdditionalAttributes:
+            required: required
+            autocomplete: email
+        validators:
+          -
+            identifier: NotEmpty
+          -
+            identifier: EmailAddress
+      -
+        type: Text
+        identifier: customerNumber
+        label: 'Kundennummer (wenn vorhanden)'
+        properties:
+          elementDescription: 'Steht oben rechts auf Ihrer Rechnung.'
+        validators:
+          -
+            identifier: RegularExpression
+            options:
+              regularExpression: '/^(\d{8})?$/'
+      -
+        type: Checkbox
+        identifier: privacy
+        label: 'Ich habe die Datenschutzhinweise gelesen.'
+        properties:
+          fluidAdditionalAttributes:
+            required: required
+        validators:
+          -
+            identifier: NotEmpty

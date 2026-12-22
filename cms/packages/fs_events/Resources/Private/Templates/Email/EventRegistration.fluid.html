@@ -1,0 +1,15 @@
+<f:layout name="Falkensund" />
+<f:section name="Main">
+    <h1 style="font-size:24px;line-height:1.25;margin:0 0 16px">{headline}</h1>
+    <p>{greeting}</p>
+    <p>{text}</p>
+    <p style="border-left:4px solid #ffcf00;padding-left:16px">
+        <strong>{event.title}</strong><br>
+        {timeLabel}: <f:format.date format="d.m.Y, H:i">@{event.starts_at}</f:format.date><br>
+        {seatsLabel}: {registration.seats}
+    </p>
+    <f:if condition="{actionUrl} && {action}">
+        <p><a href="{actionUrl}" style="display:inline-block;background:#ffcf00;color:#10302f;padding:12px 20px;font-weight:bold;text-decoration:none">{action}</a></p>
+        <p style="font-size:13px;color:#4c6463">{actionUrl}</p>
+    </f:if>
+</f:section>

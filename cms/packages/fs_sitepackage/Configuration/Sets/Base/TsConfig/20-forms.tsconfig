@@ -1,0 +1,31 @@
+RTE.default.preset = fs_default
+
+TCEMAIN {
+    permissions {
+        # Neue Seiten gehören der Redaktion, nicht nur der anlegenden Person
+        user = show,edit,delete,new,editcontent
+        group = show,edit,delete,new,editcontent
+    }
+    table.pages.disablePrependAtCopy = 1
+    table.tt_content.disablePrependAtCopy = 1
+}
+
+TCAdefaults.pages {
+    backend_layout = pagets__default
+    backend_layout.types.1766391001 = pagets__article
+    backend_layout.types.1766391002 = pagets__campaign
+}
+
+TCEFORM.tt_content {
+    # Darstellung läuft über Module und Sektionen
+    layout.disabled = 1
+    header_position.disabled = 1
+    header_layout.removeItems = 1,5
+    frame_class {
+        removeItems = ruler-before,ruler-after,indent,indent-left,indent-right,none
+    }
+    # im Headless-Frontend nicht gerenderte Core-Elemente
+    CType.removeItems = bullets,div,image,textpic,uploads,menu_abstract,menu_categorized_content,menu_categorized_pages,menu_recently_updated,menu_section_pages,menu_sitemap,menu_sitemap_pages
+}
+
+mod.wizards.newContentElement.wizardItems.falkensund.before = default

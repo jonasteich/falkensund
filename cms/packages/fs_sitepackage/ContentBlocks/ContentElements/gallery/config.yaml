@@ -1,0 +1,15 @@
+name: falkensund/gallery
+typeName: fs_gallery
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: images
+    type: File
+    allowed: 'common-image-types'
+    maxitems: 24
+    minitems: 2

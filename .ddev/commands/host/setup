@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+## Description: Install everything and load the demo content (resets existing content)
+## Usage: setup
+## Example: "ddev setup"
+set -euo pipefail
+cd "${DDEV_APPROOT}"
+
+# Random per computer and never committed. Read by the containers when they start.
+secrets=.ddev/.env.web
+random() { head -c 1024 /dev/urandom | LC_ALL=C tr -dc 'a-zA-Z0-9' | cut -c "1-$1"; }
+if [ ! -f "$secrets" ]; then
+    umask 077
+    {
+        echo "TYPO3_ENCRYPTION_KEY=$(random 96)"
+        echo "NUXT_OUTAGE_WEBHOOK_SECRET=$(random 40)"
+        echo "FS_REACTION_SECRET=$(random 40)"
+        echo "FS_DEMO_PASSWORD=$(random 20)-aA1"
+    } > "$secrets"
+    echo "Created $secrets"
+    # A running project does not know the new values yet.
+    ddev stop
+fi
+
+ddev start
+ddev composer install
+ddev solrctl apply
+ddev database
+ddev seed
+ddev build-frontend
+
+echo
+echo "Website:  https://falkensund.localhost  and  https://falkensund-baeder.localhost"
+echo "Backend:  https://falkensund-cms.localhost/typo3/"
+echo "Password of all demo accounts: ddev demo-password"

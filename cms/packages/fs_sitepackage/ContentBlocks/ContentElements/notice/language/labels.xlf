@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Notice</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Info, warning or danger box</source>
+      </trans-unit>
+      <trans-unit id="text.label">
+        <source>Text</source>
+      </trans-unit>
+      <trans-unit id="level.label">
+        <source>Level</source>
+      </trans-unit>
+      <trans-unit id="level.items.info.label">
+        <source>Information</source>
+      </trans-unit>
+      <trans-unit id="level.items.success.label">
+        <source>Success</source>
+      </trans-unit>
+      <trans-unit id="level.items.warning.label">
+        <source>Warning</source>
+      </trans-unit>
+      <trans-unit id="level.items.danger.label">
+        <source>Danger</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

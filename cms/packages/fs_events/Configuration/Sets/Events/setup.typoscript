@@ -1,0 +1,48 @@
+plugin.tx_fsevents {
+    persistence.storagePid = {$falkensund.events.storagePid}
+    settings {
+        listPid = {$falkensund.events.listPid}
+        itemsPerPage = {$falkensund.events.itemsPerPage}
+    }
+}
+
+tt_content.fsevents_calendar =< lib.fsPlugin
+tt_content.fsevents_calendar.fields.content.fields.data {
+    extensionName = FsEvents
+    pluginName = Calendar
+}
+tt_content.fsevents_teaser =< lib.fsPlugin
+tt_content.fsevents_teaser.fields.content.fields.data {
+    extensionName = FsEvents
+    pluginName = Teaser
+}
+tt_content.fsevents_manage =< lib.contentElementWithHeader
+tt_content.fsevents_manage.fields.content.fields {
+    bodytext = TEXT
+    bodytext.field = bodytext
+    bodytext.parseFunc =< lib.parseFunc_RTE
+}
+
+config.pageTitleProviders.fsEvents {
+    provider = Falkensund\FsEvents\Seo\EventTitleProvider
+    before = record,seo
+}
+
+plugin.tx_seo.config.xmlSitemap.sitemaps.events {
+    provider = TYPO3\CMS\Seo\XmlSitemap\RecordsXmlSitemapDataProvider
+    config {
+        table = tx_fsevents_event
+        sortField = starts_at
+        lastModifiedField = tstamp
+        additionalWhere = {#ends_at} > UNIX_TIMESTAMP()
+        pid = {$falkensund.events.storagePid}
+        url {
+            pageId = {$falkensund.events.listPid}
+            fieldToParameterMap.uid = tx_fsevents_calendar[event]
+            additionalGetParameters {
+                tx_fsevents_calendar.controller = Event
+                tx_fsevents_calendar.action = show
+            }
+        }
+    }
+}

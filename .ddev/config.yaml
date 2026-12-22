@@ -1,0 +1,38 @@
+name: falkensund
+type: typo3
+docroot: cms/public
+composer_root: cms
+php_version: "8.4"
+webserver_type: nginx-fpm
+database:
+  type: mariadb
+  version: "10.11"
+nodejs_version: "24"
+additional_hostnames:
+  - falkensund-cms
+  - falkensund-baeder
+  - falkensund-baeder-cms
+disable_settings_management: true
+web_environment:
+  - TYPO3_CONTEXT=Development/Ddev
+  - FS_API_BASE=https://falkensund-cms.localhost/
+  - FS_SOLR_HOST=typo3-solr
+  - FS_FRONTEND_BASE=https://falkensund.localhost
+  - FS_BAEDER_API_BASE=https://falkensund-baeder-cms.localhost/
+  - FS_BAEDER_FRONTEND_BASE=https://falkensund-baeder.localhost
+  # Public host → TYPO3 site. Inside the container, so without TLS and without the DDEV router
+  - NUXT_CMS_ORIGINS=falkensund.localhost=http://falkensund-cms.localhost falkensund-baeder.localhost=http://falkensund-baeder-cms.localhost
+  - NUXT_OUTAGE_WEBHOOK_ID=0b8f0c4e-3d5a-4c8e-9a51-7f1d6f6d0a01
+project_tld: localhost
+hooks:
+  post-start:
+    - exec-host: ddev solrctl apply
+web_extra_daemons:
+  # Sends mails and webhooks from the "doctrine" transport
+  - name: messenger
+    command: "vendor/bin/typo3 messenger:consume doctrine --time-limit=3600"
+    directory: /var/www/html/cms
+  # Website. Build it with "ddev build-frontend"
+  - name: frontend
+    command: "bash -c 'until [ -f .output/server/index.mjs ]; do sleep 2; done; exec node .output/server/index.mjs'"
+    directory: /var/www/html/frontend

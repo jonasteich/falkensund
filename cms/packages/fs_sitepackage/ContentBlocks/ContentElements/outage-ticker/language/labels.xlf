@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title">
+        <source>Outage ticker</source>
+      </trans-unit>
+      <trans-unit id="description">
+        <source>Live list of current and planned outages</source>
+      </trans-unit>
+      <trans-unit id="commodity.label">
+        <source>Commodity</source>
+      </trans-unit>
+      <trans-unit id="commodity.items.all.label">
+        <source>All</source>
+      </trans-unit>
+      <trans-unit id="commodity.items.power.label">
+        <source>Power</source>
+      </trans-unit>
+      <trans-unit id="commodity.items.gas.label">
+        <source>Gas</source>
+      </trans-unit>
+      <trans-unit id="commodity.items.water.label">
+        <source>Water</source>
+      </trans-unit>
+      <trans-unit id="commodity.items.heat.label">
+        <source>Heat</source>
+      </trans-unit>
+      <trans-unit id="commodity.items.fiber.label">
+        <source>Fibre</source>
+      </trans-unit>
+      <trans-unit id="show_planned.label">
+        <source>Include planned maintenance</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

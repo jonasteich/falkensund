@@ -1,0 +1,4 @@
+name: falkensund/service
+label: 'Falkensund: Kundenservice'
+dependencies:
+  - falkensund/base

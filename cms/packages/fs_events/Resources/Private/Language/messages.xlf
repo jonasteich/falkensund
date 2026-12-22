@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="messages.xlf">
+    <header/>
+    <body>
+      <trans-unit id="event">
+        <source>Event</source>
+      </trans-unit>
+      <trans-unit id="event.title">
+        <source>Title</source>
+      </trans-unit>
+      <trans-unit id="event.slug">
+        <source>URL segment</source>
+      </trans-unit>
+      <trans-unit id="event.state">
+        <source>State</source>
+      </trans-unit>
+      <trans-unit id="event.state.scheduled">
+        <source>Takes place</source>
+      </trans-unit>
+      <trans-unit id="event.state.cancelled">
+        <source>Cancelled</source>
+      </trans-unit>
+      <trans-unit id="event.teaser">
+        <source>Teaser</source>
+      </trans-unit>
+      <trans-unit id="event.description">
+        <source>Description</source>
+      </trans-unit>
+      <trans-unit id="event.image">
+        <source>Image</source>
+      </trans-unit>
+      <trans-unit id="event.starts_at">
+        <source>Start</source>
+      </trans-unit>
+      <trans-unit id="event.ends_at">
+        <source>End</source>
+      </trans-unit>
+      <trans-unit id="event.location">
+        <source>Location</source>
+      </trans-unit>
+      <trans-unit id="event.price">
+        <source>Price</source>
+      </trans-unit>
+      <trans-unit id="event.registration_enabled">
+        <source>Online registration</source>
+      </trans-unit>
+      <trans-unit id="event.capacity">
+        <source>Seats</source>
+      </trans-unit>
+      <trans-unit id="event.capacity.description">
+        <source>0 = unlimited</source>
+      </trans-unit>
+      <trans-unit id="event.max_seats">
+        <source>Maximum seats per registration</source>
+      </trans-unit>
+      <trans-unit id="event.waitlist">
+        <source>Waiting list when fully booked</source>
+      </trans-unit>
+      <trans-unit id="event.registration_deadline">
+        <source>Registration closes</source>
+      </trans-unit>
+      <trans-unit id="event.registration_deadline.description">
+        <source>Empty = until the event starts</source>
+      </trans-unit>
+      <trans-unit id="palette.time">
+        <source>Time and place</source>
+      </trans-unit>
+      <trans-unit id="palette.registration">
+        <source>Registration</source>
+      </trans-unit>
+      <trans-unit id="tab.registration">
+        <source>Registration</source>
+      </trans-unit>
+      <trans-unit id="registration">
+        <source>Registration</source>
+      </trans-unit>
+      <trans-unit id="registration.event">
+        <source>Event</source>
+      </trans-unit>
+      <trans-unit id="registration.status">
+        <source>Status</source>
+      </trans-unit>
+      <trans-unit id="registration.status.pending">
+        <source>Waiting for confirmation</source>
+      </trans-unit>
+      <trans-unit id="registration.status.confirmed">
+        <source>Confirmed</source>
+      </trans-unit>
+      <trans-unit id="registration.status.waitlisted">
+        <source>Waiting list</source>
+      </trans-unit>
+      <trans-unit id="registration.status.cancelled">
+        <source>Cancelled</source>
+      </trans-unit>
+      <trans-unit id="registration.status.expired">
+        <source>Expired</source>
+      </trans-unit>
+      <trans-unit id="registration.seats">
+        <source>Seats</source>
+      </trans-unit>
+      <trans-unit id="registration.first_name">
+        <source>First name</source>
+      </trans-unit>
+      <trans-unit id="registration.last_name">
+        <source>Last name</source>
+      </trans-unit>
+      <trans-unit id="registration.email">
+        <source>E-mail</source>
+      </trans-unit>
+      <trans-unit id="registration.note">
+        <source>Note</source>
+      </trans-unit>
+      <trans-unit id="registration.site">
+        <source>Website</source>
+      </trans-unit>
+      <trans-unit id="registration.language">
+        <source>Language</source>
+      </trans-unit>
+      <trans-unit id="registration.expires_at">
+        <source>Link valid until</source>
+      </trans-unit>
+      <trans-unit id="registration.waiting_since">
+        <source>Waiting since</source>
+      </trans-unit>
+      <trans-unit id="registration.reminded_at">
+        <source>Reminded</source>
+      </trans-unit>
+      <trans-unit id="registration.notified_cancellation">
+        <source>Informed about cancellation</source>
+      </trans-unit>
+      <trans-unit id="plugin.calendar">
+        <source>Event calendar</source>
+      </trans-unit>
+      <trans-unit id="plugin.calendar.description">
+        <source>List, detail view and registration</source>
+      </trans-unit>
+      <trans-unit id="plugin.teaser">
+        <source>Upcoming events</source>
+      </trans-unit>
+      <trans-unit id="plugin.teaser.description">
+        <source>Compact list of the next events</source>
+      </trans-unit>
+      <trans-unit id="plugin.manage">
+        <source>Manage registration</source>
+      </trans-unit>
+      <trans-unit id="plugin.manage.description">
+        <source>Target page of the links in registration mails</source>
+      </trans-unit>
+      <trans-unit id="plugin.manage.text">
+        <source>Introduction</source>
+      </trans-unit>
+      <trans-unit id="flexform.limit">
+        <source>Number of events</source>
+      </trans-unit>
+      <trans-unit id="flexform.category">
+        <source>Only this topic</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

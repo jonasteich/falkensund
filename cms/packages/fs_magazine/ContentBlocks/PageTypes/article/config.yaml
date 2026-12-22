@@ -1,0 +1,40 @@
+name: falkensund/article
+typeName: 1766391001
+group: falkensund
+allowedRecordTypes:
+  - '*'
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+fields:
+  - identifier: subtitle
+    useExistingField: true
+  - identifier: abstract
+    useExistingField: true
+  - identifier: media
+    useExistingField: true
+  - identifier: categories
+    useExistingField: true
+  - identifier: article_type
+    type: Select
+    renderType: 'selectSingle'
+    default: 'news'
+    items:
+      - value: 'news'
+      - value: 'press'
+      - value: 'story'
+  - identifier: published_at
+    type: DateTime
+    format: 'datetime'
+    required: true
+  - identifier: author
+    type: Relation
+    allowed: 'tx_fssitepackage_person'
+    relationship: 'manyToOne'
+  - identifier: featured
+    type: Checkbox
+    renderType: 'checkboxToggle'
+    default: 0
+  - identifier: related
+    type: Relation
+    allowed: 'pages'
+    maxitems: 3

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="labels.xlf">
+    <header/>
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Location</source>
+        <target>Standort</target>
+      </trans-unit>
+      <trans-unit id="name.label" approved="yes">
+        <source>Name</source>
+        <target>Name</target>
+      </trans-unit>
+      <trans-unit id="street.label" approved="yes">
+        <source>Street</source>
+        <target>Straße</target>
+      </trans-unit>
+      <trans-unit id="zip.label" approved="yes">
+        <source>Postcode</source>
+        <target>PLZ</target>
+      </trans-unit>
+      <trans-unit id="city.label" approved="yes">
+        <source>City</source>
+        <target>Ort</target>
+      </trans-unit>
+      <trans-unit id="phone.label" approved="yes">
+        <source>Phone</source>
+        <target>Telefon</target>
+      </trans-unit>
+      <trans-unit id="latitude.label" approved="yes">
+        <source>Latitude</source>
+        <target>Breitengrad</target>
+      </trans-unit>
+      <trans-unit id="longitude.label" approved="yes">
+        <source>Longitude</source>
+        <target>Längengrad</target>
+      </trans-unit>
+      <trans-unit id="image.label" approved="yes">
+        <source>Image</source>
+        <target>Bild</target>
+      </trans-unit>
+      <trans-unit id="opening_hours.label" approved="yes">
+        <source>Opening hours</source>
+        <target>Öffnungszeiten</target>
+      </trans-unit>
+      <trans-unit id="opening_hours.weekday.label" approved="yes">
+        <source>Weekday</source>
+        <target>Wochentag</target>
+      </trans-unit>
+      <trans-unit id="opening_hours.weekday.items.1.label" approved="yes">
+        <source>Monday</source>
+        <target>Montag</target>
+      </trans-unit>
+      <trans-unit id="opening_hours.weekday.items.2.label" approved="yes">
+        <source>Tuesday</source>
+        <target>Dienstag</target>
+      </trans-unit>
+      <trans-unit id="opening_hours.weekday.items.3.label" approved="yes">
+        <source>Wednesday</source>
+        <target>Mittwoch</target>
+      </trans-unit>
+      <trans-unit id="opening_hours.weekday.items.4.label" approved="yes">
+        <source>Thursday</source>
+        <target>Donnerstag</target>
+      </trans-unit>
+      <trans-unit id="opening_hours.weekday.items.5.label" approved="yes">
+        <source>Friday</source>
+        <target>Freitag</target>
+      </trans-unit>
+      <trans-unit id="opening_hours.weekday.items.6.label" approved="yes">
+        <source>Saturday</source>
+        <target>Samstag</target>
+      </trans-unit>
+      <trans-unit id="opening_hours.weekday.items.7.label" approved="yes">
+        <source>Sunday</source>
+        <target>Sonntag</target>
+      </trans-unit>
+      <trans-unit id="opening_hours.opens.label" approved="yes">
+        <source>Opens (HH:MM)</source>
+        <target>Öffnet (HH:MM)</target>
+      </trans-unit>
+      <trans-unit id="opening_hours.closes.label" approved="yes">
+        <source>Closes (HH:MM)</source>
+        <target>Schließt (HH:MM)</target>
+      </trans-unit>
+      <trans-unit id="exceptions.label" approved="yes">
+        <source>Special days</source>
+        <target>Sondertage</target>
+      </trans-unit>
+      <trans-unit id="exceptions.day.label" approved="yes">
+        <source>Date</source>
+        <target>Datum</target>
+      </trans-unit>
+      <trans-unit id="exceptions.opens.label" approved="yes">
+        <source>Opens (empty = closed)</source>
+        <target>Öffnet (leer = geschlossen)</target>
+      </trans-unit>
+      <trans-unit id="exceptions.closes.label" approved="yes">
+        <source>Closes</source>
+        <target>Schließt</target>
+      </trans-unit>
+      <trans-unit id="exceptions.note.label" approved="yes">
+        <source>Note</source>
+        <target>Hinweis</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

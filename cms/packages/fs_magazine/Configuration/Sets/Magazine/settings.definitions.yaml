@@ -1,0 +1,10 @@
+categories:
+  falkensund.magazine:
+    label: 'Magazin'
+    parent: falkensund
+settings:
+  falkensund.magazine.itemsPerPage:
+    label: 'Artikel pro Seite'
+    category: falkensund.magazine
+    type: int
+    default: 9

@@ -1,0 +1,49 @@
+name: falkensund/campaign
+typeName: 1766391002
+group: falkensund
+allowedRecordTypes:
+  - '*'
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+fields:
+  - identifier: subtitle
+    useExistingField: true
+  - identifier: abstract
+    useExistingField: true
+  - identifier: media
+    useExistingField: true
+  - identifier: categories
+    useExistingField: true
+  - identifier: theme
+    type: Select
+    renderType: 'selectSingle'
+    default: 'sun'
+    items:
+      - value: 'sun'
+      - value: 'tide'
+      - value: 'night'
+  - identifier: claim
+    type: Text
+    max: 120
+  - identifier: campaign_end
+    type: DateTime
+    format: 'datetime'
+  - identifier: hashtag
+    type: Text
+    max: 40
+  - identifier: goal_target
+    type: Number
+    default: 0
+  - identifier: goal_current
+    type: Number
+    default: 0
+  - identifier: goal_unit
+    type: Text
+    max: 40
+  - identifier: ended_text
+    type: Textarea
+    enableRichtext: true
+    richtextConfiguration: 'fs_minimal'
+  - identifier: successor
+    type: Link
+    nullable: true

@@ -1,0 +1,4 @@
+services:
+  typo3-solr:
+    environment:
+      - SOLR_HEAP=384m

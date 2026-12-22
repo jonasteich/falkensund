@@ -1,0 +1,4 @@
+name: falkensund/magazine
+label: 'Falkensund: Magazin'
+dependencies:
+  - falkensund/base

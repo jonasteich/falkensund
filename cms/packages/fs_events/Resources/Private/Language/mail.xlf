@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="mail.xlf">
+    <header/>
+    <body>
+      <trans-unit id="greeting">
+        <source>Hello %s %s,</source>
+      </trans-unit>
+      <trans-unit id="seats">
+        <source>Seats</source>
+      </trans-unit>
+      <trans-unit id="time">
+        <source>Start</source>
+      </trans-unit>
+      <trans-unit id="confirm.subject">
+        <source>Please confirm: %s</source>
+      </trans-unit>
+      <trans-unit id="confirm.text">
+        <source>Please confirm your registration within 24 hours. Until then we hold your seats.</source>
+      </trans-unit>
+      <trans-unit id="confirm.action">
+        <source>Confirm registration</source>
+      </trans-unit>
+      <trans-unit id="confirmed.subject">
+        <source>Registered: %s</source>
+      </trans-unit>
+      <trans-unit id="confirmed.text">
+        <source>Your seats are booked. If you cannot come, please cancel so that others can take your place.</source>
+      </trans-unit>
+      <trans-unit id="confirmed.action">
+        <source>Manage registration</source>
+      </trans-unit>
+      <trans-unit id="waitlisted.subject">
+        <source>Waiting list: %s</source>
+      </trans-unit>
+      <trans-unit id="waitlisted.text">
+        <source>The event is fully booked. You are on the waiting list and we will write to you as soon as seats become available.</source>
+      </trans-unit>
+      <trans-unit id="waitlisted.action">
+        <source>Manage registration</source>
+      </trans-unit>
+      <trans-unit id="promoted.subject">
+        <source>You are in: %s</source>
+      </trans-unit>
+      <trans-unit id="promoted.text">
+        <source>Seats have become available and are now booked for you.</source>
+      </trans-unit>
+      <trans-unit id="promoted.action">
+        <source>Manage registration</source>
+      </trans-unit>
+      <trans-unit id="cancelled.subject">
+        <source>Registration cancelled: %s</source>
+      </trans-unit>
+      <trans-unit id="cancelled.text">
+        <source>Your registration has been cancelled.</source>
+      </trans-unit>
+      <trans-unit id="cancelled.action">
+        <source></source>
+      </trans-unit>
+      <trans-unit id="duplicate.subject">
+        <source>Already registered: %s</source>
+      </trans-unit>
+      <trans-unit id="duplicate.text">
+        <source>Someone tried to register again with this address. Your existing registration remains unchanged.</source>
+      </trans-unit>
+      <trans-unit id="duplicate.action">
+        <source>Manage registration</source>
+      </trans-unit>
+      <trans-unit id="reminder.subject">
+        <source>Soon: %s</source>
+      </trans-unit>
+      <trans-unit id="reminder.text">
+        <source>We look forward to seeing you. If you cannot come, please cancel.</source>
+      </trans-unit>
+      <trans-unit id="reminder.action">
+        <source>Manage registration</source>
+      </trans-unit>
+      <trans-unit id="event-cancelled.subject">
+        <source>Cancelled: %s</source>
+      </trans-unit>
+      <trans-unit id="event-cancelled.text">
+        <source>Unfortunately the event has been cancelled. You do not have to do anything.</source>
+      </trans-unit>
+      <trans-unit id="event-cancelled.action">
+        <source></source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

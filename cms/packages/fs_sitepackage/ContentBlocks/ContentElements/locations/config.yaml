@@ -1,0 +1,17 @@
+name: falkensund/locations
+typeName: fs_locations
+group: falkensund
+vendorPrefix: 'fs'
+prefixType: 'vendor'
+basics:
+  - TYPO3/Appearance
+fields:
+  - identifier: header
+    useExistingField: true
+  - identifier: intro
+    type: Textarea
+    rows: 3
+  - identifier: locations
+    type: Relation
+    allowed: 'tx_fssitepackage_location'
+    minitems: 1

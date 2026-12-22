@@ -1,0 +1,14 @@
+{
+  "name": "falkensund/fs-demo",
+  "description": "Falkensund: demo content for local development. Never deploy.",
+  "type": "typo3-cms-extension",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": "^8.4",
+    "falkensund/fs-sites": "*",
+    "symfony/yaml": "^7.4 || ^8.0",
+    "typo3/cms-core": "^14.3"
+  },
+  "autoload": {"psr-4": {"Falkensund\\FsDemo\\": "Classes/"}},
+  "extra": {"typo3/cms": {"extension-key": "fs_demo"}}
+}

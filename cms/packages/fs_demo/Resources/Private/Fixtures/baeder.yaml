@@ -1,0 +1,85 @@
+- id: 500
+  title: Bäder Falkensund
+  slug: /
+  root: 1
+  TSconfig: "TCEMAIN.permissions.groupid = 2\nTCEMAIN.permissions.group = show,editcontent,edit,new,delete"
+  perms_groupid: 2
+  perms_group: 27
+  layout: landing
+  en: {title: Falkensund Pools}
+  content:
+    - {type: fs_stage, col: 1, fs_variant: full, fs_eyebrow: Hallenbad · Freibad · Sauna, header: Erst ins Wasser, fs_text: '<p>Bahnen ziehen vor der Arbeit, rutschen am Nachmittag, schwitzen am Abend.</p>', files: {fs_image: halle.jpg}, fs_cta_label: Öffnungszeiten und Preise, fs_cta_link: 't3://page?uid=530', fs_cta2_label: Kurs buchen, fs_cta2_link: 't3://page?uid=520', en: {header: First into the water, fs_eyebrow: Indoor pool · Outdoor pool · Sauna, fs_text: '<p>Swim laps before work, take the slide in the afternoon, relax in the evening.</p>', fs_cta_label: Opening hours and prices, fs_cta2_label: Book a course}}
+    - type: fs_teaser_cards
+      header: Drei Orte, eine Karte
+      en: {header: 'Three places, one card'}
+      items:
+        fs_cards:
+          - {title: Hallenbad Fördeblick, text: Sechs Bahnen à 25 Meter und ein Lehrbecken mit 30 Grad., link: 't3://page?uid=501', files: {image: halle.jpg}, en: {title: Fördeblick indoor pool, text: Six 25-metre lanes and a teaching pool at 30 °C.}}
+          - {title: Freibad Dünenweg, text: 'Rutsche, Sprungturm, Liegewiese. Geöffnet von Mai bis September.', link: 't3://page?uid=502', files: {image: freibad.jpg}, en: {title: Dünenweg outdoor pool, text: 'Slide, diving tower, sunbathing lawn. Open from May to September.'}}
+          - {title: Sauna am Sund, text: Drei Saunen mit Blick auf die Windräder im Sund., link: 't3://page?uid=503', files: {image: sauna.jpg}, en: {title: Sauna by the sound, text: Three saunas overlooking the wind turbines.}}
+    - {type: fsevents_teaser, header: Nächste Kurse und Termine, flex: {settings.limit: 2}, en: {header: Upcoming courses and dates}}
+    - {type: fs_article_teaser, header: Aktuelles, fs_mode: latest, fs_limit: 2, en: {header: News}}
+  children:
+    - id: 501
+      title: Hallenbad
+      slug: /hallenbad
+      layout: sidebar
+      en: {title: Indoor pool, slug: /indoor-pool}
+      content:
+        - {type: fs_stage, col: 1, fs_variant: compact, header: Hallenbad Fördeblick, fs_text: '<p>Von 6:30 bis 22 Uhr, an 355 Tagen im Jahr.</p>', files: {fs_image: halle.jpg}, en: {header: Fördeblick indoor pool, fs_text: '<p>From 6:30 am to 10 pm, 355 days a year.</p>'}}
+        - {type: textmedia, header: Sechs Bahnen und ein warmes Becken, bodytext: '<p>Zwei der sechs Bahnen sind immer für schnelle Schwimmerinnen und Schwimmer reserviert. Im Lehrbecken lässt sich der Boden auf jede Tiefe zwischen 0 und 1,80 Meter fahren.</p><p>Das Wasser wird mit der Abwärme aus unserem Rechenzentrum für Glasfaser geheizt.</p>', en: {header: Six lanes and one warm pool, bodytext: '<p>Two of the six lanes are always reserved for fast swimmers. The floor of the teaching pool can be moved to any depth between 0 and 1.80 metres.</p>'}}
+        - {type: fs_locations, col: 2, header: So finden Sie uns, fs_locations: '3', en: {header: How to find us}}
+    - id: 502
+      title: Freibad
+      slug: /freibad
+      en: {title: Outdoor pool, slug: /outdoor-pool}
+      content:
+        - {type: fs_stage, col: 1, fs_variant: split, header: Freibad Dünenweg, fs_text: '<p>50 Meter Becken, 5 Meter Turm, 68 Meter Rutsche.</p>', files: {fs_image: freibad.jpg}, en: {header: Dünenweg outdoor pool, fs_text: '<p>50-metre pool, 5-metre tower, 68-metre slide.</p>'}}
+        - {type: fs_countdown, header: Bis zum ersten Sprung, fs_target: '@2027-05-01 09:00', fs_text: Am 1. Mai öffnen wir die Tore. Bis dahin streichen wir den Turm., fs_expired_text: Das Freibad ist offen. Bis gleich!, en: {header: Until the first jump, fs_text: We open on 1 May. Until then we are painting the tower., fs_expired_text: The pool is open. See you soon!}}
+    - id: 503
+      title: Sauna
+      slug: /sauna
+      content:
+        - {type: fs_stage, col: 1, fs_variant: split, header: Sauna am Sund, fs_text: '<p>Drei Saunen, ein Tauchbecken, viel Ruhe.</p>', files: {fs_image: sauna.jpg}}
+        - type: fs_accordion
+          header: Gut zu wissen
+          fs_faq_schema: 1
+          items:
+            fs_faqs:
+              - {question: Brauche ich ein Handtuch?, answer: '<p>Ja, mindestens zwei: eines zum Sitzen und eines zum Abtrocknen. Beides können Sie auch leihen.</p>'}
+              - {question: Dürfen Kinder mit?, answer: '<p>Dienstags von 14 bis 18 Uhr ist Familiensauna. Zu den anderen Zeiten ab 16 Jahren.</p>'}
+    - {id: 520, title: Kurse und Termine, slug: /kurse, en: {title: Courses and dates, slug: /courses}, content: [{type: fs_stage, col: 1, fs_variant: compact, header: Kurse und Termine, en: {header: Courses and dates}}, {type: fsevents_calendar, header: '', en: {header: ''}}]}
+    - id: 510
+      title: Aktuelles
+      slug: /aktuelles
+      en: {title: News, slug: /news}
+      content:
+        - {type: fsmagazine_list, header: '', en: {header: ''}}
+      children:
+        - {id: 511, title: Neue Rutsche für das Freibad, slug: /aktuelles/neue-rutsche, type: article, subtitle: 68 Meter lang und ab Mai offen, abstract: 'Drei Jahre haben wir gespart, jetzt wird gebaut. Die neue Rutsche ist doppelt so lang wie die alte.', categories: '8', fs_article_type: news, fs_published_at: '@-6 days 09:00', fs_author: 5, files: {media: freibad.jpg}, en: {title: A new slide for the outdoor pool, slug: /news/new-slide, subtitle: 68 metres long and open from May, abstract: 'We saved for three years, now we are building.'}, content: [{type: text, header: '', bodytext: '<p>Der Rohbau steht. In den nächsten Wochen kommen die Kurven dazu, gefertigt in einer Werft ganz in der Nähe. Bei der Farbe haben 1.204 Kinder abgestimmt: Gelb gewann mit großem Abstand.</p>', en: {bodytext: '<p>The frame is up. The curves will follow in the next few weeks. 1,204 children voted on the colour and yellow won by a wide margin.</p>'}}]}
+        - {id: 512, title: Frühschwimmen startet früher, slug: /aktuelles/fruehschwimmen, type: article, subtitle: Ab sofort ab 6:30 Uhr, abstract: 'Viele haben darum gebeten, jetzt probieren wir es aus.', categories: '6', fs_article_type: news, fs_published_at: '@-30 days 09:00', fs_author: 5, files: {media: halle.jpg}, content: [{type: text, header: '', bodytext: '<p>Von Montag bis Freitag öffnet das Hallenbad eine halbe Stunde früher. Der Versuch läuft bis Ostern.</p>'}]}
+    - id: 530
+      title: Preise und Zeiten
+      slug: /preise
+      en: {title: Prices and times, slug: /prices}
+      content:
+        - {type: fs_stage, col: 1, fs_variant: compact, header: Preise und Zeiten, en: {header: Prices and times}}
+        - {type: table, header: Eintritt, table_header_position: 1, bodytext: "|Hallenbad|Freibad|Sauna\nErwachsene|6,50 €|5,00 €|19,00 €\nKinder bis 16|3,50 €|2,50 €|9,00 €\nFamilie|15,00 €|12,00 €|44,00 €", en: {header: Admission, bodytext: "|Indoor pool|Outdoor pool|Sauna\nAdults|€6.50|€5.00|€19.00\nChildren under 16|€3.50|€2.50|€9.00\nFamily|€15.00|€12.00|€44.00"}}
+        - {type: fs_locations, header: Öffnungszeiten, fs_locations: '3,4', en: {header: Opening hours}}
+    - {id: 521, title: Anmeldung verwalten, slug: /kurse-anmeldung, hidden_in_menu: 1, en: {title: Manage registration, slug: /course-registration}, content: [{type: fsevents_manage, header: Ihre Anmeldung, bodytext: '', en: {header: Your registration}}]}
+    - {id: 580, title: Suche, slug: /suche, hidden_in_menu: 1, en: {title: Search, slug: /search}, content: [{type: fs_search, header: Suche, en: {header: Search}}]}
+    - id: 590
+      title: Fußzeile
+      doktype: 254
+      slug: /fusszeile
+      en: {title: Footer, slug: /footer}
+      children:
+        - id: 591
+          title: Rechtliches
+          doktype: 254
+          slug: /rechtliches
+          en: {title: Legal, slug: /legal}
+          children:
+            - {id: 592, title: Impressum, slug: /impressum, en: {title: Imprint, slug: /imprint}, content: [{type: text, header: Impressum, bodytext: '<p>Bäder Falkensund ist ein Bereich der Stadtwerke Falkensund. Stadt und Unternehmen sind erfunden, diese Website ist eine Demo.</p>', en: {header: Imprint, bodytext: '<p>Falkensund Pools are part of Falkensund Utilities. City and company are fictional, this website is a demo.</p>'}}]}
+            - {id: 593, title: Datenschutz, slug: /datenschutz, en: {title: Privacy, slug: /privacy}, content: [{type: text, header: Datenschutz, bodytext: '<p>Für Kursanmeldungen speichern wir Name, E-Mail-Adresse und Zahl der Plätze. 90 Tage nach dem Termin werden diese Daten gelöscht.</p>', en: {header: Privacy, bodytext: '<p>For course registrations we store name, e-mail address and number of seats. The data is deleted 90 days after the event.</p>'}}]}
+    - {id: 600, title: Daten, doktype: 254, slug: /daten, no_translation: 1, children: [{id: 601, title: Kurse und Termine, doktype: 254, slug: /daten/termine}, {id: 603, title: Personen und Orte, doktype: 254, slug: /daten/orte}]}

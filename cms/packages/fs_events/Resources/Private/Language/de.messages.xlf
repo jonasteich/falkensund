@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="messages.xlf">
+    <header/>
+    <body>
+      <trans-unit id="event" approved="yes">
+        <source>Event</source>
+        <target>Veranstaltung</target>
+      </trans-unit>
+      <trans-unit id="event.title" approved="yes">
+        <source>Title</source>
+        <target>Titel</target>
+      </trans-unit>
+      <trans-unit id="event.slug" approved="yes">
+        <source>URL segment</source>
+        <target>URL-Segment</target>
+      </trans-unit>
+      <trans-unit id="event.state" approved="yes">
+        <source>State</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="event.state.scheduled" approved="yes">
+        <source>Takes place</source>
+        <target>Findet statt</target>
+      </trans-unit>
+      <trans-unit id="event.state.cancelled" approved="yes">
+        <source>Cancelled</source>
+        <target>Abgesagt</target>
+      </trans-unit>
+      <trans-unit id="event.teaser" approved="yes">
+        <source>Teaser</source>
+        <target>Kurztext</target>
+      </trans-unit>
+      <trans-unit id="event.description" approved="yes">
+        <source>Description</source>
+        <target>Beschreibung</target>
+      </trans-unit>
+      <trans-unit id="event.image" approved="yes">
+        <source>Image</source>
+        <target>Bild</target>
+      </trans-unit>
+      <trans-unit id="event.starts_at" approved="yes">
+        <source>Start</source>
+        <target>Beginn</target>
+      </trans-unit>
+      <trans-unit id="event.ends_at" approved="yes">
+        <source>End</source>
+        <target>Ende</target>
+      </trans-unit>
+      <trans-unit id="event.location" approved="yes">
+        <source>Location</source>
+        <target>Ort</target>
+      </trans-unit>
+      <trans-unit id="event.price" approved="yes">
+        <source>Price</source>
+        <target>Preis</target>
+      </trans-unit>
+      <trans-unit id="event.registration_enabled" approved="yes">
+        <source>Online registration</source>
+        <target>Online-Anmeldung</target>
+      </trans-unit>
+      <trans-unit id="event.capacity" approved="yes">
+        <source>Seats</source>
+        <target>Plätze</target>
+      </trans-unit>
+      <trans-unit id="event.capacity.description" approved="yes">
+        <source>0 = unlimited</source>
+        <target>0 = unbegrenzt</target>
+      </trans-unit>
+      <trans-unit id="event.max_seats" approved="yes">
+        <source>Maximum seats per registration</source>
+        <target>Höchstzahl Plätze je Anmeldung</target>
+      </trans-unit>
+      <trans-unit id="event.waitlist" approved="yes">
+        <source>Waiting list when fully booked</source>
+        <target>Warteliste, wenn ausgebucht</target>
+      </trans-unit>
+      <trans-unit id="event.registration_deadline" approved="yes">
+        <source>Registration closes</source>
+        <target>Anmeldeschluss</target>
+      </trans-unit>
+      <trans-unit id="event.registration_deadline.description" approved="yes">
+        <source>Empty = until the event starts</source>
+        <target>Leer = bis zum Beginn</target>
+      </trans-unit>
+      <trans-unit id="palette.time" approved="yes">
+        <source>Time and place</source>
+        <target>Zeit und Ort</target>
+      </trans-unit>
+      <trans-unit id="palette.registration" approved="yes">
+        <source>Registration</source>
+        <target>Anmeldung</target>
+      </trans-unit>
+      <trans-unit id="tab.registration" approved="yes">
+        <source>Registration</source>
+        <target>Anmeldung</target>
+      </trans-unit>
+      <trans-unit id="registration" approved="yes">
+        <source>Registration</source>
+        <target>Anmeldung</target>
+      </trans-unit>
+      <trans-unit id="registration.event" approved="yes">
+        <source>Event</source>
+        <target>Veranstaltung</target>
+      </trans-unit>
+      <trans-unit id="registration.status" approved="yes">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="registration.status.pending" approved="yes">
+        <source>Waiting for confirmation</source>
+        <target>Wartet auf Bestätigung</target>
+      </trans-unit>
+      <trans-unit id="registration.status.confirmed" approved="yes">
+        <source>Confirmed</source>
+        <target>Bestätigt</target>
+      </trans-unit>
+      <trans-unit id="registration.status.waitlisted" approved="yes">
+        <source>Waiting list</source>
+        <target>Warteliste</target>
+      </trans-unit>
+      <trans-unit id="registration.status.cancelled" approved="yes">
+        <source>Cancelled</source>
+        <target>Storniert</target>
+      </trans-unit>
+      <trans-unit id="registration.status.expired" approved="yes">
+        <source>Expired</source>
+        <target>Abgelaufen</target>
+      </trans-unit>
+      <trans-unit id="registration.seats" approved="yes">
+        <source>Seats</source>
+        <target>Plätze</target>
+      </trans-unit>
+      <trans-unit id="registration.first_name" approved="yes">
+        <source>First name</source>
+        <target>Vorname</target>
+      </trans-unit>
+      <trans-unit id="registration.last_name" approved="yes">
+        <source>Last name</source>
+        <target>Nachname</target>
+      </trans-unit>
+      <trans-unit id="registration.email" approved="yes">
+        <source>E-mail</source>
+        <target>E-Mail</target>
+      </trans-unit>
+      <trans-unit id="registration.note" approved="yes">
+        <source>Note</source>
+        <target>Anmerkung</target>
+      </trans-unit>
+      <trans-unit id="registration.site" approved="yes">
+        <source>Website</source>
+        <target>Website</target>
+      </trans-unit>
+      <trans-unit id="registration.language" approved="yes">
+        <source>Language</source>
+        <target>Sprache</target>
+      </trans-unit>
+      <trans-unit id="registration.expires_at" approved="yes">
+        <source>Link valid until</source>
+        <target>Link gültig bis</target>
+      </trans-unit>
+      <trans-unit id="registration.waiting_since" approved="yes">
+        <source>Waiting since</source>
+        <target>Wartet seit</target>
+      </trans-unit>
+      <trans-unit id="registration.reminded_at" approved="yes">
+        <source>Reminded</source>
+        <target>Erinnert am</target>
+      </trans-unit>
+      <trans-unit id="registration.notified_cancellation" approved="yes">
+        <source>Informed about cancellation</source>
+        <target>Über Absage informiert</target>
+      </trans-unit>
+      <trans-unit id="plugin.calendar" approved="yes">
+        <source>Event calendar</source>
+        <target>Veranstaltungskalender</target>
+      </trans-unit>
+      <trans-unit id="plugin.calendar.description" approved="yes">
+        <source>List, detail view and registration</source>
+        <target>Liste, Detailansicht und Anmeldung</target>
+      </trans-unit>
+      <trans-unit id="plugin.teaser" approved="yes">
+        <source>Upcoming events</source>
+        <target>Nächste Veranstaltungen</target>
+      </trans-unit>
+      <trans-unit id="plugin.teaser.description" approved="yes">
+        <source>Compact list of the next events</source>
+        <target>Kompakte Liste der nächsten Termine</target>
+      </trans-unit>
+      <trans-unit id="plugin.manage" approved="yes">
+        <source>Manage registration</source>
+        <target>Anmeldung verwalten</target>
+      </trans-unit>
+      <trans-unit id="plugin.manage.description" approved="yes">
+        <source>Target page of the links in registration mails</source>
+        <target>Zielseite der Links in Anmelde-Mails</target>
+      </trans-unit>
+      <trans-unit id="plugin.manage.text" approved="yes">
+        <source>Introduction</source>
+        <target>Einleitung</target>
+      </trans-unit>
+      <trans-unit id="flexform.limit" approved="yes">
+        <source>Number of events</source>
+        <target>Anzahl</target>
+      </trans-unit>
+      <trans-unit id="flexform.category" approved="yes">
+        <source>Only this topic</source>
+        <target>Nur dieses Thema</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
